@@ -1237,12 +1237,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 161,
+  "commits": 162,
   "years": {
-   "2026": 161
+   "2026": 162
   },
   "first": "2026-10-07",
-  "last": "2026-11-27",
+  "last": "2026-11-28",
   "topics": [],
   "plate": "code",
   "sample": {
@@ -1471,19 +1471,19 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 112,
+  "commits": 113,
   "years": {
-   "2026": 112
+   "2026": 113
   },
   "first": "2026-09-07",
-  "last": "2026-11-27",
+  "last": "2026-11-28",
   "topics": [],
   "plate": "site",
   "sample": {
    "lang": "ts",
    "code": "// src/data/events/2024/si.ts\n{\n  id: 'si-11', threadId: 'si', date: '2024-02-24', weight: 2,\n  title: 'TSMC熊本 JASM第1工場 開所式',\n  body: '…',\n  source: 'TSMC プレスリリース',\n  sourceUrl: 'https://pr.tsmc.com/...',\n  sourceTier: 'primary',\n}"
   },
-  "score": 7.2
+  "score": 7.3
  },
  {
   "full": "O6lvl4/igloc",
@@ -3668,12 +3668,12 @@
    "Shell"
   ],
   "stars": 36,
-  "commits": 18733,
+  "commits": 18844,
   "years": {
-   "2026": 18733
+   "2026": 18844
   },
   "first": "2026-03-07",
-  "last": "2026-11-27",
+  "last": "2026-11-29",
   "tag": "v0.60.0-rc3",
   "release": {
    "tag": "v0.69.1",
@@ -3863,12 +3863,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 626,
+  "commits": 627,
   "years": {
-   "2026": 626
+   "2026": 627
   },
   "first": "2026-04-12",
-  "last": "2026-11-27",
+  "last": "2026-11-28",
   "license": "MIT",
   "topics": [
    "almide",
