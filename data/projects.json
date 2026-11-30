@@ -1237,12 +1237,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 163,
+  "commits": 164,
   "years": {
-   "2026": 163
+   "2026": 164
   },
   "first": "2026-10-07",
-  "last": "2026-11-29",
+  "last": "2026-11-30",
   "topics": [],
   "plate": "code",
   "sample": {
@@ -1471,12 +1471,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 114,
+  "commits": 115,
   "years": {
-   "2026": 114
+   "2026": 115
   },
   "first": "2026-09-07",
-  "last": "2026-11-29",
+  "last": "2026-11-30",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -3668,17 +3668,17 @@
    "Shell"
   ],
   "stars": 36,
-  "commits": 18860,
+  "commits": 18892,
   "years": {
-   "2026": 18860
+   "2026": 18892
   },
   "first": "2026-03-07",
   "last": "2026-11-30",
   "tag": "v0.60.0-rc3",
   "release": {
-   "tag": "v0.70.0",
-   "url": "https://github.com/almide/almide/releases/tag/v0.70.0",
-   "publishedAt": "2026-11-29T07:23:38Z"
+   "tag": "v0.70.1",
+   "url": "https://github.com/almide/almide/releases/tag/v0.70.1",
+   "publishedAt": "2026-11-29T23:39:52Z"
   },
   "license": "NOASSERTION",
   "topics": [
@@ -3863,12 +3863,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 628,
+  "commits": 629,
   "years": {
-   "2026": 628
+   "2026": 629
   },
   "first": "2026-04-12",
-  "last": "2026-11-29",
+  "last": "2026-11-30",
   "license": "MIT",
   "topics": [
    "almide",
