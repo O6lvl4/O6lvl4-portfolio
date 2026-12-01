@@ -152,11 +152,11 @@
    {
     "period": "2025",
     "title": "14 started",
-    "lead": "treesrc, igloc, llmine, cct-fennel-sandbox and 10 more",
+    "lead": "treesrc, llmine, igloc, cct-fennel-sandbox and 10 more",
     "tags": [
      "Almide",
-     "Go",
      "TypeScript",
+     "Go",
      "Lua"
     ]
    },
@@ -218,7 +218,7 @@
    },
    {
     "key": "Last touched",
-    "value": "cyber-incident-chronicle · Nov 2026"
+    "value": "cyber-incident-chronicle · Dec 2026"
    },
    {
     "key": "Written in Almide",
@@ -237,7 +237,7 @@
     "label": "Repositories"
    },
    {
-    "value": "26,796",
+    "value": "26,811",
     "label": "Commits"
    },
    {
@@ -364,12 +364,12 @@
   "orgCommits": [
    {
     "name": "almide",
-    "count": 22504,
+    "count": 22517,
     "of": 32
    },
    {
     "name": "O6lvl4",
-    "count": 3267,
+    "count": 3269,
     "of": 125
    },
    {
@@ -407,7 +407,7 @@
    },
    {
     "name": "2026",
-    "count": 26551
+    "count": 26566
    }
   ]
  },
@@ -423,7 +423,7 @@
      "label": "Repositories"
     },
     {
-     "value": "22,275",
+     "value": "22,288",
      "label": "Commits"
     },
     {
@@ -438,7 +438,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 22275
+     "count": 22288
     }
    ],
    "works": [
@@ -455,7 +455,7 @@
      "id": "almide/almide",
      "title": "almide",
      "titleEn": "A statically typed language built for one thing: code that survives AI edits",
-     "date": "Nov 2026",
+     "date": "Dec 2026",
      "format": "Rust",
      "credit": "almide",
      "url": "https://github.com/almide/almide",
@@ -468,7 +468,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "18,892"
+       "value": "18,902"
       },
       {
        "label": "Started",
@@ -476,7 +476,7 @@
       },
       {
        "label": "Release",
-       "value": "v0.70.1"
+       "value": "v0.70.2"
       },
       {
        "label": "Stars",
@@ -494,7 +494,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-30"
+      "date": "2026-12-01"
      }
     },
     {
@@ -1040,7 +1040,7 @@
      "id": "almide/almide.github.io",
      "title": "almide.github.io",
      "titleEn": "A landing page introducing the Almide programming language.",
-     "date": "Nov 2026",
+     "date": "Dec 2026",
      "format": "HTML",
      "credit": "almide",
      "url": "https://github.com/almide/almide.github.io",
@@ -1052,7 +1052,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "28"
+       "value": "31"
       },
       {
        "label": "Started",
@@ -1070,7 +1070,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-14"
+      "date": "2026-12-01"
      }
     },
     {
@@ -5025,7 +5025,7 @@
      "label": "Repositories"
     },
     {
-     "value": "245",
+     "value": "246",
      "label": "Commits"
     },
     {
@@ -5040,7 +5040,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 245
+     "count": 246
     }
    ],
    "works": [
@@ -5094,7 +5094,7 @@
      "id": "O6lvl4/chip-war-chronicle",
      "title": "chip-war-chronicle",
      "titleEn": "Swimlane timeline of semiconductors and world affairs, 2018–2026, with sourced events and causal links.",
-     "date": "Nov 2026",
+     "date": "Dec 2026",
      "format": "TypeScript",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/chip-war-chronicle",
@@ -5106,7 +5106,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "115"
+       "value": "116"
       },
       {
        "label": "Started",
@@ -5124,7 +5124,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-30"
+      "date": "2026-12-01"
      }
     },
     {
@@ -5541,42 +5541,6 @@
     },
     {
      "image": "",
-     "id": "O6lvl4/igloc",
-     "title": "igloc",
-     "titleEn": "A Go CLI that scans git repos for gitignored files like .env and secrets, and migrates them between machines.",
-     "date": "Dec 2025",
-     "format": "Go",
-     "credit": "O6lvl4",
-     "url": "https://github.com/O6lvl4/igloc",
-     "tags": [
-      "Go"
-     ],
-     "stats": [
-      {
-       "label": "Commits",
-       "value": "10"
-      },
-      {
-       "label": "Started",
-       "value": "Dec 2025"
-      },
-      {
-       "label": "Tag",
-       "value": "v0.1.0"
-      }
-     ],
-     "links": [
-      {
-       "label": "Repository",
-       "href": "https://github.com/O6lvl4/igloc"
-      }
-     ],
-     "order": {
-      "date": "2025-12-01"
-     }
-    },
-    {
-     "image": "",
      "id": "O6lvl4/resepy",
      "title": "resepy",
      "titleEn": "CLI and Python module to convert and merge delimiter-separated files: CSV, TSV, any DSV",
@@ -5690,6 +5654,42 @@
      ],
      "order": {
       "date": "2026-03-15"
+     }
+    },
+    {
+     "image": "",
+     "id": "O6lvl4/igloc",
+     "title": "igloc",
+     "titleEn": "A Go CLI that scans git repos for gitignored files like .env and secrets, and migrates them between machines.",
+     "date": "Dec 2025",
+     "format": "Go",
+     "credit": "O6lvl4",
+     "url": "https://github.com/O6lvl4/igloc",
+     "tags": [
+      "Go"
+     ],
+     "stats": [
+      {
+       "label": "Commits",
+       "value": "10"
+      },
+      {
+       "label": "Started",
+       "value": "Dec 2025"
+      },
+      {
+       "label": "Tag",
+       "value": "v0.1.0"
+      }
+     ],
+     "links": [
+      {
+       "label": "Repository",
+       "href": "https://github.com/O6lvl4/igloc"
+      }
+     ],
+     "order": {
+      "date": "2025-12-01"
      }
     },
     {
@@ -6711,7 +6711,7 @@
      "label": "Repositories"
     },
     {
-     "value": "667",
+     "value": "668",
      "label": "Commits"
     },
     {
@@ -6742,7 +6742,7 @@
     },
     {
      "name": "2026",
-     "count": 518
+     "count": 519
     }
    ],
    "works": [
@@ -6918,7 +6918,7 @@
      "id": "O6lvl4/cyber-incident-chronicle",
      "title": "cyber-incident-chronicle",
      "titleEn": "Timelines of corporate cyber incidents and library vulnerabilities, using primary sources.",
-     "date": "Nov 2026",
+     "date": "Dec 2026",
      "format": "JavaScript",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/cyber-incident-chronicle",
@@ -6930,7 +6930,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "164"
+       "value": "165"
       },
       {
        "label": "Started",
@@ -6944,7 +6944,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-30"
+      "date": "2026-12-01"
      }
     },
     {

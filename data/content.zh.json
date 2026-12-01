@@ -152,11 +152,11 @@
    {
     "period": "2025年",
     "title": "开始了 14 个",
-    "lead": "treesrc、igloc、llmine、cct-fennel-sandbox 等 10 个",
+    "lead": "treesrc、llmine、igloc、cct-fennel-sandbox 等 10 个",
     "tags": [
      "Almide",
-     "Go",
      "TypeScript",
+     "Go",
      "Lua"
     ]
    },
@@ -218,7 +218,7 @@
    },
    {
     "key": "最近更新",
-    "value": "cyber-incident-chronicle · 2026年11月"
+    "value": "cyber-incident-chronicle · 2026年12月"
    },
    {
     "key": "用 Almide 写的比例",
@@ -237,7 +237,7 @@
     "label": "公开仓库"
    },
    {
-    "value": "26,796",
+    "value": "26,811",
     "label": "提交"
    },
    {
@@ -364,12 +364,12 @@
   "orgCommits": [
    {
     "name": "almide",
-    "count": 22504,
+    "count": 22517,
     "of": 32
    },
    {
     "name": "O6lvl4",
-    "count": 3267,
+    "count": 3269,
     "of": 125
    },
    {
@@ -407,7 +407,7 @@
    },
    {
     "name": "2026",
-    "count": 26551
+    "count": 26566
    }
   ]
  },
@@ -423,7 +423,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "22,275",
+     "value": "22,288",
      "label": "提交"
     },
     {
@@ -438,7 +438,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 22275
+     "count": 22288
     }
    ],
    "works": [
@@ -455,7 +455,7 @@
      "id": "almide/almide",
      "title": "almide",
      "titleEn": "无论被AI改写多少次，代码都能继续通过的语言",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "Rust",
      "credit": "almide",
      "url": "https://github.com/almide/almide",
@@ -468,7 +468,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "18,892"
+       "value": "18,902"
       },
       {
        "label": "首次",
@@ -476,7 +476,7 @@
       },
       {
        "label": "发行版",
-       "value": "v0.70.1"
+       "value": "v0.70.2"
       },
       {
        "label": "星标",
@@ -494,7 +494,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-30"
+      "date": "2026-12-01"
      }
     },
     {
@@ -1040,7 +1040,7 @@
      "id": "almide/almide.github.io",
      "title": "almide.github.io",
      "titleEn": "介绍Almide编程语言的静态网站",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "HTML",
      "credit": "almide",
      "url": "https://github.com/almide/almide.github.io",
@@ -1052,7 +1052,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "28"
+       "value": "31"
       },
       {
        "label": "首次",
@@ -1070,7 +1070,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-14"
+      "date": "2026-12-01"
      }
     },
     {
@@ -5025,7 +5025,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "245",
+     "value": "246",
      "label": "提交"
     },
     {
@@ -5040,7 +5040,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 245
+     "count": 246
     }
    ],
    "works": [
@@ -5094,7 +5094,7 @@
      "id": "O6lvl4/chip-war-chronicle",
      "title": "chip-war-chronicle",
      "titleEn": "半导体与世界局势的泳道时间线",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "TypeScript",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/chip-war-chronicle",
@@ -5106,7 +5106,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "115"
+       "value": "116"
       },
       {
        "label": "首次",
@@ -5124,7 +5124,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-30"
+      "date": "2026-12-01"
      }
     },
     {
@@ -5541,42 +5541,6 @@
     },
     {
      "image": "",
-     "id": "O6lvl4/igloc",
-     "title": "igloc",
-     "titleEn": "扫描被gitignore忽略的文件并支持迁移的CLI",
-     "date": "2025年12月",
-     "format": "Go",
-     "credit": "O6lvl4",
-     "url": "https://github.com/O6lvl4/igloc",
-     "tags": [
-      "Go"
-     ],
-     "stats": [
-      {
-       "label": "提交",
-       "value": "10"
-      },
-      {
-       "label": "首次",
-       "value": "2025年12月"
-      },
-      {
-       "label": "标签",
-       "value": "v0.1.0"
-      }
-     ],
-     "links": [
-      {
-       "label": "仓库",
-       "href": "https://github.com/O6lvl4/igloc"
-      }
-     ],
-     "order": {
-      "date": "2025-12-01"
-     }
-    },
-    {
-     "image": "",
      "id": "O6lvl4/resepy",
      "title": "resepy",
      "titleEn": "转换与合并CSV、TSV等DSV文件的CLI和Python模块",
@@ -5690,6 +5654,42 @@
      ],
      "order": {
       "date": "2026-03-15"
+     }
+    },
+    {
+     "image": "",
+     "id": "O6lvl4/igloc",
+     "title": "igloc",
+     "titleEn": "扫描被gitignore忽略的文件并支持迁移的CLI",
+     "date": "2025年12月",
+     "format": "Go",
+     "credit": "O6lvl4",
+     "url": "https://github.com/O6lvl4/igloc",
+     "tags": [
+      "Go"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "10"
+      },
+      {
+       "label": "首次",
+       "value": "2025年12月"
+      },
+      {
+       "label": "标签",
+       "value": "v0.1.0"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/O6lvl4/igloc"
+      }
+     ],
+     "order": {
+      "date": "2025-12-01"
      }
     },
     {
@@ -6711,7 +6711,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "667",
+     "value": "668",
      "label": "提交"
     },
     {
@@ -6742,7 +6742,7 @@
     },
     {
      "name": "2026",
-     "count": 518
+     "count": 519
     }
    ],
    "works": [
@@ -6918,7 +6918,7 @@
      "id": "O6lvl4/cyber-incident-chronicle",
      "title": "cyber-incident-chronicle",
      "titleEn": "以一手资料追踪企业网络事件与库漏洞的时间线",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "JavaScript",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/cyber-incident-chronicle",
@@ -6930,7 +6930,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "164"
+       "value": "165"
       },
       {
        "label": "首次",
@@ -6944,7 +6944,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-30"
+      "date": "2026-12-01"
      }
     },
     {
