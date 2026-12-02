@@ -1183,12 +1183,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 181,
+  "commits": 182,
   "years": {
-   "2026": 181
+   "2026": 182
   },
   "first": "2026-09-24",
-  "last": "2026-10-30",
+  "last": "2026-12-02",
   "license": "Apache-2.0",
   "topics": [],
   "og": "https://repository-images.githubusercontent.com/1384534479/40a6a204-53e8-4952-81b7-5064c8f486f5",
@@ -1237,12 +1237,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 165,
+  "commits": 166,
   "years": {
-   "2026": 165
+   "2026": 166
   },
   "first": "2026-10-07",
-  "last": "2026-12-01",
+  "last": "2026-12-02",
   "topics": [],
   "plate": "code",
   "sample": {
@@ -1471,12 +1471,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 116,
+  "commits": 117,
   "years": {
-   "2026": 116
+   "2026": 117
   },
   "first": "2026-09-07",
-  "last": "2026-12-01",
+  "last": "2026-12-02",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -1769,12 +1769,12 @@
    "Python"
   ],
   "stars": 0,
-  "commits": 69,
+  "commits": 70,
   "years": {
-   "2026": 69
+   "2026": 70
   },
   "first": "2026-09-14",
-  "last": "2026-11-26",
+  "last": "2026-12-02",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -2009,34 +2009,6 @@
    "code": "$ uimodulay https://playwright.dev --ai --depth 2\n\nPage\n├── Header [row 2]\n│   ├── Nav [row 6]\n│   └── Toolbar [row 4]\n├── Hero\n│   ├── Heading \"enables reliable web automation…\"\n│   ├── Paragraph \"One API to drive Chromium, Fire…\"\n│   └── CTA [row 2]\n├── Main\n│   ├── CardGrid [row 3]\n│   ├── Feature\n│   ├── Feature\n│   ├── Feature\n│   ├── BrowserSupport\n│   └── Showcase\n└── Footer\n    ├── LinkColumns [row 3]\n    └── Copyright \"Copyright © 2026 Microsoft\""
   },
   "score": 5.3
- },
- {
-  "full": "O6lvl4/onetool",
-  "owner": "O6lvl4",
-  "name": "onetool",
-  "url": "https://github.com/O6lvl4/onetool",
-  "lead": "One MCP server, four tools, any API behind them. A framework for fronting N operations with one tool: policy-gated consent, schema feedback, redaction. Inspired by Strands' use_aws.",
-  "heading": "onetool",
-  "language": "TypeScript",
-  "languages": [
-   "TypeScript",
-   "JavaScript"
-  ],
-  "stars": 0,
-  "commits": 11,
-  "years": {
-   "2026": 11
-  },
-  "first": "2026-09-02",
-  "last": "2026-09-03",
-  "license": "MIT",
-  "topics": [],
-  "plate": "code",
-  "sample": {
-   "lang": "",
-   "code": "LLM ──toolUse──▶ MCP client ──▶ onetool-mcp ──▶ OneTool ──▶ Provider ──▶ API\n                     ▲               │              │\n                     └─ elicitation ─┘         policy / validate /\n                    (ask the human)            redact / shrink"
-  },
-  "score": 5.2
  },
  {
   "full": "O6lvl4/tocsin-almd",
@@ -2500,6 +2472,34 @@
   "sample": {
    "lang": "bash",
    "code": "docker build -t imoduru .\ndocker run --rm imoduru crawl \"https://example.com/docs/\" --depth 2 --pdf"
+  },
+  "score": 3.2
+ },
+ {
+  "full": "O6lvl4/onetool",
+  "owner": "O6lvl4",
+  "name": "onetool",
+  "url": "https://github.com/O6lvl4/onetool",
+  "lead": "One MCP server, four tools, any API behind them. A framework for fronting N operations with one tool: policy-gated consent, schema feedback, redaction. Inspired by Strands' use_aws.",
+  "heading": "onetool",
+  "language": "TypeScript",
+  "languages": [
+   "TypeScript",
+   "JavaScript"
+  ],
+  "stars": 0,
+  "commits": 11,
+  "years": {
+   "2026": 11
+  },
+  "first": "2026-09-02",
+  "last": "2026-09-03",
+  "license": "MIT",
+  "topics": [],
+  "plate": "code",
+  "sample": {
+   "lang": "",
+   "code": "LLM ──toolUse──▶ MCP client ──▶ onetool-mcp ──▶ OneTool ──▶ Provider ──▶ API\n                     ▲               │              │\n                     └─ elicitation ─┘         policy / validate /\n                    (ask the human)            redact / shrink"
   },
   "score": 3.2
  },
@@ -3757,12 +3757,12 @@
    "Python"
   ],
   "stars": 1,
-  "commits": 1961,
+  "commits": 1965,
   "years": {
-   "2026": 1961
+   "2026": 1965
   },
   "first": "2026-03-07",
-  "last": "2026-11-25",
+  "last": "2026-12-02",
   "tag": "v1.0.0",
   "release": {
    "tag": "v1.0.0",
@@ -3863,12 +3863,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 629,
+  "commits": 630,
   "years": {
-   "2026": 629
+   "2026": 630
   },
   "first": "2026-04-12",
-  "last": "2026-11-30",
+  "last": "2026-12-01",
   "license": "MIT",
   "topics": [
    "almide",
@@ -4334,12 +4334,12 @@
    "JavaScript"
   ],
   "stars": 0,
-  "commits": 31,
+  "commits": 32,
   "years": {
-   "2026": 31
+   "2026": 32
   },
   "first": "2026-11-10",
-  "last": "2026-12-01",
+  "last": "2026-12-02",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -4747,6 +4747,35 @@
   "score": 10.8
  },
  {
+  "full": "almide-graphics/almide-shell",
+  "owner": "almide-graphics",
+  "name": "almide-shell",
+  "url": "https://github.com/almide-graphics/almide-shell",
+  "lead": "A desktop shell for Hyprland written in Almide — bar, launcher, notifications",
+  "heading": "almide-shell",
+  "language": "Almide",
+  "languages": [
+   "Almide",
+   "Shell",
+   "Python"
+  ],
+  "stars": 1,
+  "commits": 28,
+  "years": {
+   "2026": 28
+  },
+  "first": "2026-09-29",
+  "last": "2026-11-06",
+  "license": "MIT",
+  "topics": [],
+  "plate": "code",
+  "sample": {
+   "lang": "almide",
+   "code": "let LEFT: List[Module] = [Workspaces]\nlet CENTER: List[Module] = [Clock(\"%a %b %d  %H:%M\")]\nlet RIGHT: List[Module] = [Volume, Battery]"
+  },
+  "score": 10.6
+ },
+ {
   "full": "almide-graphics/obsid",
   "owner": "almide-graphics",
   "name": "obsid",
@@ -4880,35 +4909,6 @@
    "code": "ceangal  ← layout, widget, interaction\n  └─ snaidhm  ← GPU path renderer, SDF text, images\n       └─ lumen  ← vec, mat, color, quat\n            └─ almide  ← language, WASM/WGSL codegen"
   },
   "score": 7
- },
- {
-  "full": "almide-graphics/almide-shell",
-  "owner": "almide-graphics",
-  "name": "almide-shell",
-  "url": "https://github.com/almide-graphics/almide-shell",
-  "lead": "A desktop shell for Hyprland written in Almide — bar, launcher, notifications",
-  "heading": "almide-shell",
-  "language": "Almide",
-  "languages": [
-   "Almide",
-   "Shell",
-   "Python"
-  ],
-  "stars": 0,
-  "commits": 28,
-  "years": {
-   "2026": 28
-  },
-  "first": "2026-09-29",
-  "last": "2026-11-06",
-  "license": "MIT",
-  "topics": [],
-  "plate": "code",
-  "sample": {
-   "lang": "almide",
-   "code": "let LEFT: List[Module] = [Workspaces]\nlet CENTER: List[Module] = [Clock(\"%a %b %d  %H:%M\")]\nlet RIGHT: List[Module] = [Volume, Battery]"
-  },
-  "score": 5.6
  },
  {
   "full": "almide-graphics/ceangal-anime",

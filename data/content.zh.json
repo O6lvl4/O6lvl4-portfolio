@@ -218,7 +218,7 @@
    },
    {
     "key": "最近更新",
-    "value": "cyber-incident-chronicle · 2026年12月"
+    "value": "archgopher · 2026年12月"
    },
    {
     "key": "用 Almide 写的比例",
@@ -237,7 +237,7 @@
     "label": "公开仓库"
    },
    {
-    "value": "26,811",
+    "value": "26,821",
     "label": "提交"
    },
    {
@@ -364,12 +364,12 @@
   "orgCommits": [
    {
     "name": "almide",
-    "count": 22517,
+    "count": 22523,
     "of": 32
    },
    {
     "name": "O6lvl4",
-    "count": 3269,
+    "count": 3273,
     "of": 125
    },
    {
@@ -407,7 +407,7 @@
    },
    {
     "name": "2026",
-    "count": 26566
+    "count": 26576
    }
   ]
  },
@@ -423,7 +423,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "22,288",
+     "value": "22,294",
      "label": "提交"
     },
     {
@@ -438,7 +438,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 22288
+     "count": 22294
     }
    ],
    "works": [
@@ -502,7 +502,7 @@
      "id": "almide/als",
      "title": "als",
      "titleEn": "Almide语言规范与一致性语料库，可评判任意almide二进制",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "Almide",
      "credit": "almide",
      "url": "https://github.com/almide/als",
@@ -515,7 +515,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "1,961"
+       "value": "1,965"
       },
       {
        "label": "首次",
@@ -537,7 +537,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-25"
+      "date": "2026-12-02"
      }
     },
     {
@@ -669,7 +669,7 @@
      "id": "almide/almide-dojo",
      "title": "almide-dojo",
      "titleEn": "每日测量Almide中LLM代码的修改存活率",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "Almide",
      "credit": "almide",
      "url": "https://github.com/almide/almide-dojo",
@@ -682,7 +682,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "629"
+       "value": "630"
       },
       {
        "label": "首次",
@@ -700,7 +700,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-30"
+      "date": "2026-12-01"
      }
     },
     {
@@ -1052,7 +1052,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "31"
+       "value": "32"
       },
       {
        "label": "首次",
@@ -1070,7 +1070,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-01"
+      "date": "2026-12-02"
      }
     },
     {
@@ -2815,39 +2815,6 @@
     },
     {
      "image": "",
-     "id": "O6lvl4/onetool",
-     "title": "onetool",
-     "titleEn": "用四个通用工具封装任意API的MCP框架",
-     "date": "2026年9月",
-     "format": "TypeScript",
-     "credit": "O6lvl4",
-     "url": "https://github.com/O6lvl4/onetool",
-     "tags": [
-      "TypeScript",
-      "JavaScript"
-     ],
-     "stats": [
-      {
-       "label": "提交",
-       "value": "11"
-      },
-      {
-       "label": "首次",
-       "value": "2026年9月"
-      }
-     ],
-     "links": [
-      {
-       "label": "仓库",
-       "href": "https://github.com/O6lvl4/onetool"
-      }
-     ],
-     "order": {
-      "date": "2026-09-03"
-     }
-    },
-    {
-     "image": "",
      "id": "O6lvl4/codopsy-almd",
      "title": "codopsy-almd",
      "titleEn": "基于gramide解析度量Almide复杂度",
@@ -2979,6 +2946,39 @@
      ],
      "order": {
       "date": "2026-05-09"
+     }
+    },
+    {
+     "image": "",
+     "id": "O6lvl4/onetool",
+     "title": "onetool",
+     "titleEn": "用四个通用工具封装任意API的MCP框架",
+     "date": "2026年9月",
+     "format": "TypeScript",
+     "credit": "O6lvl4",
+     "url": "https://github.com/O6lvl4/onetool",
+     "tags": [
+      "TypeScript",
+      "JavaScript"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "11"
+      },
+      {
+       "label": "首次",
+       "value": "2026年9月"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/O6lvl4/onetool"
+      }
+     ],
+     "order": {
+      "date": "2026-09-03"
      }
     },
     {
@@ -4248,6 +4248,44 @@
     },
     {
      "image": "",
+     "id": "almide-graphics/almide-shell",
+     "title": "almide-shell",
+     "titleEn": "用Almide编写的Hyprland桌面外壳",
+     "date": "2026年11月",
+     "format": "Almide",
+     "credit": "almide-graphics",
+     "url": "https://github.com/almide-graphics/almide-shell",
+     "tags": [
+      "Almide",
+      "Shell",
+      "Python"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "28"
+      },
+      {
+       "label": "首次",
+       "value": "2026年9月"
+      },
+      {
+       "label": "星标",
+       "value": "1"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/almide-graphics/almide-shell"
+      }
+     ],
+     "order": {
+      "date": "2026-11-06"
+     }
+    },
+    {
+     "image": "",
      "id": "almide-graphics/obsid",
      "title": "obsid",
      "titleEn": "面向Almide的图形运行时，通过WASM支持2D、WebGL与3D",
@@ -4398,40 +4436,6 @@
      ],
      "order": {
       "date": "2026-10-05"
-     }
-    },
-    {
-     "image": "",
-     "id": "almide-graphics/almide-shell",
-     "title": "almide-shell",
-     "titleEn": "用Almide编写的Hyprland桌面外壳",
-     "date": "2026年11月",
-     "format": "Almide",
-     "credit": "almide-graphics",
-     "url": "https://github.com/almide-graphics/almide-shell",
-     "tags": [
-      "Almide",
-      "Shell",
-      "Python"
-     ],
-     "stats": [
-      {
-       "label": "提交",
-       "value": "28"
-      },
-      {
-       "label": "首次",
-       "value": "2026年9月"
-      }
-     ],
-     "links": [
-      {
-       "label": "仓库",
-       "href": "https://github.com/almide-graphics/almide-shell"
-      }
-     ],
-     "order": {
-      "date": "2026-11-06"
      }
     },
     {
@@ -5025,7 +5029,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "246",
+     "value": "248",
      "label": "提交"
     },
     {
@@ -5040,7 +5044,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 246
+     "count": 248
     }
    ],
    "works": [
@@ -5106,7 +5110,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "116"
+       "value": "117"
       },
       {
        "label": "首次",
@@ -5124,7 +5128,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-01"
+      "date": "2026-12-02"
      }
     },
     {
@@ -5132,7 +5136,7 @@
      "id": "O6lvl4/agent-bench-matrix",
      "title": "agent-bench-matrix",
      "titleEn": "把智能体基准公开榜单按模型汇成一张表",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "JavaScript",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/agent-bench-matrix",
@@ -5144,7 +5148,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "69"
+       "value": "70"
       },
       {
        "label": "首次",
@@ -5162,7 +5166,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-26"
+      "date": "2026-12-02"
      }
     },
     {
@@ -6299,7 +6303,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "284",
+     "value": "285",
      "label": "提交"
     },
     {
@@ -6314,7 +6318,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 284
+     "count": 285
     }
    ],
    "works": [
@@ -6464,7 +6468,7 @@
      "id": "O6lvl4/archgopher",
      "title": "archgopher",
      "titleEn": "建之前先读架构：把预期负载灌进 Terraform，估算成本、余量、延迟与可用性",
-     "date": "2026年10月",
+     "date": "2026年12月",
      "format": "Go",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/archgopher",
@@ -6476,7 +6480,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "181"
+       "value": "182"
       },
       {
        "label": "首次",
@@ -6494,7 +6498,7 @@
       }
      ],
      "order": {
-      "date": "2026-10-30"
+      "date": "2026-12-02"
      }
     },
     {
@@ -6711,7 +6715,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "668",
+     "value": "669",
      "label": "提交"
     },
     {
@@ -6742,7 +6746,7 @@
     },
     {
      "name": "2026",
-     "count": 519
+     "count": 520
     }
    ],
    "works": [
@@ -6930,7 +6934,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "165"
+       "value": "166"
       },
       {
        "label": "首次",
@@ -6944,7 +6948,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-01"
+      "date": "2026-12-02"
      }
     },
     {

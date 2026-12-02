@@ -218,7 +218,7 @@
    },
    {
     "key": "Last touched",
-    "value": "cyber-incident-chronicle · Dec 2026"
+    "value": "archgopher · Dec 2026"
    },
    {
     "key": "Written in Almide",
@@ -237,7 +237,7 @@
     "label": "Repositories"
    },
    {
-    "value": "26,811",
+    "value": "26,821",
     "label": "Commits"
    },
    {
@@ -364,12 +364,12 @@
   "orgCommits": [
    {
     "name": "almide",
-    "count": 22517,
+    "count": 22523,
     "of": 32
    },
    {
     "name": "O6lvl4",
-    "count": 3269,
+    "count": 3273,
     "of": 125
    },
    {
@@ -407,7 +407,7 @@
    },
    {
     "name": "2026",
-    "count": 26566
+    "count": 26576
    }
   ]
  },
@@ -423,7 +423,7 @@
      "label": "Repositories"
     },
     {
-     "value": "22,288",
+     "value": "22,294",
      "label": "Commits"
     },
     {
@@ -438,7 +438,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 22288
+     "count": 22294
     }
    ],
    "works": [
@@ -502,7 +502,7 @@
      "id": "almide/als",
      "title": "als",
      "titleEn": "Normative semantics, contract ledger and conformance corpus that judge any almide binary; no compiler.",
-     "date": "Nov 2026",
+     "date": "Dec 2026",
      "format": "Almide",
      "credit": "almide",
      "url": "https://github.com/almide/als",
@@ -515,7 +515,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "1,961"
+       "value": "1,965"
       },
       {
        "label": "Started",
@@ -537,7 +537,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-25"
+      "date": "2026-12-02"
      }
     },
     {
@@ -669,7 +669,7 @@
      "id": "almide/almide-dojo",
      "title": "almide-dojo",
      "titleEn": "Daily measurement of how often LLM-written code survives modification in Almide, with a harness written in Almide.",
-     "date": "Nov 2026",
+     "date": "Dec 2026",
      "format": "Almide",
      "credit": "almide",
      "url": "https://github.com/almide/almide-dojo",
@@ -682,7 +682,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "629"
+       "value": "630"
       },
       {
        "label": "Started",
@@ -700,7 +700,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-30"
+      "date": "2026-12-01"
      }
     },
     {
@@ -1052,7 +1052,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "31"
+       "value": "32"
       },
       {
        "label": "Started",
@@ -1070,7 +1070,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-01"
+      "date": "2026-12-02"
      }
     },
     {
@@ -2815,39 +2815,6 @@
     },
     {
      "image": "",
-     "id": "O6lvl4/onetool",
-     "title": "onetool",
-     "titleEn": "A framework that fronts any API's operations with four generic MCP tools instead of one per endpoint",
-     "date": "Sep 2026",
-     "format": "TypeScript",
-     "credit": "O6lvl4",
-     "url": "https://github.com/O6lvl4/onetool",
-     "tags": [
-      "TypeScript",
-      "JavaScript"
-     ],
-     "stats": [
-      {
-       "label": "Commits",
-       "value": "11"
-      },
-      {
-       "label": "Started",
-       "value": "Sep 2026"
-      }
-     ],
-     "links": [
-      {
-       "label": "Repository",
-       "href": "https://github.com/O6lvl4/onetool"
-      }
-     ],
-     "order": {
-      "date": "2026-09-03"
-     }
-    },
-    {
-     "image": "",
      "id": "O6lvl4/codopsy-almd",
      "title": "codopsy-almd",
      "titleEn": "CLI that measures Almide code complexity from gramide's parse, skipping files not fully parsed",
@@ -2979,6 +2946,39 @@
      ],
      "order": {
       "date": "2026-05-09"
+     }
+    },
+    {
+     "image": "",
+     "id": "O6lvl4/onetool",
+     "title": "onetool",
+     "titleEn": "A framework that fronts any API's operations with four generic MCP tools instead of one per endpoint",
+     "date": "Sep 2026",
+     "format": "TypeScript",
+     "credit": "O6lvl4",
+     "url": "https://github.com/O6lvl4/onetool",
+     "tags": [
+      "TypeScript",
+      "JavaScript"
+     ],
+     "stats": [
+      {
+       "label": "Commits",
+       "value": "11"
+      },
+      {
+       "label": "Started",
+       "value": "Sep 2026"
+      }
+     ],
+     "links": [
+      {
+       "label": "Repository",
+       "href": "https://github.com/O6lvl4/onetool"
+      }
+     ],
+     "order": {
+      "date": "2026-09-03"
      }
     },
     {
@@ -4248,6 +4248,44 @@
     },
     {
      "image": "",
+     "id": "almide-graphics/almide-shell",
+     "title": "almide-shell",
+     "titleEn": "A desktop shell for Hyprland written in Almide",
+     "date": "Nov 2026",
+     "format": "Almide",
+     "credit": "almide-graphics",
+     "url": "https://github.com/almide-graphics/almide-shell",
+     "tags": [
+      "Almide",
+      "Shell",
+      "Python"
+     ],
+     "stats": [
+      {
+       "label": "Commits",
+       "value": "28"
+      },
+      {
+       "label": "Started",
+       "value": "Sep 2026"
+      },
+      {
+       "label": "Stars",
+       "value": "1"
+      }
+     ],
+     "links": [
+      {
+       "label": "Repository",
+       "href": "https://github.com/almide-graphics/almide-shell"
+      }
+     ],
+     "order": {
+      "date": "2026-11-06"
+     }
+    },
+    {
+     "image": "",
      "id": "almide-graphics/obsid",
      "title": "obsid",
      "titleEn": "Graphics runtime for Almide providing Canvas 2D, WebGL and 3D mesh rendering via WASM",
@@ -4398,40 +4436,6 @@
      ],
      "order": {
       "date": "2026-10-05"
-     }
-    },
-    {
-     "image": "",
-     "id": "almide-graphics/almide-shell",
-     "title": "almide-shell",
-     "titleEn": "A desktop shell for Hyprland written in Almide",
-     "date": "Nov 2026",
-     "format": "Almide",
-     "credit": "almide-graphics",
-     "url": "https://github.com/almide-graphics/almide-shell",
-     "tags": [
-      "Almide",
-      "Shell",
-      "Python"
-     ],
-     "stats": [
-      {
-       "label": "Commits",
-       "value": "28"
-      },
-      {
-       "label": "Started",
-       "value": "Sep 2026"
-      }
-     ],
-     "links": [
-      {
-       "label": "Repository",
-       "href": "https://github.com/almide-graphics/almide-shell"
-      }
-     ],
-     "order": {
-      "date": "2026-11-06"
      }
     },
     {
@@ -5025,7 +5029,7 @@
      "label": "Repositories"
     },
     {
-     "value": "246",
+     "value": "248",
      "label": "Commits"
     },
     {
@@ -5040,7 +5044,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 246
+     "count": 248
     }
    ],
    "works": [
@@ -5106,7 +5110,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "116"
+       "value": "117"
       },
       {
        "label": "Started",
@@ -5124,7 +5128,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-01"
+      "date": "2026-12-02"
      }
     },
     {
@@ -5132,7 +5136,7 @@
      "id": "O6lvl4/agent-bench-matrix",
      "title": "agent-bench-matrix",
      "titleEn": "A single table gathering public agent-benchmark leaderboards by model, with every number sourced.",
-     "date": "Nov 2026",
+     "date": "Dec 2026",
      "format": "JavaScript",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/agent-bench-matrix",
@@ -5144,7 +5148,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "69"
+       "value": "70"
       },
       {
        "label": "Started",
@@ -5162,7 +5166,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-26"
+      "date": "2026-12-02"
      }
     },
     {
@@ -6299,7 +6303,7 @@
      "label": "Repositories"
     },
     {
-     "value": "284",
+     "value": "285",
      "label": "Commits"
     },
     {
@@ -6314,7 +6318,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 284
+     "count": 285
     }
    ],
    "works": [
@@ -6464,7 +6468,7 @@
      "id": "O6lvl4/archgopher",
      "title": "archgopher",
      "titleEn": "Read an architecture before you build it: push the expected load through Terraform and read cost, headroom, latency and availability",
-     "date": "Oct 2026",
+     "date": "Dec 2026",
      "format": "Go",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/archgopher",
@@ -6476,7 +6480,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "181"
+       "value": "182"
       },
       {
        "label": "Started",
@@ -6494,7 +6498,7 @@
       }
      ],
      "order": {
-      "date": "2026-10-30"
+      "date": "2026-12-02"
      }
     },
     {
@@ -6711,7 +6715,7 @@
      "label": "Repositories"
     },
     {
-     "value": "668",
+     "value": "669",
      "label": "Commits"
     },
     {
@@ -6742,7 +6746,7 @@
     },
     {
      "name": "2026",
-     "count": 519
+     "count": 520
     }
    ],
    "works": [
@@ -6930,7 +6934,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "165"
+       "value": "166"
       },
       {
        "label": "Started",
@@ -6944,7 +6948,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-01"
+      "date": "2026-12-02"
      }
     },
     {
