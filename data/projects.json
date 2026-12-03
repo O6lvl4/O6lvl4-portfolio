@@ -1237,12 +1237,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 166,
+  "commits": 167,
   "years": {
-   "2026": 166
+   "2026": 167
   },
   "first": "2026-10-07",
-  "last": "2026-12-02",
+  "last": "2026-12-03",
   "topics": [],
   "plate": "code",
   "sample": {
@@ -1326,6 +1326,35 @@
   "topics": [],
   "plate": "code",
   "score": 8
+ },
+ {
+  "full": "O6lvl4/chip-war-chronicle",
+  "owner": "O6lvl4",
+  "name": "chip-war-chronicle",
+  "url": "https://github.com/O6lvl4/chip-war-chronicle",
+  "site": "https://o6lvl4.github.io/chip-war-chronicle/",
+  "lead": "半導体と世界情勢のスイムレーン・タイムライン。5系列97件の出来事を一次情報URL付きで収録、因果リンクと断面ビュー、DuckDB-WASM の SQL コンソール",
+  "heading": "Chip War Chronicle — 半導体と世界情勢",
+  "language": "TypeScript",
+  "languages": [
+   "TypeScript",
+   "JavaScript",
+   "CSS"
+  ],
+  "stars": 0,
+  "commits": 118,
+  "years": {
+   "2026": 118
+  },
+  "first": "2026-09-07",
+  "last": "2026-12-03",
+  "topics": [],
+  "plate": "site",
+  "sample": {
+   "lang": "ts",
+   "code": "// src/data/events/2024/si.ts\n{\n  id: 'si-11', threadId: 'si', date: '2024-02-24', weight: 2,\n  title: 'TSMC熊本 JASM第1工場 開所式',\n  body: '…',\n  source: 'TSMC プレスリリース',\n  sourceUrl: 'https://pr.tsmc.com/...',\n  sourceTier: 'primary',\n}"
+  },
+  "score": 7.4
  },
  {
   "full": "O6lvl4/gv",
@@ -1455,35 +1484,6 @@
    "code": "# Clone + install + link globally\ngit clone https://github.com/O6lvl4/premaid.git\ncd premaid\nnpm install\nnpm run build\nnpm link   # exposes `premaid` on your PATH"
   },
   "score": 7.4
- },
- {
-  "full": "O6lvl4/chip-war-chronicle",
-  "owner": "O6lvl4",
-  "name": "chip-war-chronicle",
-  "url": "https://github.com/O6lvl4/chip-war-chronicle",
-  "site": "https://o6lvl4.github.io/chip-war-chronicle/",
-  "lead": "半導体と世界情勢のスイムレーン・タイムライン。5系列97件の出来事を一次情報URL付きで収録、因果リンクと断面ビュー、DuckDB-WASM の SQL コンソール",
-  "heading": "Chip War Chronicle — 半導体と世界情勢",
-  "language": "TypeScript",
-  "languages": [
-   "TypeScript",
-   "JavaScript",
-   "CSS"
-  ],
-  "stars": 0,
-  "commits": 117,
-  "years": {
-   "2026": 117
-  },
-  "first": "2026-09-07",
-  "last": "2026-12-02",
-  "topics": [],
-  "plate": "site",
-  "sample": {
-   "lang": "ts",
-   "code": "// src/data/events/2024/si.ts\n{\n  id: 'si-11', threadId: 'si', date: '2024-02-24', weight: 2,\n  title: 'TSMC熊本 JASM第1工場 開所式',\n  body: '…',\n  source: 'TSMC プレスリリース',\n  sourceUrl: 'https://pr.tsmc.com/...',\n  sourceTier: 'primary',\n}"
-  },
-  "score": 7.3
  },
  {
   "full": "O6lvl4/resepy",
@@ -3668,12 +3668,12 @@
    "Shell"
   ],
   "stars": 36,
-  "commits": 18902,
+  "commits": 18999,
   "years": {
-   "2026": 18902
+   "2026": 18999
   },
   "first": "2026-03-07",
-  "last": "2026-12-01",
+  "last": "2026-12-03",
   "tag": "v0.60.0-rc3",
   "release": {
    "tag": "v0.70.2",
@@ -3757,12 +3757,12 @@
    "Python"
   ],
   "stars": 1,
-  "commits": 1965,
+  "commits": 1971,
   "years": {
-   "2026": 1965
+   "2026": 1971
   },
   "first": "2026-03-07",
-  "last": "2026-12-02",
+  "last": "2026-12-03",
   "tag": "v1.0.0",
   "release": {
    "tag": "v1.0.0",
@@ -3798,12 +3798,12 @@
    "CSS"
   ],
   "stars": 1,
-  "commits": 85,
+  "commits": 86,
   "years": {
-   "2026": 85
+   "2026": 86
   },
   "first": "2026-03-27",
-  "last": "2026-11-29",
+  "last": "2026-12-03",
   "topics": [
    "almide",
    "documentation"
@@ -3863,12 +3863,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 630,
+  "commits": 631,
   "years": {
-   "2026": 630
+   "2026": 631
   },
   "first": "2026-04-12",
-  "last": "2026-12-01",
+  "last": "2026-12-03",
   "license": "MIT",
   "topics": [
    "almide",
@@ -4292,6 +4292,35 @@
   "score": 6.3
  },
  {
+  "full": "almide/almide.github.io",
+  "owner": "almide",
+  "name": "almide.github.io",
+  "url": "https://github.com/almide/almide.github.io",
+  "site": "https://almide.github.io/",
+  "lead": "Landing page for the Almide programming language",
+  "heading": "almide.github.io",
+  "language": "HTML",
+  "languages": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "stars": 0,
+  "commits": 45,
+  "years": {
+   "2026": 45
+  },
+  "first": "2026-11-10",
+  "last": "2026-12-03",
+  "topics": [],
+  "plate": "site",
+  "sample": {
+   "lang": "sh",
+   "code": "npm ci\nnpm test\nnpx playwright install chromium\nnpm run verify"
+  },
+  "score": 5.9
+ },
+ {
   "full": "almide/almide-wasm-bindgen",
   "owner": "almide",
   "name": "almide-wasm-bindgen",
@@ -4316,35 +4345,6 @@
   "sample": {
    "lang": "",
    "code": "almide-bindgen          Native FFI (cdylib + byte-buffer, 21 languages)\nalmide-wasm-bindgen     WASM target (linear memory + __alloc, JS/TS surface)  ← this repo\nalmide-lander           CLI that orchestrates both"
-  },
-  "score": 5.6
- },
- {
-  "full": "almide/almide.github.io",
-  "owner": "almide",
-  "name": "almide.github.io",
-  "url": "https://github.com/almide/almide.github.io",
-  "site": "https://almide.github.io/",
-  "lead": "Landing page for the Almide programming language",
-  "heading": "almide.github.io",
-  "language": "HTML",
-  "languages": [
-   "HTML",
-   "CSS",
-   "JavaScript"
-  ],
-  "stars": 0,
-  "commits": 32,
-  "years": {
-   "2026": 32
-  },
-  "first": "2026-11-10",
-  "last": "2026-12-02",
-  "topics": [],
-  "plate": "site",
-  "sample": {
-   "lang": "sh",
-   "code": "npm ci\nnpm test\nnpx playwright install chromium\nnpm run verify"
   },
   "score": 5.6
  },

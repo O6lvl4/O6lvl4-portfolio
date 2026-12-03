@@ -218,7 +218,7 @@
    },
    {
     "key": "最近更新",
-    "value": "archgopher · 2026年12月"
+    "value": "cyber-incident-chronicle · 2026年12月"
    },
    {
     "key": "用 Almide 写的比例",
@@ -237,7 +237,7 @@
     "label": "公开仓库"
    },
    {
-    "value": "26,821",
+    "value": "26,941",
     "label": "提交"
    },
    {
@@ -364,12 +364,12 @@
   "orgCommits": [
    {
     "name": "almide",
-    "count": 22523,
+    "count": 22641,
     "of": 32
    },
    {
     "name": "O6lvl4",
-    "count": 3273,
+    "count": 3275,
     "of": 125
    },
    {
@@ -407,7 +407,7 @@
    },
    {
     "name": "2026",
-    "count": 26576
+    "count": 26696
    }
   ]
  },
@@ -423,7 +423,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "22,294",
+     "value": "22,412",
      "label": "提交"
     },
     {
@@ -438,7 +438,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 22294
+     "count": 22412
     }
    ],
    "works": [
@@ -468,7 +468,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "18,902"
+       "value": "18,999"
       },
       {
        "label": "首次",
@@ -494,7 +494,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-01"
+      "date": "2026-12-03"
      }
     },
     {
@@ -515,7 +515,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "1,965"
+       "value": "1,971"
       },
       {
        "label": "首次",
@@ -537,7 +537,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-02"
+      "date": "2026-12-03"
      }
     },
     {
@@ -587,7 +587,7 @@
      "id": "almide/docs",
      "title": "docs",
      "titleEn": "Almide语言文档站,示例可在浏览器运行",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "JavaScript",
      "credit": "almide",
      "url": "https://github.com/almide/docs",
@@ -600,7 +600,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "85"
+       "value": "86"
       },
       {
        "label": "首次",
@@ -622,7 +622,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-29"
+      "date": "2026-12-03"
      }
     },
     {
@@ -682,7 +682,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "630"
+       "value": "631"
       },
       {
        "label": "首次",
@@ -700,7 +700,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-01"
+      "date": "2026-12-03"
      }
     },
     {
@@ -1003,6 +1003,44 @@
     },
     {
      "image": "",
+     "id": "almide/almide.github.io",
+     "title": "almide.github.io",
+     "titleEn": "介绍Almide编程语言的静态网站",
+     "date": "2026年12月",
+     "format": "HTML",
+     "credit": "almide",
+     "url": "https://github.com/almide/almide.github.io",
+     "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "45"
+      },
+      {
+       "label": "首次",
+       "value": "2026年11月"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/almide/almide.github.io"
+      },
+      {
+       "label": "站点",
+       "href": "https://almide.github.io/"
+      }
+     ],
+     "order": {
+      "date": "2026-12-03"
+     }
+    },
+    {
+     "image": "",
      "id": "almide/almide-wasm-bindgen",
      "title": "almide-wasm-bindgen",
      "titleEn": "为Almide生成WASM与JS/TS绑定的库",
@@ -1033,44 +1071,6 @@
      ],
      "order": {
       "date": "2026-11-06"
-     }
-    },
-    {
-     "image": "",
-     "id": "almide/almide.github.io",
-     "title": "almide.github.io",
-     "titleEn": "介绍Almide编程语言的静态网站",
-     "date": "2026年12月",
-     "format": "HTML",
-     "credit": "almide",
-     "url": "https://github.com/almide/almide.github.io",
-     "tags": [
-      "HTML",
-      "CSS",
-      "JavaScript"
-     ],
-     "stats": [
-      {
-       "label": "提交",
-       "value": "32"
-      },
-      {
-       "label": "首次",
-       "value": "2026年11月"
-      }
-     ],
-     "links": [
-      {
-       "label": "仓库",
-       "href": "https://github.com/almide/almide.github.io"
-      },
-      {
-       "label": "站点",
-       "href": "https://almide.github.io/"
-      }
-     ],
-     "order": {
-      "date": "2026-12-02"
      }
     },
     {
@@ -5029,7 +5029,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "248",
+     "value": "249",
      "label": "提交"
     },
     {
@@ -5044,7 +5044,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 248
+     "count": 249
     }
    ],
    "works": [
@@ -5110,7 +5110,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "117"
+       "value": "118"
       },
       {
        "label": "首次",
@@ -5128,7 +5128,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-02"
+      "date": "2026-12-03"
      }
     },
     {
@@ -6715,7 +6715,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "669",
+     "value": "670",
      "label": "提交"
     },
     {
@@ -6746,7 +6746,7 @@
     },
     {
      "name": "2026",
-     "count": 520
+     "count": 521
     }
    ],
    "works": [
@@ -6934,7 +6934,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "166"
+       "value": "167"
       },
       {
        "label": "首次",
@@ -6948,7 +6948,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-02"
+      "date": "2026-12-03"
      }
     },
     {
