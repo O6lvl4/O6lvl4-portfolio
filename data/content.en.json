@@ -222,8 +222,8 @@
    },
    {
     "key": "Written in Almide",
-    "value": "46%",
-    "fill": 0.46
+    "value": "45%",
+    "fill": 0.45
    },
    {
     "key": "Commits in 2026",
@@ -237,7 +237,7 @@
     "label": "Repositories"
    },
    {
-    "value": "26,952",
+    "value": "26,960",
     "label": "Commits"
    },
    {
@@ -252,7 +252,7 @@
   "langs": [
    {
     "name": "Almide",
-    "count": 90,
+    "count": 89,
     "color": "currentColor"
    },
    {
@@ -282,7 +282,7 @@
    },
    {
     "name": "HTML",
-    "count": 7,
+    "count": 8,
     "color": "#e34c26"
    },
    {
@@ -364,12 +364,12 @@
   "orgCommits": [
    {
     "name": "almide",
-    "count": 22650,
+    "count": 22655,
     "of": 32
    },
    {
     "name": "O6lvl4",
-    "count": 3277,
+    "count": 3280,
     "of": 125
    },
    {
@@ -407,7 +407,7 @@
    },
    {
     "name": "2026",
-    "count": 26707
+    "count": 26715
    }
   ]
  },
@@ -423,7 +423,7 @@
      "label": "Repositories"
     },
     {
-     "value": "22,421",
+     "value": "22,426",
      "label": "Commits"
     },
     {
@@ -438,7 +438,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 22421
+     "count": 22426
     }
    ],
    "works": [
@@ -600,7 +600,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "86"
+       "value": "87"
       },
       {
        "label": "Started",
@@ -622,7 +622,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-03"
+      "date": "2026-12-05"
      }
     },
     {
@@ -670,19 +670,19 @@
      "title": "almide-dojo",
      "titleEn": "Daily measurement of how often LLM-written code survives modification in Almide, with a harness written in Almide.",
      "date": "Dec 2026",
-     "format": "Almide",
+     "format": "HTML",
      "credit": "almide",
      "url": "https://github.com/almide/almide-dojo",
      "tags": [
-      "Almide",
       "HTML",
+      "Almide",
       "Shell",
       "almide"
      ],
      "stats": [
       {
        "label": "Commits",
-       "value": "632"
+       "value": "633"
       },
       {
        "label": "Started",
@@ -700,7 +700,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-04"
+      "date": "2026-12-05"
      }
     },
     {
@@ -1018,7 +1018,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "49"
+       "value": "52"
       },
       {
        "label": "Started",
@@ -1036,7 +1036,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-04"
+      "date": "2026-12-05"
      }
     },
     {
@@ -5029,7 +5029,7 @@
      "label": "Repositories"
     },
     {
-     "value": "250",
+     "value": "252",
      "label": "Commits"
     },
     {
@@ -5044,7 +5044,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 250
+     "count": 252
     }
    ],
    "works": [
@@ -5110,7 +5110,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "119"
+       "value": "120"
       },
       {
        "label": "Started",
@@ -5128,7 +5128,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-04"
+      "date": "2026-12-05"
      }
     },
     {
@@ -5148,7 +5148,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "70"
+       "value": "71"
       },
       {
        "label": "Started",
@@ -5166,7 +5166,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-02"
+      "date": "2026-12-05"
      }
     },
     {
@@ -6715,7 +6715,7 @@
      "label": "Repositories"
     },
     {
-     "value": "671",
+     "value": "672",
      "label": "Commits"
     },
     {
@@ -6746,7 +6746,7 @@
     },
     {
      "name": "2026",
-     "count": 522
+     "count": 523
     }
    ],
    "works": [
@@ -6934,7 +6934,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "168"
+       "value": "169"
       },
       {
        "label": "Started",
@@ -6948,7 +6948,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-04"
+      "date": "2026-12-05"
      }
     },
     {

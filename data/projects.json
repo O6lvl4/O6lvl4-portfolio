@@ -1237,12 +1237,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 168,
+  "commits": 169,
   "years": {
-   "2026": 168
+   "2026": 169
   },
   "first": "2026-10-07",
-  "last": "2026-12-04",
+  "last": "2026-12-05",
   "topics": [],
   "plate": "code",
   "sample": {
@@ -1342,12 +1342,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 119,
+  "commits": 120,
   "years": {
-   "2026": 119
+   "2026": 120
   },
   "first": "2026-09-07",
-  "last": "2026-12-04",
+  "last": "2026-12-05",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -1769,12 +1769,12 @@
    "Python"
   ],
   "stars": 0,
-  "commits": 70,
+  "commits": 71,
   "years": {
-   "2026": 70
+   "2026": 71
   },
   "first": "2026-09-14",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -3798,12 +3798,12 @@
    "CSS"
   ],
   "stars": 1,
-  "commits": 86,
+  "commits": 87,
   "years": {
-   "2026": 86
+   "2026": 87
   },
   "first": "2026-03-27",
-  "last": "2026-12-03",
+  "last": "2026-12-05",
   "topics": [
    "almide",
    "documentation"
@@ -3856,19 +3856,19 @@
   "site": "https://almide.github.io/almide-dojo/",
   "lead": "Daily modification-survival-rate (MSR) measurement ground for Almide. Harness written in Almide itself.",
   "heading": "Almide Dojo",
-  "language": "Almide",
+  "language": "HTML",
   "languages": [
-   "Almide",
    "HTML",
+   "Almide",
    "Shell"
   ],
   "stars": 0,
-  "commits": 632,
+  "commits": 633,
   "years": {
-   "2026": 632
+   "2026": 633
   },
   "first": "2026-04-12",
-  "last": "2026-12-04",
+  "last": "2026-12-05",
   "license": "MIT",
   "topics": [
    "almide",
@@ -4306,12 +4306,12 @@
    "JavaScript"
   ],
   "stars": 0,
-  "commits": 49,
+  "commits": 52,
   "years": {
-   "2026": 49
+   "2026": 52
   },
   "first": "2026-11-10",
-  "last": "2026-12-04",
+  "last": "2026-12-05",
   "topics": [],
   "plate": "site",
   "sample": {
