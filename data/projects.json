@@ -773,6 +773,42 @@
   "score": 9.6
  },
  {
+  "full": "O6lvl4/pqc-litmus",
+  "owner": "O6lvl4",
+  "name": "pqc-litmus",
+  "url": "https://github.com/O6lvl4/pqc-litmus",
+  "site": "https://o6lvl4.github.io/pqc-litmus/",
+  "lead": "Check your site's certificate and key exchange: a web page, a command, an API and a Claude Code skill. Shows whether the change that was given a date after the U.S. government's December 2026 statement applies to you.",
+  "heading": "pqc-litmus",
+  "language": "Go",
+  "languages": [
+   "Go",
+   "Almide",
+   "TypeScript"
+  ],
+  "stars": 0,
+  "commits": 32,
+  "years": {
+   "2026": 32
+  },
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "tag": "v0.2.0",
+  "release": {
+   "tag": "v0.2.0",
+   "url": "https://github.com/O6lvl4/pqc-litmus/releases/tag/v0.2.0",
+   "publishedAt": "2026-12-06T08:10:13Z"
+  },
+  "license": "MIT",
+  "topics": [],
+  "plate": "site",
+  "sample": {
+   "lang": "",
+   "code": "$ cd web\n$ pnpm install\n$ echo 'VITE_PQC_LITMUS_API=http://127.0.0.1:8787' > .env.local   # when using an API on your own machine\n$ pnpm dev\n$ pnpm run build:pages   # build in the form that is published; dist/ gets a page for each language and an entry page"
+  },
+  "score": 9.6
+ },
+ {
   "full": "O6lvl4/aitrium",
   "owner": "O6lvl4",
   "name": "aitrium",
@@ -1237,12 +1273,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 169,
+  "commits": 170,
   "years": {
-   "2026": 169
+   "2026": 170
   },
   "first": "2026-10-07",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "topics": [],
   "plate": "code",
   "sample": {
@@ -1342,12 +1378,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 120,
+  "commits": 121,
   "years": {
-   "2026": 120
+   "2026": 121
   },
   "first": "2026-09-07",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -1769,12 +1805,12 @@
    "Python"
   ],
   "stars": 0,
-  "commits": 71,
+  "commits": 72,
   "years": {
-   "2026": 71
+   "2026": 72
   },
   "first": "2026-09-14",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -3668,12 +3704,12 @@
    "Shell"
   ],
   "stars": 36,
-  "commits": 19003,
+  "commits": 19168,
   "years": {
-   "2026": 19003
+   "2026": 19168
   },
   "first": "2026-03-07",
-  "last": "2026-12-04",
+  "last": "2026-12-07",
   "tag": "v0.60.0-rc3",
   "release": {
    "tag": "v0.70.2",
@@ -3757,12 +3793,12 @@
    "Python"
   ],
   "stars": 1,
-  "commits": 1971,
+  "commits": 1976,
   "years": {
-   "2026": 1971
+   "2026": 1976
   },
   "first": "2026-03-07",
-  "last": "2026-12-03",
+  "last": "2026-12-06",
   "tag": "v1.0.0",
   "release": {
    "tag": "v1.0.0",
@@ -3863,12 +3899,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 633,
+  "commits": 634,
   "years": {
-   "2026": 633
+   "2026": 634
   },
   "first": "2026-04-12",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "license": "MIT",
   "topics": [
    "almide",
@@ -3910,37 +3946,6 @@
    "code": "# One-time: download the model into weights/\n#   huggingface-cli download prism-ml/Bonsai-1.7B-gguf --local-dir weights\n\nnpm install  # pulls @huggingface/transformers for the tokenizer + decode\n\nalmide build --fast --target wasm \\\n  examples/bonsai_wasm_entry.almd -o docs/bonsai.wasm\n\n# Greedy (matches path 1 / path 4 in bench_verify_kv)\nnode bench/bench_wasm_kv_stream.mjs\n\n# Chat-template mode (what the browser uses)\nCHAT=1 TEMP=0.8 TOP_K=40 PENALTY=1.3 DECODE=1 \\\n  node bench/bench_wasm_kv_stream.mjs"
   },
   "score": 10.7
- },
- {
-  "full": "almide/almide-grammar",
-  "owner": "almide",
-  "name": "almide-grammar",
-  "url": "https://github.com/almide/almide-grammar",
-  "lead": "Single source of truth for Almide language grammar — keywords, operators, precedence.",
-  "heading": "almide-grammar",
-  "language": "Almide",
-  "languages": [
-   "Almide"
-  ],
-  "stars": 0,
-  "commits": 29,
-  "years": {
-   "2026": 29
-  },
-  "first": "2026-03-13",
-  "last": "2026-09-07",
-  "tag": "v0.1.0",
-  "topics": [
-   "almide",
-   "grammar",
-   "syntax-highlighting"
-  ],
-  "plate": "code",
-  "sample": {
-   "lang": "toml",
-   "code": "[dependencies]\nalmide-grammar = { git = \"https://github.com/almide/almide-grammar\" }"
-  },
-  "score": 9.6
  },
  {
   "full": "almide/vscode-almide",
@@ -4260,6 +4265,37 @@
   "score": 8.7
  },
  {
+  "full": "almide/almide-grammar",
+  "owner": "almide",
+  "name": "almide-grammar",
+  "url": "https://github.com/almide/almide-grammar",
+  "lead": "Single source of truth for Almide language grammar — keywords, operators, precedence.",
+  "heading": "almide-grammar",
+  "language": "Almide",
+  "languages": [
+   "Almide"
+  ],
+  "stars": 0,
+  "commits": 29,
+  "years": {
+   "2026": 29
+  },
+  "first": "2026-03-13",
+  "last": "2026-09-07",
+  "tag": "v0.1.0",
+  "topics": [
+   "almide",
+   "grammar",
+   "syntax-highlighting"
+  ],
+  "plate": "code",
+  "sample": {
+   "lang": "toml",
+   "code": "[dependencies]\nalmide-grammar = { git = \"https://github.com/almide/almide-grammar\" }"
+  },
+  "score": 7.6
+ },
+ {
   "full": "almide/almide-lander",
   "owner": "almide",
   "name": "almide-lander",
@@ -4306,19 +4342,19 @@
    "JavaScript"
   ],
   "stars": 0,
-  "commits": 52,
+  "commits": 57,
   "years": {
-   "2026": 52
+   "2026": 57
   },
   "first": "2026-11-10",
-  "last": "2026-12-05",
+  "last": "2026-12-07",
   "topics": [],
   "plate": "site",
   "sample": {
    "lang": "sh",
    "code": "npm ci\nnpm test\nnpx playwright install chromium\nnpm run verify"
   },
-  "score": 6
+  "score": 6.1
  },
  {
   "full": "almide/almide-wasm-bindgen",

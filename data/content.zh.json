@@ -12,7 +12,7 @@
   "name": "O6lvl4",
   "realName": "本寺广海",
   "nameEn": "PUBLIC WORK",
-  "life": "197 repos",
+  "life": "198 repos",
   "avatar": "assets/avatar.png",
   "role": "从语言开始，构建开发工具。",
   "ogham": {
@@ -105,9 +105,9 @@
   "first": true
  },
  "home": {
-  "kicker": "公开仓库 197 个",
+  "kicker": "公开仓库 198 个",
   "lead": "我开发Almide，以及供开发者和编程智能体使用的工具。",
-  "note": "这一页并列了 197 个公开仓库。每个图版都取自项目本身：作者设置的预览图、站点的画面、命令的输出，或 README 的摘要。",
+  "note": "这一页并列了 198 个公开仓库。每个图版都取自项目本身：作者设置的预览图、站点的画面、命令的输出，或 README 的摘要。",
   "description": "需要的工具，我从语言开始造。设计静态类型语言 Almide，并在它之上构建读代码的工具、智能体的运行环境和 LLM 的底层设施。"
  },
  "landing": {
@@ -119,11 +119,11 @@
    {
     "heading": "常写的语言",
     "items": [
-     "Almide（105）",
+     "Almide（106）",
      "Python（40）",
      "Shell（36）",
      "JavaScript（34）",
-     "TypeScript（32）"
+     "TypeScript（33）"
     ]
    },
    {
@@ -142,8 +142,8 @@
   "timeline": [
    {
     "period": "2026年",
-    "title": "开始了 164 个",
-    "lead": "almide、porta、als、sprid 等 160 个",
+    "title": "开始了 165 个",
+    "lead": "almide、porta、als、sprid 等 161 个",
     "tags": [
      "Rust",
      "Almide"
@@ -218,7 +218,7 @@
    },
    {
     "key": "最近更新",
-    "value": "cyber-incident-chronicle · 2026年12月"
+    "value": "almide · 2026年12月"
    },
    {
     "key": "用 Almide 写的比例",
@@ -233,11 +233,11 @@
   ],
   "figures": [
    {
-    "value": "197",
+    "value": "198",
     "label": "公开仓库"
    },
    {
-    "value": "26,960",
+    "value": "27,171",
     "label": "提交"
    },
    {
@@ -262,7 +262,7 @@
    },
    {
     "name": "Go",
-    "count": 15,
+    "count": 16,
     "color": "#00add8"
    },
    {
@@ -342,7 +342,7 @@
   "orgs": [
    {
     "name": "O6lvl4",
-    "count": 125
+    "count": 126
    },
    {
     "name": "almide",
@@ -364,13 +364,13 @@
   "orgCommits": [
    {
     "name": "almide",
-    "count": 22655,
+    "count": 22831,
     "of": 32
    },
    {
     "name": "O6lvl4",
-    "count": 3280,
-    "of": 125
+    "count": 3315,
+    "of": 126
    },
    {
     "name": "almide-graphics",
@@ -407,7 +407,7 @@
    },
    {
     "name": "2026",
-    "count": 26715
+    "count": 26926
    }
   ]
  },
@@ -423,7 +423,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "22,426",
+     "value": "22,602",
      "label": "提交"
     },
     {
@@ -438,7 +438,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 22426
+     "count": 22602
     }
    ],
    "works": [
@@ -468,7 +468,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "19,003"
+       "value": "19,168"
       },
       {
        "label": "首次",
@@ -494,7 +494,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-04"
+      "date": "2026-12-07"
      }
     },
     {
@@ -515,7 +515,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "1,971"
+       "value": "1,976"
       },
       {
        "label": "首次",
@@ -537,7 +537,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-03"
+      "date": "2026-12-06"
      }
     },
     {
@@ -682,7 +682,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "633"
+       "value": "634"
       },
       {
        "label": "首次",
@@ -700,46 +700,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-05"
-     }
-    },
-    {
-     "image": "",
-     "id": "almide/almide-grammar",
-     "title": "almide-grammar",
-     "titleEn": "Almide语法定义的唯一来源模块",
-     "date": "2026年9月",
-     "format": "Almide",
-     "credit": "almide",
-     "url": "https://github.com/almide/almide-grammar",
-     "tags": [
-      "Almide",
-      "almide",
-      "grammar",
-      "syntax-highlighting"
-     ],
-     "stats": [
-      {
-       "label": "提交",
-       "value": "29"
-      },
-      {
-       "label": "首次",
-       "value": "2026年3月"
-      },
-      {
-       "label": "标签",
-       "value": "v0.1.0"
-      }
-     ],
-     "links": [
-      {
-       "label": "仓库",
-       "href": "https://github.com/almide/almide-grammar"
-      }
-     ],
-     "order": {
-      "date": "2026-09-07"
+      "date": "2026-12-06"
      }
     },
     {
@@ -934,6 +895,45 @@
     },
     {
      "image": "",
+     "id": "almide/almide-grammar",
+     "title": "almide-grammar",
+     "titleEn": "Almide语法定义的唯一来源模块",
+     "date": "2026年9月",
+     "format": "Almide",
+     "credit": "almide",
+     "url": "https://github.com/almide/almide-grammar",
+     "tags": [
+      "Almide",
+      "almide",
+      "grammar",
+      "syntax-highlighting"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "29"
+      },
+      {
+       "label": "首次",
+       "value": "2026年3月"
+      },
+      {
+       "label": "标签",
+       "value": "v0.1.0"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/almide/almide-grammar"
+      }
+     ],
+     "order": {
+      "date": "2026-09-07"
+     }
+    },
+    {
+     "image": "",
      "id": "O6lvl4/arlk",
      "title": "arlk",
      "titleEn": "用Almide编写、追踪证明前提的语言",
@@ -1018,7 +1018,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "52"
+       "value": "57"
       },
       {
        "label": "首次",
@@ -1036,7 +1036,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-05"
+      "date": "2026-12-07"
      }
     },
     {
@@ -5029,7 +5029,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "252",
+     "value": "254",
      "label": "提交"
     },
     {
@@ -5044,7 +5044,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 252
+     "count": 254
     }
    ],
    "works": [
@@ -5110,7 +5110,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "120"
+       "value": "121"
       },
       {
        "label": "首次",
@@ -5128,7 +5128,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-05"
+      "date": "2026-12-06"
      }
     },
     {
@@ -5148,7 +5148,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "71"
+       "value": "72"
       },
       {
        "label": "首次",
@@ -5166,7 +5166,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-05"
+      "date": "2026-12-06"
      }
     },
     {
@@ -6711,11 +6711,11 @@
    "intro": "碰过、比过、留着的东西：用自制语言发出的声音（almide-audio-poc）与用它写的追踪（almide-otel-demo）、Go 各版本写法的对照（go1.26-vs-go1.27、go1.27-vs-almide），以及按语言、按框架留下的模板与练习。留着是因为下次撞到同一面墙时，这些记录有用",
    "figures": [
     {
-     "value": "35",
+     "value": "36",
      "label": "公开仓库"
     },
     {
-     "value": "672",
+     "value": "705",
      "label": "提交"
     },
     {
@@ -6746,7 +6746,7 @@
     },
     {
      "name": "2026",
-     "count": 523
+     "count": 556
     }
    ],
    "works": [
@@ -6844,6 +6844,48 @@
     },
     {
      "image": "",
+     "id": "O6lvl4/pqc-litmus",
+     "title": "pqc-litmus",
+     "titleEn": "Check your site's certificate and key exchange: a web page, a command, an API and a Claude Code skill. Shows whether the change that was given a date after the U.S. government's December 2026 statement applies to you.",
+     "date": "2026年12月",
+     "format": "Go",
+     "credit": "O6lvl4",
+     "url": "https://github.com/O6lvl4/pqc-litmus",
+     "tags": [
+      "Go",
+      "Almide",
+      "TypeScript"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "32"
+      },
+      {
+       "label": "首次",
+       "value": "2026年12月"
+      },
+      {
+       "label": "发行版",
+       "value": "v0.2.0"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/O6lvl4/pqc-litmus"
+      },
+      {
+       "label": "站点",
+       "href": "https://o6lvl4.github.io/pqc-litmus/"
+      }
+     ],
+     "order": {
+      "date": "2026-12-06"
+     }
+    },
+    {
+     "image": "",
      "id": "O6lvl4/aitrium",
      "title": "aitrium",
      "titleEn": "由内核隔离编程智能体工具的运行环境",
@@ -6934,7 +6976,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "169"
+       "value": "170"
       },
       {
        "label": "首次",
@@ -6948,7 +6990,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-05"
+      "date": "2026-12-06"
      }
     },
     {

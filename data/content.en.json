@@ -12,7 +12,7 @@
   "name": "O6lvl4",
   "realName": "Hiromi Motodera",
   "nameEn": "PUBLIC WORK",
-  "life": "197 repos",
+  "life": "198 repos",
   "avatar": "assets/avatar.png",
   "role": "Building developer tools, from the language up.",
   "ogham": {
@@ -105,9 +105,9 @@
   "first": true
  },
  "home": {
-  "kicker": "197 public repositories",
+  "kicker": "198 public repositories",
   "lead": "I build Almide and tools for the people and agents writing code.",
-  "note": "197 public repositories, side by side. Each plate is drawn from the project itself: the preview its author set for it, its site as it renders, its command as it answers, or what its README says it does.",
+  "note": "198 public repositories, side by side. Each plate is drawn from the project itself: the preview its author set for it, its site as it renders, its command as it answers, or what its README says it does.",
   "description": "I build the tools I work with, starting with the language itself — Almide, and the code readers, agent runtimes and LLM groundwork that run on it."
  },
  "landing": {
@@ -119,11 +119,11 @@
    {
     "heading": "Most written",
     "items": [
-     "Almide（105）",
+     "Almide（106）",
      "Python（40）",
      "Shell（36）",
      "JavaScript（34）",
-     "TypeScript（32）"
+     "TypeScript（33）"
     ]
    },
    {
@@ -142,8 +142,8 @@
   "timeline": [
    {
     "period": "2026",
-    "title": "164 started",
-    "lead": "almide, porta, als, sprid and 160 more",
+    "title": "165 started",
+    "lead": "almide, porta, als, sprid and 161 more",
     "tags": [
      "Rust",
      "Almide"
@@ -218,7 +218,7 @@
    },
    {
     "key": "Last touched",
-    "value": "cyber-incident-chronicle · Dec 2026"
+    "value": "almide · Dec 2026"
    },
    {
     "key": "Written in Almide",
@@ -233,11 +233,11 @@
   ],
   "figures": [
    {
-    "value": "197",
+    "value": "198",
     "label": "Repositories"
    },
    {
-    "value": "26,960",
+    "value": "27,171",
     "label": "Commits"
    },
    {
@@ -262,7 +262,7 @@
    },
    {
     "name": "Go",
-    "count": 15,
+    "count": 16,
     "color": "#00add8"
    },
    {
@@ -342,7 +342,7 @@
   "orgs": [
    {
     "name": "O6lvl4",
-    "count": 125
+    "count": 126
    },
    {
     "name": "almide",
@@ -364,13 +364,13 @@
   "orgCommits": [
    {
     "name": "almide",
-    "count": 22655,
+    "count": 22831,
     "of": 32
    },
    {
     "name": "O6lvl4",
-    "count": 3280,
-    "of": 125
+    "count": 3315,
+    "of": 126
    },
    {
     "name": "almide-graphics",
@@ -407,7 +407,7 @@
    },
    {
     "name": "2026",
-    "count": 26715
+    "count": 26926
    }
   ]
  },
@@ -423,7 +423,7 @@
      "label": "Repositories"
     },
     {
-     "value": "22,426",
+     "value": "22,602",
      "label": "Commits"
     },
     {
@@ -438,7 +438,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 22426
+     "count": 22602
     }
    ],
    "works": [
@@ -468,7 +468,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "19,003"
+       "value": "19,168"
       },
       {
        "label": "Started",
@@ -494,7 +494,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-04"
+      "date": "2026-12-07"
      }
     },
     {
@@ -515,7 +515,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "1,971"
+       "value": "1,976"
       },
       {
        "label": "Started",
@@ -537,7 +537,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-03"
+      "date": "2026-12-06"
      }
     },
     {
@@ -682,7 +682,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "633"
+       "value": "634"
       },
       {
        "label": "Started",
@@ -700,46 +700,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-05"
-     }
-    },
-    {
-     "image": "",
-     "id": "almide/almide-grammar",
-     "title": "almide-grammar",
-     "titleEn": "Single source of truth for Almide syntax: keywords, operators, precedence and TextMate scopes.",
-     "date": "Sep 2026",
-     "format": "Almide",
-     "credit": "almide",
-     "url": "https://github.com/almide/almide-grammar",
-     "tags": [
-      "Almide",
-      "almide",
-      "grammar",
-      "syntax-highlighting"
-     ],
-     "stats": [
-      {
-       "label": "Commits",
-       "value": "29"
-      },
-      {
-       "label": "Started",
-       "value": "Mar 2026"
-      },
-      {
-       "label": "Tag",
-       "value": "v0.1.0"
-      }
-     ],
-     "links": [
-      {
-       "label": "Repository",
-       "href": "https://github.com/almide/almide-grammar"
-      }
-     ],
-     "order": {
-      "date": "2026-09-07"
+      "date": "2026-12-06"
      }
     },
     {
@@ -934,6 +895,45 @@
     },
     {
      "image": "",
+     "id": "almide/almide-grammar",
+     "title": "almide-grammar",
+     "titleEn": "Single source of truth for Almide syntax: keywords, operators, precedence and TextMate scopes.",
+     "date": "Sep 2026",
+     "format": "Almide",
+     "credit": "almide",
+     "url": "https://github.com/almide/almide-grammar",
+     "tags": [
+      "Almide",
+      "almide",
+      "grammar",
+      "syntax-highlighting"
+     ],
+     "stats": [
+      {
+       "label": "Commits",
+       "value": "29"
+      },
+      {
+       "label": "Started",
+       "value": "Mar 2026"
+      },
+      {
+       "label": "Tag",
+       "value": "v0.1.0"
+      }
+     ],
+     "links": [
+      {
+       "label": "Repository",
+       "href": "https://github.com/almide/almide-grammar"
+      }
+     ],
+     "order": {
+      "date": "2026-09-07"
+     }
+    },
+    {
+     "image": "",
      "id": "O6lvl4/arlk",
      "title": "arlk",
      "titleEn": "A proof language in Almide that tracks the assumptions behind checked proofs",
@@ -1018,7 +1018,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "52"
+       "value": "57"
       },
       {
        "label": "Started",
@@ -1036,7 +1036,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-05"
+      "date": "2026-12-07"
      }
     },
     {
@@ -5029,7 +5029,7 @@
      "label": "Repositories"
     },
     {
-     "value": "252",
+     "value": "254",
      "label": "Commits"
     },
     {
@@ -5044,7 +5044,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 252
+     "count": 254
     }
    ],
    "works": [
@@ -5110,7 +5110,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "120"
+       "value": "121"
       },
       {
        "label": "Started",
@@ -5128,7 +5128,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-05"
+      "date": "2026-12-06"
      }
     },
     {
@@ -5148,7 +5148,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "71"
+       "value": "72"
       },
       {
        "label": "Started",
@@ -5166,7 +5166,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-05"
+      "date": "2026-12-06"
      }
     },
     {
@@ -6711,11 +6711,11 @@
    "intro": "Touched, compared and left standing: sound made with my own language (almide-audio-poc) and tracing written in it (almide-otel-demo), the way Go reads from version to version (go1.26-vs-go1.27, go1.27-vs-almide), and a template or a study per language and per framework. They are kept because the next time the same wall comes up, the record helps.",
    "figures": [
     {
-     "value": "35",
+     "value": "36",
      "label": "Repositories"
     },
     {
-     "value": "672",
+     "value": "705",
      "label": "Commits"
     },
     {
@@ -6746,7 +6746,7 @@
     },
     {
      "name": "2026",
-     "count": 523
+     "count": 556
     }
    ],
    "works": [
@@ -6844,6 +6844,48 @@
     },
     {
      "image": "",
+     "id": "O6lvl4/pqc-litmus",
+     "title": "pqc-litmus",
+     "titleEn": "Check your site's certificate and key exchange: a web page, a command, an API and a Claude Code skill. Shows whether the change that was given a date after the U.S. government's December 2026 statement applies to you.",
+     "date": "Dec 2026",
+     "format": "Go",
+     "credit": "O6lvl4",
+     "url": "https://github.com/O6lvl4/pqc-litmus",
+     "tags": [
+      "Go",
+      "Almide",
+      "TypeScript"
+     ],
+     "stats": [
+      {
+       "label": "Commits",
+       "value": "32"
+      },
+      {
+       "label": "Started",
+       "value": "Dec 2026"
+      },
+      {
+       "label": "Release",
+       "value": "v0.2.0"
+      }
+     ],
+     "links": [
+      {
+       "label": "Repository",
+       "href": "https://github.com/O6lvl4/pqc-litmus"
+      },
+      {
+       "label": "Site",
+       "href": "https://o6lvl4.github.io/pqc-litmus/"
+      }
+     ],
+     "order": {
+      "date": "2026-12-06"
+     }
+    },
+    {
+     "image": "",
      "id": "O6lvl4/aitrium",
      "title": "aitrium",
      "titleEn": "A runtime that confines a coding agent's tools with the operating system's kernel",
@@ -6934,7 +6976,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "169"
+       "value": "170"
       },
       {
        "label": "Started",
@@ -6948,7 +6990,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-05"
+      "date": "2026-12-06"
      }
     },
     {
