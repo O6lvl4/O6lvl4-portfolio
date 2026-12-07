@@ -5328,5 +5328,31 @@
     "记录试验、采纳决定和费用"
    ]
   }
+ },
+ "O6lvl4/pqc-litmus": {
+  "ja": {
+   "what": "WebサイトのTLS証明書と鍵交換方式を確認するツール",
+   "points": [
+    "発行元CAと証明書の有効期限を表示",
+    "耐量子ハイブリッド鍵交換の確認",
+    "CLIで複数サイトを一括確認"
+   ]
+  },
+  "en": {
+   "what": "Check a website’s TLS certificate and key exchange method.",
+   "points": [
+    "Issuing CA and certificate expiry",
+    "Post-quantum hybrid key exchange check",
+    "Batch site checks from the CLI"
+   ]
+  },
+  "zh": {
+   "what": "检查网站的TLS证书和密钥交换方式",
+   "points": [
+    "显示签发机构和证书有效期",
+    "检查后量子混合密钥交换",
+    "命令行批量检查网站"
+   ]
+  }
  }
 }
