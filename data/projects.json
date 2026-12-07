@@ -743,6 +743,42 @@
   "score": 9.8
  },
  {
+  "full": "O6lvl4/pqc-litmus",
+  "owner": "O6lvl4",
+  "name": "pqc-litmus",
+  "url": "https://github.com/O6lvl4/pqc-litmus",
+  "site": "https://o6lvl4.github.io/pqc-litmus/",
+  "lead": "Check your site's certificate and key exchange: a web page, a command, an API and a Claude Code skill. Shows whether the change that was given a date after the U.S. government's December 2026 statement applies to you.",
+  "heading": "pqc-litmus",
+  "language": "Go",
+  "languages": [
+   "Go",
+   "Almide",
+   "TypeScript"
+  ],
+  "stars": 0,
+  "commits": 36,
+  "years": {
+   "2026": 36
+  },
+  "first": "2026-12-06",
+  "last": "2026-12-07",
+  "tag": "v0.2.1",
+  "release": {
+   "tag": "v0.2.1",
+   "url": "https://github.com/O6lvl4/pqc-litmus/releases/tag/v0.2.1",
+   "publishedAt": "2026-12-06T23:01:32Z"
+  },
+  "license": "MIT",
+  "topics": [],
+  "plate": "site",
+  "sample": {
+   "lang": "",
+   "code": "$ go install github.com/O6lvl4/pqc-litmus/cmd/pqc-litmus@latest          # install it\n$ go run github.com/O6lvl4/pqc-litmus/cmd/pqc-litmus@latest example.com  # run it once without installing it"
+  },
+  "score": 9.7
+ },
+ {
   "full": "O6lvl4/gramide-typescript",
   "owner": "O6lvl4",
   "name": "gramide-typescript",
@@ -769,42 +805,6 @@
   "sample": {
    "lang": "",
    "code": "gramide_typescript check   src/*.ts      exit 0 if it parses, else `file:line:col: unexpected X (expected …)`\ngramide_typescript outline app.ts        `L12-40 class Widget`, `  L20-24 method Widget.render`, `L50-61 interface Props`\ngramide_typescript symbols app.ts        versioned JSON names, owners, line and byte ranges\ngramide_typescript tags    app.ts        definitions and references: a repo map's input\ngramide_typescript map .   --budget 1024 --task \"fix the retry\""
-  },
-  "score": 9.6
- },
- {
-  "full": "O6lvl4/pqc-litmus",
-  "owner": "O6lvl4",
-  "name": "pqc-litmus",
-  "url": "https://github.com/O6lvl4/pqc-litmus",
-  "site": "https://o6lvl4.github.io/pqc-litmus/",
-  "lead": "Check your site's certificate and key exchange: a web page, a command, an API and a Claude Code skill. Shows whether the change that was given a date after the U.S. government's December 2026 statement applies to you.",
-  "heading": "pqc-litmus",
-  "language": "Go",
-  "languages": [
-   "Go",
-   "Almide",
-   "TypeScript"
-  ],
-  "stars": 0,
-  "commits": 32,
-  "years": {
-   "2026": 32
-  },
-  "first": "2026-12-06",
-  "last": "2026-12-06",
-  "tag": "v0.2.0",
-  "release": {
-   "tag": "v0.2.0",
-   "url": "https://github.com/O6lvl4/pqc-litmus/releases/tag/v0.2.0",
-   "publishedAt": "2026-12-06T08:10:13Z"
-  },
-  "license": "MIT",
-  "topics": [],
-  "plate": "site",
-  "sample": {
-   "lang": "",
-   "code": "$ cd web\n$ pnpm install\n$ echo 'VITE_PQC_LITMUS_API=http://127.0.0.1:8787' > .env.local   # when using an API on your own machine\n$ pnpm dev\n$ pnpm run build:pages   # build in the form that is published; dist/ gets a page for each language and an entry page"
   },
   "score": 9.6
  },
@@ -1273,12 +1273,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 170,
+  "commits": 171,
   "years": {
-   "2026": 170
+   "2026": 171
   },
   "first": "2026-10-07",
-  "last": "2026-12-06",
+  "last": "2026-12-07",
   "topics": [],
   "plate": "code",
   "sample": {
@@ -1378,12 +1378,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 121,
+  "commits": 122,
   "years": {
-   "2026": 121
+   "2026": 122
   },
   "first": "2026-09-07",
-  "last": "2026-12-06",
+  "last": "2026-12-07",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -1758,6 +1758,35 @@
   "score": 7
  },
  {
+  "full": "O6lvl4/agent-bench-matrix",
+  "owner": "O6lvl4",
+  "name": "agent-bench-matrix",
+  "url": "https://github.com/O6lvl4/agent-bench-matrix",
+  "site": "https://o6lvl4.github.io/agent-bench-matrix/",
+  "lead": "エージェント向けベンチマークの公開リーダーボードを、モデル・エージェント別に一枚の表へ。数字はすべて各ボードの公開データから取得し、出典付き。",
+  "heading": "Agent Bench Matrix",
+  "language": "JavaScript",
+  "languages": [
+   "JavaScript",
+   "HTML",
+   "Python"
+  ],
+  "stars": 0,
+  "commits": 73,
+  "years": {
+   "2026": 73
+  },
+  "first": "2026-09-14",
+  "last": "2026-12-07",
+  "topics": [],
+  "plate": "site",
+  "sample": {
+   "lang": "",
+   "code": "z(表, モデル) ≒ b(表) + s(表) × a(モデル)\n```\n\n`z` は表ごとに標準化した実測値(高いほど良い向きに揃えたもの)、`a` がモデルの実力、`s` はその表が実力差をどれだけ広げて見せるか、`b` はその表の水準です。`a` と `(b, s)` を交互に最小二乗で解き、`a` を平均50・標準偏差10に直したものが「戦闘力」です。分野ごとにも同じ当てはめをします。\n\n- 実測が3モデルに満たない表と、全員が同じ値の表は、順位を語らないので使いません。\n- 実測の少ないモデルは、説明できなかった残差の大きさに応じて真ん中へ寄せます(縮約)。1回の結果だけで上位に来ない代わりに、誤差が大きく出ます。\n- 空きセルの推定値は、その分野の当てはめをその表の目盛りに戻し、そのボードが実際に見た範囲に収めたものです。\n- **これは推定であって実測ではありません。** ページでは書式を分け、データでも `fit` として実測の表とは別に置いています。`data/tables/` に推定値が混ざることはありません。\n\n## データ"
+  },
+  "score": 6.5
+ },
+ {
   "full": "O6lvl4/llmine",
   "owner": "O6lvl4",
   "name": "llmine",
@@ -1789,35 +1818,6 @@
    "code": "npm install -g llmine\n```\n\n### Install from Source\n\n#### 1. Clone the repository"
   },
   "score": 6.5
- },
- {
-  "full": "O6lvl4/agent-bench-matrix",
-  "owner": "O6lvl4",
-  "name": "agent-bench-matrix",
-  "url": "https://github.com/O6lvl4/agent-bench-matrix",
-  "site": "https://o6lvl4.github.io/agent-bench-matrix/",
-  "lead": "エージェント向けベンチマークの公開リーダーボードを、モデル・エージェント別に一枚の表へ。数字はすべて各ボードの公開データから取得し、出典付き。",
-  "heading": "Agent Bench Matrix",
-  "language": "JavaScript",
-  "languages": [
-   "JavaScript",
-   "HTML",
-   "Python"
-  ],
-  "stars": 0,
-  "commits": 72,
-  "years": {
-   "2026": 72
-  },
-  "first": "2026-09-14",
-  "last": "2026-12-06",
-  "topics": [],
-  "plate": "site",
-  "sample": {
-   "lang": "",
-   "code": "z(表, モデル) ≒ b(表) + s(表) × a(モデル)\n```\n\n`z` は表ごとに標準化した実測値(高いほど良い向きに揃えたもの)、`a` がモデルの実力、`s` はその表が実力差をどれだけ広げて見せるか、`b` はその表の水準です。`a` と `(b, s)` を交互に最小二乗で解き、`a` を平均50・標準偏差10に直したものが「戦闘力」です。分野ごとにも同じ当てはめをします。\n\n- 実測が3モデルに満たない表と、全員が同じ値の表は、順位を語らないので使いません。\n- 実測の少ないモデルは、説明できなかった残差の大きさに応じて真ん中へ寄せます(縮約)。1回の結果だけで上位に来ない代わりに、誤差が大きく出ます。\n- 空きセルの推定値は、その分野の当てはめをその表の目盛りに戻し、そのボードが実際に見た範囲に収めたものです。\n- **これは推定であって実測ではありません。** ページでは書式を分け、データでも `fit` として実測の表とは別に置いています。`data/tables/` に推定値が混ざることはありません。\n\n## データ"
-  },
-  "score": 6.4
  },
  {
   "full": "O6lvl4/homebrew-tap",
@@ -3704,9 +3704,9 @@
    "Shell"
   ],
   "stars": 36,
-  "commits": 19168,
+  "commits": 19392,
   "years": {
-   "2026": 19168
+   "2026": 19392
   },
   "first": "2026-03-07",
   "last": "2026-12-07",
@@ -3793,12 +3793,12 @@
    "Python"
   ],
   "stars": 1,
-  "commits": 1976,
+  "commits": 1985,
   "years": {
-   "2026": 1976
+   "2026": 1985
   },
   "first": "2026-03-07",
-  "last": "2026-12-06",
+  "last": "2026-12-07",
   "tag": "v1.0.0",
   "release": {
    "tag": "v1.0.0",
@@ -3899,12 +3899,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 634,
+  "commits": 635,
   "years": {
-   "2026": 634
+   "2026": 635
   },
   "first": "2026-04-12",
-  "last": "2026-12-06",
+  "last": "2026-12-07",
   "license": "MIT",
   "topics": [
    "almide",
@@ -4342,9 +4342,9 @@
    "JavaScript"
   ],
   "stars": 0,
-  "commits": 57,
+  "commits": 60,
   "years": {
-   "2026": 57
+   "2026": 60
   },
   "first": "2026-11-10",
   "last": "2026-12-07",
@@ -4354,7 +4354,7 @@
    "lang": "sh",
    "code": "npm ci\nnpm test\nnpx playwright install chromium\nnpm run verify"
   },
-  "score": 6.1
+  "score": 6.2
  },
  {
   "full": "almide/almide-wasm-bindgen",

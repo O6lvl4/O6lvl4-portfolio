@@ -218,7 +218,7 @@
    },
    {
     "key": "最近更新",
-    "value": "almide · 2026年12月"
+    "value": "pqc-litmus · 2026年12月"
    },
    {
     "key": "用 Almide 写的比例",
@@ -237,7 +237,7 @@
     "label": "公开仓库"
    },
    {
-    "value": "27,171",
+    "value": "27,415",
     "label": "提交"
    },
    {
@@ -364,12 +364,12 @@
   "orgCommits": [
    {
     "name": "almide",
-    "count": 22831,
+    "count": 23068,
     "of": 32
    },
    {
     "name": "O6lvl4",
-    "count": 3315,
+    "count": 3322,
     "of": 126
    },
    {
@@ -407,7 +407,7 @@
    },
    {
     "name": "2026",
-    "count": 26926
+    "count": 27170
    }
   ]
  },
@@ -423,7 +423,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "22,602",
+     "value": "22,839",
      "label": "提交"
     },
     {
@@ -438,7 +438,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 22602
+     "count": 22839
     }
    ],
    "works": [
@@ -468,7 +468,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "19,168"
+       "value": "19,392"
       },
       {
        "label": "首次",
@@ -515,7 +515,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "1,976"
+       "value": "1,985"
       },
       {
        "label": "首次",
@@ -537,7 +537,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-06"
+      "date": "2026-12-07"
      }
     },
     {
@@ -682,7 +682,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "634"
+       "value": "635"
       },
       {
        "label": "首次",
@@ -700,7 +700,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-06"
+      "date": "2026-12-07"
      }
     },
     {
@@ -1018,7 +1018,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "57"
+       "value": "60"
       },
       {
        "label": "首次",
@@ -5029,7 +5029,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "254",
+     "value": "256",
      "label": "提交"
     },
     {
@@ -5044,7 +5044,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 254
+     "count": 256
     }
    ],
    "works": [
@@ -5110,7 +5110,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "121"
+       "value": "122"
       },
       {
        "label": "首次",
@@ -5128,7 +5128,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-06"
+      "date": "2026-12-07"
      }
     },
     {
@@ -5148,7 +5148,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "72"
+       "value": "73"
       },
       {
        "label": "首次",
@@ -5166,7 +5166,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-06"
+      "date": "2026-12-07"
      }
     },
     {
@@ -6715,7 +6715,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "705",
+     "value": "710",
      "label": "提交"
     },
     {
@@ -6746,7 +6746,7 @@
     },
     {
      "name": "2026",
-     "count": 556
+     "count": 561
     }
    ],
    "works": [
@@ -6846,7 +6846,7 @@
      "image": "",
      "id": "O6lvl4/pqc-litmus",
      "title": "pqc-litmus",
-     "titleEn": "Check your site's certificate and key exchange: a web page, a command, an API and a Claude Code skill. Shows whether the change that was given a date after the U.S. government's December 2026 statement applies to you.",
+     "titleEn": "检查网站的TLS证书和密钥交换方式",
      "date": "2026年12月",
      "format": "Go",
      "credit": "O6lvl4",
@@ -6859,7 +6859,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "32"
+       "value": "36"
       },
       {
        "label": "首次",
@@ -6867,7 +6867,7 @@
       },
       {
        "label": "发行版",
-       "value": "v0.2.0"
+       "value": "v0.2.1"
       }
      ],
      "links": [
@@ -6881,7 +6881,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-06"
+      "date": "2026-12-07"
      }
     },
     {
@@ -6976,7 +6976,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "170"
+       "value": "171"
       },
       {
        "label": "首次",
@@ -6990,7 +6990,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-06"
+      "date": "2026-12-07"
      }
     },
     {
