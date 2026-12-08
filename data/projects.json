@@ -1273,12 +1273,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 171,
+  "commits": 172,
   "years": {
-   "2026": 171
+   "2026": 172
   },
   "first": "2026-10-07",
-  "last": "2026-12-07",
+  "last": "2026-12-08",
   "topics": [],
   "plate": "code",
   "sample": {
@@ -1378,19 +1378,19 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 122,
+  "commits": 123,
   "years": {
-   "2026": 122
+   "2026": 123
   },
   "first": "2026-09-07",
-  "last": "2026-12-07",
+  "last": "2026-12-08",
   "topics": [],
   "plate": "site",
   "sample": {
    "lang": "ts",
    "code": "// src/data/events/2024/si.ts\n{\n  id: 'si-11', threadId: 'si', date: '2024-02-24', weight: 2,\n  title: 'TSMC熊本 JASM第1工場 開所式',\n  body: '…',\n  source: 'TSMC プレスリリース',\n  sourceUrl: 'https://pr.tsmc.com/...',\n  sourceTier: 'primary',\n}"
   },
-  "score": 7.4
+  "score": 7.5
  },
  {
   "full": "O6lvl4/gv",
@@ -1772,12 +1772,12 @@
    "Python"
   ],
   "stars": 0,
-  "commits": 73,
+  "commits": 74,
   "years": {
-   "2026": 73
+   "2026": 74
   },
   "first": "2026-09-14",
-  "last": "2026-12-07",
+  "last": "2026-12-08",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -3704,12 +3704,12 @@
    "Shell"
   ],
   "stars": 36,
-  "commits": 19392,
+  "commits": 19458,
   "years": {
-   "2026": 19392
+   "2026": 19458
   },
   "first": "2026-03-07",
-  "last": "2026-12-07",
+  "last": "2026-12-09",
   "tag": "v0.60.0-rc3",
   "release": {
    "tag": "v0.70.2",
@@ -3793,12 +3793,12 @@
    "Python"
   ],
   "stars": 1,
-  "commits": 1985,
+  "commits": 1986,
   "years": {
-   "2026": 1985
+   "2026": 1986
   },
   "first": "2026-03-07",
-  "last": "2026-12-07",
+  "last": "2026-12-08",
   "tag": "v1.0.0",
   "release": {
    "tag": "v1.0.0",
@@ -3899,12 +3899,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 635,
+  "commits": 642,
   "years": {
-   "2026": 635
+   "2026": 642
   },
   "first": "2026-04-12",
-  "last": "2026-12-07",
+  "last": "2026-12-08",
   "license": "MIT",
   "topics": [
    "almide",
@@ -3933,19 +3933,19 @@
    "HTML"
   ],
   "stars": 1,
-  "commits": 37,
+  "commits": 41,
   "years": {
-   "2026": 37
+   "2026": 41
   },
   "first": "2026-04-20",
-  "last": "2026-11-06",
+  "last": "2026-12-08",
   "topics": [],
   "plate": "code",
   "sample": {
    "lang": "bash",
    "code": "# One-time: download the model into weights/\n#   huggingface-cli download prism-ml/Bonsai-1.7B-gguf --local-dir weights\n\nnpm install  # pulls @huggingface/transformers for the tokenizer + decode\n\nalmide build --fast --target wasm \\\n  examples/bonsai_wasm_entry.almd -o docs/bonsai.wasm\n\n# Greedy (matches path 1 / path 4 in bench_verify_kv)\nnode bench/bench_wasm_kv_stream.mjs\n\n# Chat-template mode (what the browser uses)\nCHAT=1 TEMP=0.8 TOP_K=40 PENALTY=1.3 DECODE=1 \\\n  node bench/bench_wasm_kv_stream.mjs"
   },
-  "score": 10.7
+  "score": 10.8
  },
  {
   "full": "almide/vscode-almide",
@@ -4027,6 +4027,66 @@
   "score": 9.5
  },
  {
+  "full": "almide/dfa",
+  "owner": "almide",
+  "name": "dfa",
+  "url": "https://github.com/almide/dfa",
+  "lead": "Multi-pattern DFA matching for Almide. Compiles a regex set into one automaton with leftmost-longest semantics in linear time. Pure Almide, runs in WASM.",
+  "heading": "almide/dfa",
+  "language": "Almide",
+  "languages": [
+   "Almide",
+   "Shell"
+  ],
+  "stars": 0,
+  "commits": 13,
+  "years": {
+   "2026": 13
+  },
+  "first": "2026-08-16",
+  "last": "2026-12-08",
+  "tag": "v0.1.1",
+  "topics": [],
+  "plate": "code",
+  "sample": {
+   "lang": "almide",
+   "code": "import dfa\n\n// Compile a pattern set. Index in the list becomes the token id;\n// a length tie goes to the lower id, so list keywords first.\nfn compile(patterns: List[String]) -> Result[Dfa, String]\n\n// Longest pattern matching at `at`, or none. Matches AT the position —\n// it never searches forward; that is the caller's loop.\nfn scan(dfa: Dfa, input: String, at: Int) -> Match?\n\n// Match { id: Int, len: Int }"
+  },
+  "score": 9.3
+ },
+ {
+  "full": "almide/svg",
+  "owner": "almide",
+  "name": "svg",
+  "url": "https://github.com/almide/svg",
+  "lead": "SVG generation library for Almide",
+  "heading": "almide/svg",
+  "language": "Almide",
+  "languages": [
+   "Almide"
+  ],
+  "stars": 0,
+  "commits": 15,
+  "years": {
+   "2026": 15
+  },
+  "first": "2026-04-08",
+  "last": "2026-12-08",
+  "tag": "v0.2.0",
+  "topics": [
+   "almide",
+   "codegen",
+   "svg",
+   "wasm"
+  ],
+  "plate": "code",
+  "sample": {
+   "lang": "bash",
+   "code": "almide add svg@v0.2.0\n```\n\nAn application that depends on this package grants it the SVG media type in its `almide.toml` (E118 otherwise):"
+  },
+  "score": 9.3
+ },
+ {
   "full": "almide/aes",
   "owner": "almide",
   "name": "aes",
@@ -4055,34 +4115,6 @@
   "score": 9.2
  },
  {
-  "full": "almide/dfa",
-  "owner": "almide",
-  "name": "dfa",
-  "url": "https://github.com/almide/dfa",
-  "lead": "Multi-pattern DFA matching for Almide. Compiles a regex set into one automaton with leftmost-longest semantics in linear time. Pure Almide, runs in WASM.",
-  "heading": "almide/dfa",
-  "language": "Almide",
-  "languages": [
-   "Almide",
-   "Shell"
-  ],
-  "stars": 0,
-  "commits": 11,
-  "years": {
-   "2026": 11
-  },
-  "first": "2026-08-16",
-  "last": "2026-11-06",
-  "tag": "v0.1.1",
-  "topics": [],
-  "plate": "code",
-  "sample": {
-   "lang": "almide",
-   "code": "import dfa\n\n// Compile a pattern set. Index in the list becomes the token id;\n// a length tie goes to the lower id, so list keywords first.\nfn compile(patterns: List[String]) -> Result[Dfa, String]\n\n// Longest pattern matching at `at`, or none. Matches AT the position —\n// it never searches forward; that is the caller's loop.\nfn scan(dfa: Dfa, input: String, at: Int) -> Match?\n\n// Match { id: Int, len: Int }"
-  },
-  "score": 9.2
- },
- {
   "full": "almide/llm",
   "owner": "almide",
   "name": "llm",
@@ -4107,38 +4139,6 @@
   "sample": {
    "lang": "bash",
    "code": "almide add almide/llm@v0.2.0\n```\n\nThis adds the dependency to your `almide.toml`:"
-  },
-  "score": 9.2
- },
- {
-  "full": "almide/svg",
-  "owner": "almide",
-  "name": "svg",
-  "url": "https://github.com/almide/svg",
-  "lead": "SVG generation library for Almide",
-  "heading": "almide/svg",
-  "language": "Almide",
-  "languages": [
-   "Almide"
-  ],
-  "stars": 0,
-  "commits": 11,
-  "years": {
-   "2026": 11
-  },
-  "first": "2026-04-08",
-  "last": "2026-11-06",
-  "tag": "v0.2.0",
-  "topics": [
-   "almide",
-   "codegen",
-   "svg",
-   "wasm"
-  ],
-  "plate": "code",
-  "sample": {
-   "lang": "bash",
-   "code": "almide add svg@v0.2.0\n```\n\nAn application that depends on this package grants it the SVG media type in its `almide.toml` (E118 otherwise):"
   },
   "score": 9.2
  },
@@ -4526,6 +4526,29 @@
   "score": 5.2
  },
  {
+  "full": "almide/parsegen",
+  "owner": "almide",
+  "name": "parsegen",
+  "url": "https://github.com/almide/parsegen",
+  "lead": "tree-sitter compatible parser generator for Almide. Reads grammar.json — no C, no dynamic loading, runs in WASM.",
+  "heading": "almide/parsegen",
+  "language": "Almide",
+  "languages": [
+   "Almide",
+   "Shell"
+  ],
+  "stars": 0,
+  "commits": 9,
+  "years": {
+   "2026": 9
+  },
+  "first": "2026-08-16",
+  "last": "2026-12-08",
+  "topics": [],
+  "plate": "code",
+  "score": 5.2
+ },
+ {
   "full": "almide/toml",
   "owner": "almide",
   "name": "toml",
@@ -4599,29 +4622,6 @@
    "2026": 6
   },
   "first": "2026-05-21",
-  "last": "2026-11-06",
-  "topics": [],
-  "plate": "code",
-  "score": 5.1
- },
- {
-  "full": "almide/parsegen",
-  "owner": "almide",
-  "name": "parsegen",
-  "url": "https://github.com/almide/parsegen",
-  "lead": "tree-sitter compatible parser generator for Almide. Reads grammar.json — no C, no dynamic loading, runs in WASM.",
-  "heading": "almide/parsegen",
-  "language": "Almide",
-  "languages": [
-   "Almide",
-   "Shell"
-  ],
-  "stars": 0,
-  "commits": 5,
-  "years": {
-   "2026": 5
-  },
-  "first": "2026-08-16",
   "last": "2026-11-06",
   "topics": [],
   "plate": "code",
@@ -4760,13 +4760,13 @@
    "Rust"
   ],
   "stars": 0,
-  "commits": 88,
+  "commits": 90,
   "years": {
-   "2026": 88
+   "2026": 90
   },
   "first": "2026-04-12",
-  "last": "2026-11-06",
-  "tag": "v0.2.0",
+  "last": "2026-12-08",
+  "tag": "v0.2.1",
   "license": "MIT",
   "topics": [
    "almide",
@@ -5090,12 +5090,12 @@
    "Almide"
   ],
   "stars": 0,
-  "commits": 41,
+  "commits": 45,
   "years": {
-   "2026": 41
+   "2026": 45
   },
   "first": "2026-04-12",
-  "last": "2026-11-06",
+  "last": "2026-12-08",
   "tag": "v0.6.0",
   "topics": [
    "ai",
@@ -5110,7 +5110,7 @@
    "lang": "toml",
    "code": "# almide.toml\n[dependencies]\nalmai = { git = \"https://github.com/almide-ai/almai\", tag = \"v0.6.0\" }\n\n# almide >= 0.69.0 fetches a git dependency only from a trusted owner\n[trust]\nowners = [\"github.com/almide-ai\"]"
   },
-  "score": 9.8
+  "score": 9.9
  },
  {
   "full": "almide-ai/homullus",

@@ -218,7 +218,7 @@
    },
    {
     "key": "最近更新",
-    "value": "pqc-litmus · 2026年12月"
+    "value": "almide · 2026年12月"
    },
    {
     "key": "用 Almide 写的比例",
@@ -237,7 +237,7 @@
     "label": "公开仓库"
    },
    {
-    "value": "27,415",
+    "value": "27,512",
     "label": "提交"
    },
    {
@@ -364,17 +364,17 @@
   "orgCommits": [
    {
     "name": "almide",
-    "count": 23068,
+    "count": 23156,
     "of": 32
    },
    {
     "name": "O6lvl4",
-    "count": 3322,
+    "count": 3325,
     "of": 126
    },
    {
     "name": "almide-graphics",
-    "count": 754,
+    "count": 756,
     "of": 13
    },
    {
@@ -384,7 +384,7 @@
    },
    {
     "name": "almide-ai",
-    "count": 78,
+    "count": 82,
     "of": 3
    }
   ],
@@ -407,7 +407,7 @@
    },
    {
     "name": "2026",
-    "count": 27170
+    "count": 27267
    }
   ]
  },
@@ -423,7 +423,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "22,839",
+     "value": "22,917",
      "label": "提交"
     },
     {
@@ -438,7 +438,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 22839
+     "count": 22917
     }
    ],
    "works": [
@@ -468,7 +468,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "19,392"
+       "value": "19,458"
       },
       {
        "label": "首次",
@@ -494,7 +494,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-07"
+      "date": "2026-12-09"
      }
     },
     {
@@ -515,7 +515,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "1,985"
+       "value": "1,986"
       },
       {
        "label": "首次",
@@ -537,7 +537,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-07"
+      "date": "2026-12-08"
      }
     },
     {
@@ -682,7 +682,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "635"
+       "value": "642"
       },
       {
        "label": "首次",
@@ -700,7 +700,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-07"
+      "date": "2026-12-08"
      }
     },
     {
@@ -1138,6 +1138,39 @@
     },
     {
      "image": "",
+     "id": "almide/parsegen",
+     "title": "parsegen",
+     "titleEn": "Almide编写的tree-sitter兼容解析器生成器",
+     "date": "2026年12月",
+     "format": "Almide",
+     "credit": "almide",
+     "url": "https://github.com/almide/parsegen",
+     "tags": [
+      "Almide",
+      "Shell"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "9"
+      },
+      {
+       "label": "首次",
+       "value": "2026年8月"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/almide/parsegen"
+      }
+     ],
+     "order": {
+      "date": "2026-12-08"
+     }
+    },
+    {
+     "image": "",
      "id": "O6lvl4/almide-examples",
      "title": "almide-examples",
      "titleEn": "Almide语言的示例程序与mini-git基准实现",
@@ -1205,39 +1238,6 @@
     },
     {
      "image": "",
-     "id": "almide/parsegen",
-     "title": "parsegen",
-     "titleEn": "Almide编写的tree-sitter兼容解析器生成器",
-     "date": "2026年11月",
-     "format": "Almide",
-     "credit": "almide",
-     "url": "https://github.com/almide/parsegen",
-     "tags": [
-      "Almide",
-      "Shell"
-     ],
-     "stats": [
-      {
-       "label": "提交",
-       "value": "5"
-      },
-      {
-       "label": "首次",
-       "value": "2026年8月"
-      }
-     ],
-     "links": [
-      {
-       "label": "仓库",
-       "href": "https://github.com/almide/parsegen"
-      }
-     ],
-     "order": {
-      "date": "2026-11-06"
-     }
-    },
-    {
-     "image": "",
      "id": "almide/almide-js",
      "title": "almide-js",
      "titleEn": "Almide的JS/TS向WASM SDK进度与基准记录",
@@ -1283,7 +1283,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "96",
+     "value": "102",
      "label": "提交"
     },
     {
@@ -1298,20 +1298,96 @@
    "years": [
     {
      "name": "2026",
-     "count": 96
+     "count": 102
     }
    ],
    "works": [
     {
-     "image": "plates/zh/almide/aes.jpg",
+     "image": "plates/zh/almide/dfa.jpg",
      "readme": {
-      "lead": "面向Almide的AES-128-CFB8加密库",
+      "lead": "Almide的多模式DFA匹配库,将正则集编译为单一自动机",
       "points": [
-       "Rust目标使用AES-NI加速",
-       "WASM使用纯Almide回退",
-       "new_cfb8与cfb8加解密API"
+       "线性时间最左最长匹配",
+       "多模式融合为单一自动机",
+       "纯Almide,支持WASM"
       ]
      },
+     "id": "almide/dfa",
+     "title": "dfa",
+     "titleEn": "Almide的多模式DFA匹配库,将正则集编译为单一自动机",
+     "date": "2026年12月",
+     "format": "Almide",
+     "credit": "almide",
+     "url": "https://github.com/almide/dfa",
+     "tags": [
+      "Almide",
+      "Shell"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "13"
+      },
+      {
+       "label": "首次",
+       "value": "2026年8月"
+      },
+      {
+       "label": "标签",
+       "value": "v0.1.1"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/almide/dfa"
+      }
+     ],
+     "order": {
+      "date": "2026-12-08"
+     }
+    },
+    {
+     "image": "",
+     "id": "almide/svg",
+     "title": "svg",
+     "titleEn": "面向Almide的纯Almide SVG文档生成库",
+     "date": "2026年12月",
+     "format": "Almide",
+     "credit": "almide",
+     "url": "https://github.com/almide/svg",
+     "tags": [
+      "Almide",
+      "almide",
+      "codegen",
+      "svg"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "15"
+      },
+      {
+       "label": "首次",
+       "value": "2026年4月"
+      },
+      {
+       "label": "标签",
+       "value": "v0.2.0"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/almide/svg"
+      }
+     ],
+     "order": {
+      "date": "2026-12-08"
+     }
+    },
+    {
+     "image": "",
      "id": "almide/aes",
      "title": "aes",
      "titleEn": "面向Almide的AES-128-CFB8加密库",
@@ -1341,82 +1417,6 @@
       {
        "label": "仓库",
        "href": "https://github.com/almide/aes"
-      }
-     ],
-     "order": {
-      "date": "2026-11-06"
-     }
-    },
-    {
-     "image": "",
-     "id": "almide/dfa",
-     "title": "dfa",
-     "titleEn": "Almide的多模式DFA匹配库,将正则集编译为单一自动机",
-     "date": "2026年11月",
-     "format": "Almide",
-     "credit": "almide",
-     "url": "https://github.com/almide/dfa",
-     "tags": [
-      "Almide",
-      "Shell"
-     ],
-     "stats": [
-      {
-       "label": "提交",
-       "value": "11"
-      },
-      {
-       "label": "首次",
-       "value": "2026年8月"
-      },
-      {
-       "label": "标签",
-       "value": "v0.1.1"
-      }
-     ],
-     "links": [
-      {
-       "label": "仓库",
-       "href": "https://github.com/almide/dfa"
-      }
-     ],
-     "order": {
-      "date": "2026-11-06"
-     }
-    },
-    {
-     "image": "",
-     "id": "almide/svg",
-     "title": "svg",
-     "titleEn": "面向Almide的纯Almide SVG文档生成库",
-     "date": "2026年11月",
-     "format": "Almide",
-     "credit": "almide",
-     "url": "https://github.com/almide/svg",
-     "tags": [
-      "Almide",
-      "almide",
-      "codegen",
-      "svg"
-     ],
-     "stats": [
-      {
-       "label": "提交",
-       "value": "11"
-      },
-      {
-       "label": "首次",
-       "value": "2026年4月"
-      },
-      {
-       "label": "标签",
-       "value": "v0.2.0"
-      }
-     ],
-     "links": [
-      {
-       "label": "仓库",
-       "href": "https://github.com/almide/svg"
       }
      ],
      "order": {
@@ -3026,7 +3026,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "142",
+     "value": "150",
      "label": "提交"
     },
     {
@@ -3045,7 +3045,7 @@
     },
     {
      "name": "2026",
-     "count": 115
+     "count": 123
     }
    ],
    "works": [
@@ -3062,7 +3062,7 @@
      "id": "almide/bonsai-almide",
      "title": "bonsai-almide",
      "titleEn": "经Almide编译为WASM的Bonsai 1比特LLM浏览器聊天演示",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "Almide",
      "credit": "almide",
      "url": "https://github.com/almide/bonsai-almide",
@@ -3074,7 +3074,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "37"
+       "value": "41"
       },
       {
        "label": "首次",
@@ -3092,7 +3092,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-08"
      }
     },
     {
@@ -3100,7 +3100,7 @@
      "id": "almide-ai/almai",
      "title": "almai",
      "titleEn": "Almide的多提供商LLM客户端,统一接口",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "Almide",
      "credit": "almide-ai",
      "url": "https://github.com/almide-ai/almai",
@@ -3113,7 +3113,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "41"
+       "value": "45"
       },
       {
        "label": "首次",
@@ -3131,7 +3131,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-08"
      }
     },
     {
@@ -4104,7 +4104,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "754",
+     "value": "756",
      "label": "提交"
     },
     {
@@ -4119,7 +4119,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 754
+     "count": 756
     }
    ],
    "works": [
@@ -4212,7 +4212,7 @@
      "id": "almide-graphics/nn",
      "title": "nn",
      "titleEn": "面向Almide的Whisper与Qwen推理库",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "Almide",
      "credit": "almide-graphics",
      "url": "https://github.com/almide-graphics/nn",
@@ -4225,7 +4225,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "88"
+       "value": "90"
       },
       {
        "label": "首次",
@@ -4233,7 +4233,7 @@
       },
       {
        "label": "标签",
-       "value": "v0.2.0"
+       "value": "v0.2.1"
       }
      ],
      "links": [
@@ -4243,7 +4243,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-08"
      }
     },
     {
@@ -5029,7 +5029,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "256",
+     "value": "258",
      "label": "提交"
     },
     {
@@ -5044,7 +5044,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 256
+     "count": 258
     }
    ],
    "works": [
@@ -5110,7 +5110,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "122"
+       "value": "123"
       },
       {
        "label": "首次",
@@ -5128,7 +5128,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-07"
+      "date": "2026-12-08"
      }
     },
     {
@@ -5148,7 +5148,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "73"
+       "value": "74"
       },
       {
        "label": "首次",
@@ -5166,7 +5166,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-07"
+      "date": "2026-12-08"
      }
     },
     {
@@ -6715,7 +6715,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "710",
+     "value": "711",
      "label": "提交"
     },
     {
@@ -6746,7 +6746,7 @@
     },
     {
      "name": "2026",
-     "count": 561
+     "count": 562
     }
    ],
    "works": [
@@ -6976,7 +6976,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "171"
+       "value": "172"
       },
       {
        "label": "首次",
@@ -6990,7 +6990,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-07"
+      "date": "2026-12-08"
      }
     },
     {
