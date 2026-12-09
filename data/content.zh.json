@@ -237,7 +237,7 @@
     "label": "公开仓库"
    },
    {
-    "value": "27,512",
+    "value": "27,714",
     "label": "提交"
    },
    {
@@ -364,12 +364,12 @@
   "orgCommits": [
    {
     "name": "almide",
-    "count": 23156,
+    "count": 23332,
     "of": 32
    },
    {
     "name": "O6lvl4",
-    "count": 3325,
+    "count": 3349,
     "of": 126
    },
    {
@@ -384,7 +384,7 @@
    },
    {
     "name": "almide-ai",
-    "count": 82,
+    "count": 84,
     "of": 3
    }
   ],
@@ -407,7 +407,7 @@
    },
    {
     "name": "2026",
-    "count": 27267
+    "count": 27469
    }
   ]
  },
@@ -423,7 +423,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "22,917",
+     "value": "23,093",
      "label": "提交"
     },
     {
@@ -438,7 +438,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 22917
+     "count": 23093
     }
    ],
    "works": [
@@ -468,7 +468,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "19,458"
+       "value": "19,619"
       },
       {
        "label": "首次",
@@ -476,7 +476,7 @@
       },
       {
        "label": "发行版",
-       "value": "v0.70.2"
+       "value": "v0.71.1"
       },
       {
        "label": "星标",
@@ -494,7 +494,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-09"
+      "date": "2026-12-10"
      }
     },
     {
@@ -515,7 +515,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "1,986"
+       "value": "1,994"
       },
       {
        "label": "首次",
@@ -537,7 +537,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-08"
+      "date": "2026-12-09"
      }
     },
     {
@@ -682,7 +682,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "642"
+       "value": "643"
       },
       {
        "label": "首次",
@@ -700,7 +700,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-08"
+      "date": "2026-12-09"
      }
     },
     {
@@ -708,7 +708,7 @@
      "id": "almide/vscode-almide",
      "title": "vscode-almide",
      "titleEn": "面向Almide语言.almd文件的VS Code扩展",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "Almide",
      "credit": "almide",
      "url": "https://github.com/almide/vscode-almide",
@@ -721,7 +721,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "30"
+       "value": "32"
       },
       {
        "label": "首次",
@@ -739,7 +739,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-09"
      }
     },
     {
@@ -971,7 +971,7 @@
      "id": "almide/almide-lander",
      "title": "almide-lander",
      "titleEn": "将Almide模块导出为21种语言原生包的工具",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "Almide",
      "credit": "almide",
      "url": "https://github.com/almide/almide-lander",
@@ -984,7 +984,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "64"
+       "value": "68"
       },
       {
        "label": "首次",
@@ -998,7 +998,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-09"
      }
     },
     {
@@ -1714,7 +1714,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "1,389",
+     "value": "1,410",
      "label": "提交"
     },
     {
@@ -1733,7 +1733,7 @@
     },
     {
      "name": "2026",
-     "count": 1373
+     "count": 1394
     }
    ],
    "works": [
@@ -1929,7 +1929,7 @@
      "id": "O6lvl4/gramide-cli",
      "title": "gramide-cli",
      "titleEn": "面向编码智能体的语法树命令行工具gramide",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "Python",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/gramide-cli",
@@ -1941,7 +1941,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "152"
+       "value": "157"
       },
       {
        "label": "首次",
@@ -1959,7 +1959,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-09"
      }
     },
     {
@@ -2010,48 +2010,10 @@
     },
     {
      "image": "",
-     "id": "O6lvl4/gramide-python",
-     "title": "gramide-python",
-     "titleEn": "gramide-cli的Python 3.14支持,含词法、文法与编辑恢复",
-     "date": "2026年11月",
-     "format": "Almide",
-     "credit": "O6lvl4",
-     "url": "https://github.com/O6lvl4/gramide-python",
-     "tags": [
-      "Almide",
-      "Python",
-      "C"
-     ],
-     "stats": [
-      {
-       "label": "提交",
-       "value": "138"
-      },
-      {
-       "label": "首次",
-       "value": "2026年9月"
-      },
-      {
-       "label": "标签",
-       "value": "v0.1.14"
-      }
-     ],
-     "links": [
-      {
-       "label": "仓库",
-       "href": "https://github.com/O6lvl4/gramide-python"
-      }
-     ],
-     "order": {
-      "date": "2026-11-06"
-     }
-    },
-    {
-     "image": "",
      "id": "O6lvl4/gramide-almide",
      "title": "gramide-almide",
      "titleEn": "gramide 的 Almide 包：词法、文法与符号规则",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "Almide",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/gramide-almide",
@@ -2063,7 +2025,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "136"
+       "value": "138"
       },
       {
        "label": "首次",
@@ -2081,7 +2043,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-09"
      }
     },
     {
@@ -2089,7 +2051,7 @@
      "id": "O6lvl4/gramide-go",
      "title": "gramide-go",
      "titleEn": "为gramide提供Go词法、文法与符号规则的Almide包",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "Almide",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/gramide-go",
@@ -2101,7 +2063,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "136"
+       "value": "138"
       },
       {
        "label": "首次",
@@ -2119,7 +2081,45 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-09"
+     }
+    },
+    {
+     "image": "",
+     "id": "O6lvl4/gramide-python",
+     "title": "gramide-python",
+     "titleEn": "gramide-cli的Python 3.14支持,含词法、文法与编辑恢复",
+     "date": "2026年12月",
+     "format": "Almide",
+     "credit": "O6lvl4",
+     "url": "https://github.com/O6lvl4/gramide-python",
+     "tags": [
+      "Almide",
+      "Python",
+      "C"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "140"
+      },
+      {
+       "label": "首次",
+       "value": "2026年9月"
+      },
+      {
+       "label": "标签",
+       "value": "v0.1.14"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/O6lvl4/gramide-python"
+      }
+     ],
+     "order": {
+      "date": "2026-12-09"
      }
     },
     {
@@ -2127,7 +2127,7 @@
      "id": "O6lvl4/gramide-rust",
      "title": "gramide-rust",
      "titleEn": "为gramide-cli提供Rust词法与文法的Almide包",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "Almide",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/gramide-rust",
@@ -2139,7 +2139,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "137"
+       "value": "139"
       },
       {
        "label": "首次",
@@ -2157,7 +2157,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-09"
      }
     },
     {
@@ -2173,7 +2173,7 @@
      "id": "O6lvl4/golemide",
      "title": "golemide",
      "titleEn": "读、改、跑测试：同一模型下比 Aider 解出更多题的编码智能体",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "Almide",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/golemide",
@@ -2185,7 +2185,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "105"
+       "value": "107"
       },
       {
        "label": "首次",
@@ -2203,7 +2203,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-22"
+      "date": "2026-12-09"
      }
     },
     {
@@ -2219,7 +2219,7 @@
      "id": "O6lvl4/hew",
      "title": "hew",
      "titleEn": "按模型该读的方式读代码：面向编程智能体的 cat/grep/sed",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "Almide",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/hew",
@@ -2231,7 +2231,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "64"
+       "value": "66"
       },
       {
        "label": "首次",
@@ -2249,7 +2249,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-21"
+      "date": "2026-12-09"
      }
     },
     {
@@ -2257,7 +2257,7 @@
      "id": "O6lvl4/gramide-javascript",
      "title": "gramide-javascript",
      "titleEn": "gramide的JavaScript语言包，含扫描器与语法表",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "Almide",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/gramide-javascript",
@@ -2269,7 +2269,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "38"
+       "value": "40"
       },
       {
        "label": "首次",
@@ -2287,7 +2287,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-09"
      }
     },
     {
@@ -2295,7 +2295,7 @@
      "id": "O6lvl4/gramide-typescript",
      "title": "gramide-typescript",
      "titleEn": "gramide的TypeScript语言包，对照官方解析器验证",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "Almide",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/gramide-typescript",
@@ -2307,7 +2307,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "31"
+       "value": "33"
       },
       {
        "label": "首次",
@@ -2325,7 +2325,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-09"
      }
     },
     {
@@ -3026,7 +3026,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "150",
+     "value": "152",
      "label": "提交"
     },
     {
@@ -3045,7 +3045,7 @@
     },
     {
      "name": "2026",
-     "count": 123
+     "count": 125
     }
    ],
    "works": [
@@ -3139,7 +3139,7 @@
      "id": "almide-ai/homullus",
      "title": "homullus",
      "titleEn": "用Almide编写的模块化AI代理CLI运行时",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "Almide",
      "credit": "almide-ai",
      "url": "https://github.com/almide-ai/homullus",
@@ -3149,7 +3149,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "33"
+       "value": "35"
       },
       {
        "label": "首次",
@@ -3167,7 +3167,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-09"
      }
     },
     {
@@ -5029,7 +5029,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "258",
+     "value": "260",
      "label": "提交"
     },
     {
@@ -5044,7 +5044,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 258
+     "count": 260
     }
    ],
    "works": [
@@ -5110,7 +5110,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "123"
+       "value": "124"
       },
       {
        "label": "首次",
@@ -5128,7 +5128,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-08"
+      "date": "2026-12-09"
      }
     },
     {
@@ -5148,7 +5148,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "74"
+       "value": "75"
       },
       {
        "label": "首次",
@@ -5166,7 +5166,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-08"
+      "date": "2026-12-09"
      }
     },
     {
@@ -6715,7 +6715,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "711",
+     "value": "712",
      "label": "提交"
     },
     {
@@ -6746,7 +6746,7 @@
     },
     {
      "name": "2026",
-     "count": 562
+     "count": 563
     }
    ],
    "works": [
@@ -6976,7 +6976,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "172"
+       "value": "173"
       },
       {
        "label": "首次",
@@ -6990,7 +6990,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-08"
+      "date": "2026-12-09"
      }
     },
     {

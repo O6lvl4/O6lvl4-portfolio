@@ -374,12 +374,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 152,
+  "commits": 157,
   "years": {
-   "2026": 41
+   "2026": 46
   },
   "first": "2026-09-08",
-  "last": "2026-11-06",
+  "last": "2026-12-09",
   "tag": "v0.4.17",
   "license": "NOASSERTION",
   "topics": [],
@@ -388,7 +388,7 @@
    "lang": "",
    "code": "almide install github.com/O6lvl4/gramide-cli --name gramide      # one native binary → ~/.local/bin/gramide"
   },
-  "score": 12
+  "score": 12.1
  },
  {
   "full": "O6lvl4/comide",
@@ -421,36 +421,6 @@
   "score": 11.8
  },
  {
-  "full": "O6lvl4/gramide-python",
-  "owner": "O6lvl4",
-  "name": "gramide-python",
-  "url": "https://github.com/O6lvl4/gramide-python",
-  "lead": "Python 3.14 for gramide: lexer, grammar, compiled table, symbol rules and edit-time recovery, checked against CPython",
-  "heading": "gramide-python",
-  "language": "Almide",
-  "languages": [
-   "Almide",
-   "Python",
-   "C"
-  ],
-  "stars": 0,
-  "commits": 138,
-  "years": {
-   "2026": 27
-  },
-  "first": "2026-09-08",
-  "last": "2026-11-06",
-  "tag": "v0.1.14",
-  "license": "NOASSERTION",
-  "topics": [],
-  "plate": "code",
-  "sample": {
-   "lang": "",
-   "code": "almide build cli/main.almd -o gramide_python       # gramide over .py and .pyi alone\n./gramide_python check $(python3.14 -c 'import sysconfig;print(sysconfig.get_path(\"stdlib\"))')/*.py\n./gramide_python outline inspect.py                # `L2-3 method A.m`; nested: `Outer.Inner.method`\n./gramide_python symbols-recovered editing.py      # declarations untouched by the damage, and where the damage is\n./gramide_python gen-table > src/table.almd        # after any change to the grammar"
-  },
-  "score": 11.8
- },
- {
   "full": "O6lvl4/gramide-almide",
   "owner": "O6lvl4",
   "name": "gramide-almide",
@@ -464,12 +434,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 136,
+  "commits": 138,
   "years": {
-   "2026": 25
+   "2026": 27
   },
   "first": "2026-09-08",
-  "last": "2026-11-06",
+  "last": "2026-12-09",
   "tag": "v0.1.15",
   "license": "NOASSERTION",
   "topics": [],
@@ -478,7 +448,7 @@
    "lang": "",
    "code": "almide build cli/main.almd -o gramide_almide     # gramide over .almd alone\n./gramide_almide check src/*.almd\n./gramide_almide outline src/parser.almd\n./gramide_almide gen-table > src/table.almd      # after any change to the grammar"
   },
-  "score": 11.7
+  "score": 11.8
  },
  {
   "full": "O6lvl4/gramide-go",
@@ -494,12 +464,12 @@
    "C"
   ],
   "stars": 0,
-  "commits": 136,
+  "commits": 138,
   "years": {
-   "2026": 25
+   "2026": 27
   },
   "first": "2026-09-08",
-  "last": "2026-11-06",
+  "last": "2026-12-09",
   "tag": "v0.1.15",
   "license": "NOASSERTION",
   "topics": [],
@@ -508,7 +478,37 @@
    "lang": "",
    "code": "almide build cli/main.almd -o gramide_go     # gramide over .go alone\n./gramide_go check $(go env GOROOT)/src/go/parser/*.go\n./gramide_go outline main.go                 # `L5-5 method Shape.Area`: a method named with its receiver\n./gramide_go gen-table > src/table.almd      # after any change to the grammar"
   },
-  "score": 11.7
+  "score": 11.8
+ },
+ {
+  "full": "O6lvl4/gramide-python",
+  "owner": "O6lvl4",
+  "name": "gramide-python",
+  "url": "https://github.com/O6lvl4/gramide-python",
+  "lead": "Python 3.14 for gramide: lexer, grammar, compiled table, symbol rules and edit-time recovery, checked against CPython",
+  "heading": "gramide-python",
+  "language": "Almide",
+  "languages": [
+   "Almide",
+   "Python",
+   "C"
+  ],
+  "stars": 0,
+  "commits": 140,
+  "years": {
+   "2026": 29
+  },
+  "first": "2026-09-08",
+  "last": "2026-12-09",
+  "tag": "v0.1.14",
+  "license": "NOASSERTION",
+  "topics": [],
+  "plate": "code",
+  "sample": {
+   "lang": "",
+   "code": "almide build cli/main.almd -o gramide_python       # gramide over .py and .pyi alone\n./gramide_python check $(python3.14 -c 'import sysconfig;print(sysconfig.get_path(\"stdlib\"))')/*.py\n./gramide_python outline inspect.py                # `L2-3 method A.m`; nested: `Outer.Inner.method`\n./gramide_python symbols-recovered editing.py      # declarations untouched by the damage, and where the damage is\n./gramide_python gen-table > src/table.almd        # after any change to the grammar"
+  },
+  "score": 11.8
  },
  {
   "full": "O6lvl4/gramide-rust",
@@ -524,12 +524,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 137,
+  "commits": 139,
   "years": {
-   "2026": 26
+   "2026": 28
   },
   "first": "2026-09-08",
-  "last": "2026-11-06",
+  "last": "2026-12-09",
   "tag": "v0.1.17",
   "license": "NOASSERTION",
   "topics": [],
@@ -538,7 +538,7 @@
    "lang": "",
    "code": "almide build cli/main.almd -o gramide_rust     # gramide over .rs alone\n./gramide_rust check src/*.rs\n./gramide_rust outline src/lib.rs              # `L4-4 method S::fmt` under `L3-5 impl fmt::Display for S`\n./gramide_rust gen-table > src/table.almd      # after any change to the grammar"
   },
-  "score": 11.7
+  "score": 11.8
  },
  {
   "full": "O6lvl4/golemide",
@@ -554,12 +554,12 @@
    "Python"
   ],
   "stars": 0,
-  "commits": 105,
+  "commits": 107,
   "years": {
-   "2026": 105
+   "2026": 107
   },
   "first": "2026-09-08",
-  "last": "2026-11-22",
+  "last": "2026-12-09",
   "tag": "v0.3.0",
   "license": "NOASSERTION",
   "topics": [],
@@ -633,12 +633,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 64,
+  "commits": 66,
   "years": {
-   "2026": 64
+   "2026": 66
   },
   "first": "2026-09-06",
-  "last": "2026-11-21",
+  "last": "2026-12-09",
   "tag": "v0.4.18",
   "license": "NOASSERTION",
   "topics": [],
@@ -726,12 +726,12 @@
    "C"
   ],
   "stars": 0,
-  "commits": 38,
+  "commits": 40,
   "years": {
-   "2026": 38
+   "2026": 40
   },
   "first": "2026-09-16",
-  "last": "2026-11-06",
+  "last": "2026-12-09",
   "tag": "v0.3.14",
   "license": "NOASSERTION",
   "topics": [],
@@ -741,6 +741,36 @@
    "code": "gramide_javascript check   src/*.js      exit 0 if it parses, else `file:line:col: unexpected X (expected …)`\ngramide_javascript outline app.js        `L12-40 class Widget`, `  L20-24 method Widget.render`, `L50-61 function main`\ngramide_javascript symbols app.js        versioned JSON names, owners, line and byte ranges\ngramide_javascript tags    app.js        definitions and references: a repo map's input\ngramide_javascript map .   --budget 1024 --task \"fix the retry\""
   },
   "score": 9.8
+ },
+ {
+  "full": "O6lvl4/gramide-typescript",
+  "owner": "O6lvl4",
+  "name": "gramide-typescript",
+  "url": "https://github.com/O6lvl4/gramide-typescript",
+  "lead": "TypeScript for gramide: the JavaScript grammar with types, checked against the TypeScript compiler's parser, in Almide",
+  "heading": "gramide-typescript",
+  "language": "Almide",
+  "languages": [
+   "Almide",
+   "Python",
+   "JavaScript"
+  ],
+  "stars": 0,
+  "commits": 33,
+  "years": {
+   "2026": 33
+  },
+  "first": "2026-09-16",
+  "last": "2026-12-09",
+  "tag": "v0.3.14",
+  "license": "NOASSERTION",
+  "topics": [],
+  "plate": "code",
+  "sample": {
+   "lang": "",
+   "code": "gramide_typescript check   src/*.ts      exit 0 if it parses, else `file:line:col: unexpected X (expected …)`\ngramide_typescript outline app.ts        `L12-40 class Widget`, `  L20-24 method Widget.render`, `L50-61 interface Props`\ngramide_typescript symbols app.ts        versioned JSON names, owners, line and byte ranges\ngramide_typescript tags    app.ts        definitions and references: a repo map's input\ngramide_typescript map .   --budget 1024 --task \"fix the retry\""
+  },
+  "score": 9.7
  },
  {
   "full": "O6lvl4/pqc-litmus",
@@ -777,36 +807,6 @@
    "code": "$ go install github.com/O6lvl4/pqc-litmus/cmd/pqc-litmus@latest          # install it\n$ go run github.com/O6lvl4/pqc-litmus/cmd/pqc-litmus@latest example.com  # run it once without installing it"
   },
   "score": 9.7
- },
- {
-  "full": "O6lvl4/gramide-typescript",
-  "owner": "O6lvl4",
-  "name": "gramide-typescript",
-  "url": "https://github.com/O6lvl4/gramide-typescript",
-  "lead": "TypeScript for gramide: the JavaScript grammar with types, checked against the TypeScript compiler's parser, in Almide",
-  "heading": "gramide-typescript",
-  "language": "Almide",
-  "languages": [
-   "Almide",
-   "Python",
-   "JavaScript"
-  ],
-  "stars": 0,
-  "commits": 31,
-  "years": {
-   "2026": 31
-  },
-  "first": "2026-09-16",
-  "last": "2026-11-06",
-  "tag": "v0.3.14",
-  "license": "NOASSERTION",
-  "topics": [],
-  "plate": "code",
-  "sample": {
-   "lang": "",
-   "code": "gramide_typescript check   src/*.ts      exit 0 if it parses, else `file:line:col: unexpected X (expected …)`\ngramide_typescript outline app.ts        `L12-40 class Widget`, `  L20-24 method Widget.render`, `L50-61 interface Props`\ngramide_typescript symbols app.ts        versioned JSON names, owners, line and byte ranges\ngramide_typescript tags    app.ts        definitions and references: a repo map's input\ngramide_typescript map .   --budget 1024 --task \"fix the retry\""
-  },
-  "score": 9.6
  },
  {
   "full": "O6lvl4/aitrium",
@@ -1236,6 +1236,34 @@
   "score": 8.6
  },
  {
+  "full": "O6lvl4/cyber-incident-chronicle",
+  "owner": "O6lvl4",
+  "name": "cyber-incident-chronicle",
+  "url": "https://github.com/O6lvl4/cyber-incident-chronicle",
+  "lead": "企業・組織の公式発表に基づくサイバーインシデントの日本語タイムライン",
+  "heading": "Cyber Incident Chronicle",
+  "language": "JavaScript",
+  "languages": [
+   "JavaScript",
+   "TypeScript",
+   "CSS"
+  ],
+  "stars": 0,
+  "commits": 173,
+  "years": {
+   "2026": 173
+  },
+  "first": "2026-10-07",
+  "last": "2026-12-09",
+  "topics": [],
+  "plate": "code",
+  "sample": {
+   "lang": "sh",
+   "code": "pnpm install --frozen-lockfile\npnpm data:prepare    # 初回は固定公開ソースを取得・再生成し、ハッシュと全件分母を検証\npnpm dev\npnpm check           # データ検証、単体テスト、型チェック、production build\npnpm quality         # codopsyによる品質検査（codopsyの導入が必要）\npnpm exec playwright install --with-deps chromium webkit\npnpm preview --host 127.0.0.1 --port 4173\npnpm test:ui         # 別ターミナルで実行\npnpm perf            # Pixel 5相当のフリック性能予算"
+  },
+  "score": 8.5
+ },
+ {
   "full": "O6lvl4/O6lvl4-knowledge",
   "owner": "O6lvl4",
   "name": "O6lvl4-knowledge",
@@ -1258,34 +1286,6 @@
   "topics": [],
   "plate": "site",
   "score": 8.5
- },
- {
-  "full": "O6lvl4/cyber-incident-chronicle",
-  "owner": "O6lvl4",
-  "name": "cyber-incident-chronicle",
-  "url": "https://github.com/O6lvl4/cyber-incident-chronicle",
-  "lead": "企業・組織の公式発表に基づくサイバーインシデントの日本語タイムライン",
-  "heading": "Cyber Incident Chronicle",
-  "language": "JavaScript",
-  "languages": [
-   "JavaScript",
-   "TypeScript",
-   "CSS"
-  ],
-  "stars": 0,
-  "commits": 172,
-  "years": {
-   "2026": 172
-  },
-  "first": "2026-10-07",
-  "last": "2026-12-08",
-  "topics": [],
-  "plate": "code",
-  "sample": {
-   "lang": "sh",
-   "code": "pnpm install --frozen-lockfile\npnpm data:prepare    # 初回は固定公開ソースを取得・再生成し、ハッシュと全件分母を検証\npnpm dev\npnpm check           # データ検証、単体テスト、型チェック、production build\npnpm quality         # codopsyによる品質検査（codopsyの導入が必要）\npnpm exec playwright install --with-deps chromium webkit\npnpm preview --host 127.0.0.1 --port 4173\npnpm test:ui         # 別ターミナルで実行\npnpm perf            # Pixel 5相当のフリック性能予算"
-  },
-  "score": 8.4
  },
  {
   "full": "O6lvl4/ccp",
@@ -1378,12 +1378,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 123,
+  "commits": 124,
   "years": {
-   "2026": 123
+   "2026": 124
   },
   "first": "2026-09-07",
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -1772,12 +1772,12 @@
    "Python"
   ],
   "stars": 0,
-  "commits": 74,
+  "commits": 75,
   "years": {
-   "2026": 74
+   "2026": 75
   },
   "first": "2026-09-14",
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -3704,17 +3704,17 @@
    "Shell"
   ],
   "stars": 36,
-  "commits": 19458,
+  "commits": 19619,
   "years": {
-   "2026": 19458
+   "2026": 19619
   },
   "first": "2026-03-07",
-  "last": "2026-12-09",
+  "last": "2026-12-10",
   "tag": "v0.60.0-rc3",
   "release": {
-   "tag": "v0.70.2",
-   "url": "https://github.com/almide/almide/releases/tag/v0.70.2",
-   "publishedAt": "2026-11-30T23:13:43Z"
+   "tag": "v0.71.1",
+   "url": "https://github.com/almide/almide/releases/tag/v0.71.1",
+   "publishedAt": "2026-12-09T13:29:12Z"
   },
   "license": "NOASSERTION",
   "topics": [
@@ -3793,12 +3793,12 @@
    "Python"
   ],
   "stars": 1,
-  "commits": 1986,
+  "commits": 1994,
   "years": {
-   "2026": 1986
+   "2026": 1994
   },
   "first": "2026-03-07",
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "tag": "v1.0.0",
   "release": {
    "tag": "v1.0.0",
@@ -3899,12 +3899,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 642,
+  "commits": 643,
   "years": {
-   "2026": 642
+   "2026": 643
   },
   "first": "2026-04-12",
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "license": "MIT",
   "topics": [
    "almide",
@@ -3959,12 +3959,12 @@
    "Almide"
   ],
   "stars": 0,
-  "commits": 30,
+  "commits": 32,
   "years": {
-   "2026": 30
+   "2026": 32
   },
   "first": "2026-03-09",
-  "last": "2026-11-06",
+  "last": "2026-12-09",
   "tag": "v0.4.1",
   "release": {
    "tag": "v0.4.1",
@@ -4307,12 +4307,12 @@
    "Almide"
   ],
   "stars": 0,
-  "commits": 64,
+  "commits": 68,
   "years": {
-   "2026": 64
+   "2026": 68
   },
   "first": "2026-03-28",
-  "last": "2026-11-06",
+  "last": "2026-12-09",
   "license": "MIT",
   "topics": [
    "almide",
@@ -4325,7 +4325,7 @@
    "lang": "bash",
    "code": "# Native FFI — 21 languages via cdylib + byte-buffer protocol\nalmide run src/main.almd -- --lang python mylib.almd\nalmide run src/main.almd -- --lang python,go,swift mylib.almd   # multiple at once\nalmide run src/main.almd -- --list                               # show all 21\nalmide run src/main.almd -- --dry-run --lang ruby mylib.almd     # preview\n\n# WebAssembly + JS/TS — npm-publishable bundle (delegates to almide-wasm-bindgen)\nalmide run src/main.almd -- --target wasm --outdir dist mylib.almd\nalmide run src/main.almd -- --target wasm --outdir dist --pkg-version 1.0.0 mylib.almd\nalmide run src/main.almd -- --target wasm --outdir dist --publish-dry-run mylib.almd\nalmide run src/main.almd -- --target wasm --outdir dist --publish mylib.almd"
   },
-  "score": 6.3
+  "score": 6.4
  },
  {
   "full": "almide/almide.github.io",
@@ -5124,12 +5124,12 @@
    "Almide"
   ],
   "stars": 0,
-  "commits": 33,
+  "commits": 35,
   "years": {
-   "2026": 33
+   "2026": 35
   },
   "first": "2026-05-01",
-  "last": "2026-11-06",
+  "last": "2026-12-09",
   "tag": "v0.3.0",
   "release": {
    "tag": "v0.3.0",

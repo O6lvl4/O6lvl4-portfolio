@@ -237,7 +237,7 @@
     "label": "Repositories"
    },
    {
-    "value": "27,512",
+    "value": "27,714",
     "label": "Commits"
    },
    {
@@ -364,12 +364,12 @@
   "orgCommits": [
    {
     "name": "almide",
-    "count": 23156,
+    "count": 23332,
     "of": 32
    },
    {
     "name": "O6lvl4",
-    "count": 3325,
+    "count": 3349,
     "of": 126
    },
    {
@@ -384,7 +384,7 @@
    },
    {
     "name": "almide-ai",
-    "count": 82,
+    "count": 84,
     "of": 3
    }
   ],
@@ -407,7 +407,7 @@
    },
    {
     "name": "2026",
-    "count": 27267
+    "count": 27469
    }
   ]
  },
@@ -423,7 +423,7 @@
      "label": "Repositories"
     },
     {
-     "value": "22,917",
+     "value": "23,093",
      "label": "Commits"
     },
     {
@@ -438,7 +438,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 22917
+     "count": 23093
     }
    ],
    "works": [
@@ -468,7 +468,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "19,458"
+       "value": "19,619"
       },
       {
        "label": "Started",
@@ -476,7 +476,7 @@
       },
       {
        "label": "Release",
-       "value": "v0.70.2"
+       "value": "v0.71.1"
       },
       {
        "label": "Stars",
@@ -494,7 +494,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-09"
+      "date": "2026-12-10"
      }
     },
     {
@@ -515,7 +515,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "1,986"
+       "value": "1,994"
       },
       {
        "label": "Started",
@@ -537,7 +537,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-08"
+      "date": "2026-12-09"
      }
     },
     {
@@ -682,7 +682,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "642"
+       "value": "643"
       },
       {
        "label": "Started",
@@ -700,7 +700,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-08"
+      "date": "2026-12-09"
      }
     },
     {
@@ -708,7 +708,7 @@
      "id": "almide/vscode-almide",
      "title": "vscode-almide",
      "titleEn": "VS Code extension for Almide (.almd files), with a TextMate grammar generated from Almide source",
-     "date": "Nov 2026",
+     "date": "Dec 2026",
      "format": "Almide",
      "credit": "almide",
      "url": "https://github.com/almide/vscode-almide",
@@ -721,7 +721,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "30"
+       "value": "32"
       },
       {
        "label": "Started",
@@ -739,7 +739,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-09"
      }
     },
     {
@@ -971,7 +971,7 @@
      "id": "almide/almide-lander",
      "title": "almide-lander",
      "titleEn": "Package exporter that compiles Almide modules into native libraries for 21 languages plus npm/Wasm",
-     "date": "Nov 2026",
+     "date": "Dec 2026",
      "format": "Almide",
      "credit": "almide",
      "url": "https://github.com/almide/almide-lander",
@@ -984,7 +984,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "64"
+       "value": "68"
       },
       {
        "label": "Started",
@@ -998,7 +998,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-09"
      }
     },
     {
@@ -1714,7 +1714,7 @@
      "label": "Repositories"
     },
     {
-     "value": "1,389",
+     "value": "1,410",
      "label": "Commits"
     },
     {
@@ -1733,7 +1733,7 @@
     },
     {
      "name": "2026",
-     "count": 1373
+     "count": 1394
     }
    ],
    "works": [
@@ -1929,7 +1929,7 @@
      "id": "O6lvl4/gramide-cli",
      "title": "gramide-cli",
      "titleEn": "The gramide binary: syntax trees for coding agents, composing the engine and language packages.",
-     "date": "Nov 2026",
+     "date": "Dec 2026",
      "format": "Python",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/gramide-cli",
@@ -1941,7 +1941,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "152"
+       "value": "157"
       },
       {
        "label": "Started",
@@ -1959,7 +1959,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-09"
      }
     },
     {
@@ -2010,48 +2010,10 @@
     },
     {
      "image": "",
-     "id": "O6lvl4/gramide-python",
-     "title": "gramide-python",
-     "titleEn": "Python 3.14 support for gramide-cli: lexer, grammar, symbol rules and edit-time recovery, checked against CPython",
-     "date": "Nov 2026",
-     "format": "Almide",
-     "credit": "O6lvl4",
-     "url": "https://github.com/O6lvl4/gramide-python",
-     "tags": [
-      "Almide",
-      "Python",
-      "C"
-     ],
-     "stats": [
-      {
-       "label": "Commits",
-       "value": "138"
-      },
-      {
-       "label": "Started",
-       "value": "Sep 2026"
-      },
-      {
-       "label": "Tag",
-       "value": "v0.1.14"
-      }
-     ],
-     "links": [
-      {
-       "label": "Repository",
-       "href": "https://github.com/O6lvl4/gramide-python"
-      }
-     ],
-     "order": {
-      "date": "2026-11-06"
-     }
-    },
-    {
-     "image": "",
      "id": "O6lvl4/gramide-almide",
      "title": "gramide-almide",
      "titleEn": "Almide package for gramide-cli: lexer spec, grammar, compiled table and symbol rules",
-     "date": "Nov 2026",
+     "date": "Dec 2026",
      "format": "Almide",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/gramide-almide",
@@ -2063,7 +2025,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "136"
+       "value": "138"
       },
       {
        "label": "Started",
@@ -2081,7 +2043,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-09"
      }
     },
     {
@@ -2089,7 +2051,7 @@
      "id": "O6lvl4/gramide-go",
      "title": "gramide-go",
      "titleEn": "Almide package giving gramide the Go lexer spec, grammar, compiled table and symbol rules",
-     "date": "Nov 2026",
+     "date": "Dec 2026",
      "format": "Almide",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/gramide-go",
@@ -2101,7 +2063,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "136"
+       "value": "138"
       },
       {
        "label": "Started",
@@ -2119,7 +2081,45 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-09"
+     }
+    },
+    {
+     "image": "",
+     "id": "O6lvl4/gramide-python",
+     "title": "gramide-python",
+     "titleEn": "Python 3.14 support for gramide-cli: lexer, grammar, symbol rules and edit-time recovery, checked against CPython",
+     "date": "Dec 2026",
+     "format": "Almide",
+     "credit": "O6lvl4",
+     "url": "https://github.com/O6lvl4/gramide-python",
+     "tags": [
+      "Almide",
+      "Python",
+      "C"
+     ],
+     "stats": [
+      {
+       "label": "Commits",
+       "value": "140"
+      },
+      {
+       "label": "Started",
+       "value": "Sep 2026"
+      },
+      {
+       "label": "Tag",
+       "value": "v0.1.14"
+      }
+     ],
+     "links": [
+      {
+       "label": "Repository",
+       "href": "https://github.com/O6lvl4/gramide-python"
+      }
+     ],
+     "order": {
+      "date": "2026-12-09"
      }
     },
     {
@@ -2127,7 +2127,7 @@
      "id": "O6lvl4/gramide-rust",
      "title": "gramide-rust",
      "titleEn": "Almide package giving gramide-cli its Rust lexer spec, grammar, compiled table and symbol rules",
-     "date": "Nov 2026",
+     "date": "Dec 2026",
      "format": "Almide",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/gramide-rust",
@@ -2139,7 +2139,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "137"
+       "value": "139"
       },
       {
        "label": "Started",
@@ -2157,7 +2157,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-09"
      }
     },
     {
@@ -2173,7 +2173,7 @@
      "id": "O6lvl4/golemide",
      "title": "golemide",
      "titleEn": "Read, edit, run the tests: a coding agent that solves more than Aider on the same model",
-     "date": "Nov 2026",
+     "date": "Dec 2026",
      "format": "Almide",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/golemide",
@@ -2185,7 +2185,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "105"
+       "value": "107"
       },
       {
        "label": "Started",
@@ -2203,7 +2203,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-22"
+      "date": "2026-12-09"
      }
     },
     {
@@ -2219,7 +2219,7 @@
      "id": "O6lvl4/hew",
      "title": "hew",
      "titleEn": "Read code the way a model should: cat, grep and sed for coding agents",
-     "date": "Nov 2026",
+     "date": "Dec 2026",
      "format": "Almide",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/hew",
@@ -2231,7 +2231,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "64"
+       "value": "66"
       },
       {
        "label": "Started",
@@ -2249,7 +2249,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-21"
+      "date": "2026-12-09"
      }
     },
     {
@@ -2257,7 +2257,7 @@
      "id": "O6lvl4/gramide-javascript",
      "title": "gramide-javascript",
      "titleEn": "JavaScript language package for gramide: scanner, grammar, table and symbol rules in Almide",
-     "date": "Nov 2026",
+     "date": "Dec 2026",
      "format": "Almide",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/gramide-javascript",
@@ -2269,7 +2269,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "38"
+       "value": "40"
       },
       {
        "label": "Started",
@@ -2287,7 +2287,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-09"
      }
     },
     {
@@ -2295,7 +2295,7 @@
      "id": "O6lvl4/gramide-typescript",
      "title": "gramide-typescript",
      "titleEn": "TypeScript language package for gramide, checked against the TypeScript compiler's parser, in Almide",
-     "date": "Nov 2026",
+     "date": "Dec 2026",
      "format": "Almide",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/gramide-typescript",
@@ -2307,7 +2307,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "31"
+       "value": "33"
       },
       {
        "label": "Started",
@@ -2325,7 +2325,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-09"
      }
     },
     {
@@ -3026,7 +3026,7 @@
      "label": "Repositories"
     },
     {
-     "value": "150",
+     "value": "152",
      "label": "Commits"
     },
     {
@@ -3045,7 +3045,7 @@
     },
     {
      "name": "2026",
-     "count": 123
+     "count": 125
     }
    ],
    "works": [
@@ -3139,7 +3139,7 @@
      "id": "almide-ai/homullus",
      "title": "homullus",
      "titleEn": "Modular AI agent CLI runtime written in Almide, built on almai for multiple LLM providers",
-     "date": "Nov 2026",
+     "date": "Dec 2026",
      "format": "Almide",
      "credit": "almide-ai",
      "url": "https://github.com/almide-ai/homullus",
@@ -3149,7 +3149,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "33"
+       "value": "35"
       },
       {
        "label": "Started",
@@ -3167,7 +3167,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-09"
      }
     },
     {
@@ -5029,7 +5029,7 @@
      "label": "Repositories"
     },
     {
-     "value": "258",
+     "value": "260",
      "label": "Commits"
     },
     {
@@ -5044,7 +5044,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 258
+     "count": 260
     }
    ],
    "works": [
@@ -5110,7 +5110,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "123"
+       "value": "124"
       },
       {
        "label": "Started",
@@ -5128,7 +5128,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-08"
+      "date": "2026-12-09"
      }
     },
     {
@@ -5148,7 +5148,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "74"
+       "value": "75"
       },
       {
        "label": "Started",
@@ -5166,7 +5166,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-08"
+      "date": "2026-12-09"
      }
     },
     {
@@ -6715,7 +6715,7 @@
      "label": "Repositories"
     },
     {
-     "value": "711",
+     "value": "712",
      "label": "Commits"
     },
     {
@@ -6746,7 +6746,7 @@
     },
     {
      "name": "2026",
-     "count": 562
+     "count": 563
     }
    ],
    "works": [
@@ -6976,7 +6976,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "172"
+       "value": "173"
       },
       {
        "label": "Started",
@@ -6990,7 +6990,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-08"
+      "date": "2026-12-09"
      }
     },
     {
