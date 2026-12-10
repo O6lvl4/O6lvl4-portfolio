@@ -403,12 +403,12 @@
    "Python"
   ],
   "stars": 0,
-  "commits": 142,
+  "commits": 146,
   "years": {
-   "2026": 142
+   "2026": 146
   },
   "first": "2026-09-12",
-  "last": "2026-11-23",
+  "last": "2026-12-10",
   "tag": "v0.5.0",
   "license": "NOASSERTION",
   "topics": [],
@@ -418,7 +418,7 @@
    "lang": "sh",
    "code": "comide                                # a conversation in this directory; /exit to leave\ncomide run \"fix the flaky tests\"      # one request, answered, then exit\ncomide --yes --root ../project        # run shell and verify commands without asking\ncomide errand \"make the build pass\"   # one task worked to the end in a terminal, unattended"
   },
-  "score": 11.8
+  "score": 11.9
  },
  {
   "full": "O6lvl4/gramide-almide",
@@ -1249,12 +1249,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 173,
+  "commits": 174,
   "years": {
-   "2026": 173
+   "2026": 174
   },
   "first": "2026-10-07",
-  "last": "2026-12-09",
+  "last": "2026-12-10",
   "topics": [],
   "plate": "code",
   "sample": {
@@ -1378,12 +1378,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 124,
+  "commits": 125,
   "years": {
-   "2026": 124
+   "2026": 125
   },
   "first": "2026-09-07",
-  "last": "2026-12-09",
+  "last": "2026-12-10",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -1772,12 +1772,12 @@
    "Python"
   ],
   "stars": 0,
-  "commits": 75,
+  "commits": 76,
   "years": {
-   "2026": 75
+   "2026": 76
   },
   "first": "2026-09-14",
-  "last": "2026-12-09",
+  "last": "2026-12-10",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -1894,12 +1894,12 @@
    "Python"
   ],
   "stars": 0,
-  "commits": 40,
+  "commits": 44,
   "years": {
-   "2026": 40
+   "2026": 44
   },
   "first": "2026-09-06",
-  "last": "2026-11-06",
+  "last": "2026-12-10",
   "license": "NOASSERTION",
   "topics": [],
   "plate": "code",
@@ -1907,7 +1907,7 @@
    "lang": "",
    "code": "[ctxgate] cargo test output: 403 lines / 12 KB → vaulted as ctx:9258de38065e (NOT in context).\n  full text: ctxgate show 9258de38065e [--grep RE | --around RE N | --lines A-B | --tail N]\ncargo test: FAILED — 238 passed, 3 failed, 0 ignored\nfailed:\n  parser::match_nested\n  wasm::rc_release\n── parser::match_nested ──\n  thread 'parser::match_nested' panicked at src/parser.rs:412:9:\n  assertion `left == right` failed"
   },
-  "score": 5.8
+  "score": 5.9
  },
  {
   "full": "O6lvl4/assay",
@@ -2019,6 +2019,27 @@
   "score": 5.3
  },
  {
+  "full": "O6lvl4/tocsin-almd",
+  "owner": "O6lvl4",
+  "name": "tocsin-almd",
+  "url": "https://github.com/O6lvl4/tocsin-almd",
+  "lead": "Tocsin (supply chain attack early warning) — Almide implementation",
+  "language": "Almide",
+  "languages": [
+   "Almide"
+  ],
+  "stars": 0,
+  "commits": 13,
+  "years": {
+   "2026": 13
+  },
+  "first": "2026-05-12",
+  "last": "2026-12-10",
+  "topics": [],
+  "plate": "code",
+  "score": 5.3
+ },
+ {
   "full": "O6lvl4/uimodulay",
   "owner": "O6lvl4",
   "name": "uimodulay",
@@ -2045,27 +2066,6 @@
    "code": "$ uimodulay https://playwright.dev --ai --depth 2\n\nPage\n├── Header [row 2]\n│   ├── Nav [row 6]\n│   └── Toolbar [row 4]\n├── Hero\n│   ├── Heading \"enables reliable web automation…\"\n│   ├── Paragraph \"One API to drive Chromium, Fire…\"\n│   └── CTA [row 2]\n├── Main\n│   ├── CardGrid [row 3]\n│   ├── Feature\n│   ├── Feature\n│   ├── Feature\n│   ├── BrowserSupport\n│   └── Showcase\n└── Footer\n    ├── LinkColumns [row 3]\n    └── Copyright \"Copyright © 2026 Microsoft\""
   },
   "score": 5.3
- },
- {
-  "full": "O6lvl4/tocsin-almd",
-  "owner": "O6lvl4",
-  "name": "tocsin-almd",
-  "url": "https://github.com/O6lvl4/tocsin-almd",
-  "lead": "Tocsin (supply chain attack early warning) — Almide implementation",
-  "language": "Almide",
-  "languages": [
-   "Almide"
-  ],
-  "stars": 0,
-  "commits": 9,
-  "years": {
-   "2026": 9
-  },
-  "first": "2026-05-12",
-  "last": "2026-11-06",
-  "topics": [],
-  "plate": "code",
-  "score": 5.2
  },
  {
   "full": "O6lvl4/almide-examples",
@@ -3703,13 +3703,13 @@
    "Almide",
    "Shell"
   ],
-  "stars": 36,
-  "commits": 19619,
+  "stars": 39,
+  "commits": 19714,
   "years": {
-   "2026": 19619
+   "2026": 19714
   },
   "first": "2026-03-07",
-  "last": "2026-12-10",
+  "last": "2026-12-11",
   "tag": "v0.60.0-rc3",
   "release": {
    "tag": "v0.71.1",
@@ -3732,7 +3732,7 @@
    "lang": "almd",
    "code": "type Order = { item: String, qty: Int, price: Int }\n\nfn parse(line: String) -> Order? = match line |> string.trim |> string.split(\",\") {\n  [item, qty, price] => match (int.parse(qty), int.parse(price)) {\n    (ok(q), ok(p)) => some({ item: item, qty: q, price: p }),\n    _ => none,\n  },\n  _ => none,\n}\n\nfn main() -> Unit = {\n  let csv = \"\"\"\n    apple,3,120\n    pear,oops,90\n    plum,5,80\n    \"\"\"\n  let orders = csv |> string.lines |> list.filter_map(parse)\n  let total = orders |> list.fold(0, (sum, o) => sum + o.qty * o.price)\n  println(\"${list.len(orders)} orders, total ${total}\")\n}"
   },
-  "score": 195
+  "score": 210
  },
  {
   "full": "almide/porta",
@@ -3793,12 +3793,12 @@
    "Python"
   ],
   "stars": 1,
-  "commits": 1994,
+  "commits": 2008,
   "years": {
-   "2026": 1994
+   "2026": 2008
   },
   "first": "2026-03-07",
-  "last": "2026-12-09",
+  "last": "2026-12-10",
   "tag": "v1.0.0",
   "release": {
    "tag": "v1.0.0",
@@ -3899,12 +3899,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 643,
+  "commits": 644,
   "years": {
-   "2026": 643
+   "2026": 644
   },
   "first": "2026-04-12",
-  "last": "2026-12-09",
+  "last": "2026-12-10",
   "license": "MIT",
   "topics": [
    "almide",
@@ -4202,6 +4202,36 @@
   "score": 9.1
  },
  {
+  "full": "almide/zstd",
+  "owner": "almide",
+  "name": "zstd",
+  "url": "https://github.com/almide/zstd",
+  "lead": "Zstandard in pure Almide: compress, and decompress whole or in pieces",
+  "heading": "zstd",
+  "language": "Almide",
+  "languages": [
+   "Almide",
+   "Python",
+   "Shell"
+  ],
+  "stars": 0,
+  "commits": 3,
+  "years": {
+   "2026": 3
+  },
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "tag": "v0.1.0",
+  "license": "NOASSERTION",
+  "topics": [],
+  "plate": "code",
+  "sample": {
+   "lang": "toml",
+   "code": "[dependencies]\nzstd = { git = \"https://github.com/almide/zstd\", tag = \"v0.1.0\" }"
+  },
+  "score": 9.1
+ },
+ {
   "full": "almide/nnlib",
   "owner": "almide",
   "name": "nnlib",
@@ -4339,22 +4369,22 @@
   "languages": [
    "HTML",
    "CSS",
-   "JavaScript"
+   "TypeScript"
   ],
   "stars": 0,
-  "commits": 60,
+  "commits": 65,
   "years": {
-   "2026": 60
+   "2026": 65
   },
   "first": "2026-11-10",
-  "last": "2026-12-07",
+  "last": "2026-12-10",
   "topics": [],
   "plate": "site",
   "sample": {
    "lang": "sh",
    "code": "npm ci\nnpm test\nnpx playwright install chromium\nnpm run verify"
   },
-  "score": 6.2
+  "score": 6.3
  },
  {
   "full": "almide/almide-wasm-bindgen",
