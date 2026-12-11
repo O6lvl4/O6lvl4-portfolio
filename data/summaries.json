@@ -5354,5 +5354,31 @@
     "命令行批量检查网站"
    ]
   }
+ },
+ "almide/zstd": {
+  "ja": {
+   "what": "Almideだけで実装したZstandard圧縮・展開ライブラリ",
+   "points": [
+    "チェックサム付きフレーム圧縮",
+    "ブロック単位の読み込みと展開",
+    "ネイティブとWebAssemblyに対応"
+   ]
+  },
+  "en": {
+   "what": "A pure Almide library for Zstandard compression and decompression.",
+   "points": [
+    "Frame compression with a checksum",
+    "Block-by-block input and decompression",
+    "Native and WebAssembly targets"
+   ]
+  },
+  "zh": {
+   "what": "纯Almide编写的Zstandard压缩解压库",
+   "points": [
+    "生成带校验和的压缩帧",
+    "逐块读取和解压",
+    "支持原生和WebAssembly"
+   ]
+  }
  }
 }
