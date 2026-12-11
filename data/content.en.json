@@ -12,7 +12,7 @@
   "name": "O6lvl4",
   "realName": "Hiromi Motodera",
   "nameEn": "PUBLIC WORK",
-  "life": "199 repos",
+  "life": "200 repos",
   "avatar": "assets/avatar.png",
   "role": "Building developer tools, from the language up.",
   "ogham": {
@@ -105,9 +105,9 @@
   "first": true
  },
  "home": {
-  "kicker": "199 public repositories",
+  "kicker": "200 public repositories",
   "lead": "I build Almide and tools for the people and agents writing code.",
-  "note": "199 public repositories, side by side. Each plate is drawn from the project itself: the preview its author set for it, its site as it renders, its command as it answers, or what its README says it does.",
+  "note": "200 public repositories, side by side. Each plate is drawn from the project itself: the preview its author set for it, its site as it renders, its command as it answers, or what its README says it does.",
   "description": "I build the tools I work with, starting with the language itself — Almide, and the code readers, agent runtimes and LLM groundwork that run on it."
  },
  "landing": {
@@ -119,11 +119,11 @@
    {
     "heading": "Most written",
     "items": [
-     "Almide（107）",
+     "Almide（108）",
      "Python（41）",
      "Shell（37）",
      "TypeScript（34）",
-     "JavaScript（33）"
+     "JavaScript（34）"
     ]
    },
    {
@@ -142,8 +142,8 @@
   "timeline": [
    {
     "period": "2026",
-    "title": "166 started",
-    "lead": "almide, porta, als, sprid and 162 more",
+    "title": "167 started",
+    "lead": "almide, porta, als, sprid and 163 more",
     "tags": [
      "Rust",
      "Almide"
@@ -218,12 +218,12 @@
    },
    {
     "key": "Last touched",
-    "value": "almide · Dec 2026"
+    "value": "bonsai-almide · Dec 2026"
    },
    {
     "key": "Written in Almide",
-    "value": "45%",
-    "fill": 0.45
+    "value": "46%",
+    "fill": 0.46
    },
    {
     "key": "Commits in 2026",
@@ -233,11 +233,11 @@
   ],
   "figures": [
    {
-    "value": "199",
+    "value": "200",
     "label": "Repositories"
    },
    {
-    "value": "27,847",
+    "value": "27,976",
     "label": "Commits"
    },
    {
@@ -252,7 +252,7 @@
   "langs": [
    {
     "name": "Almide",
-    "count": 90,
+    "count": 91,
     "color": "currentColor"
    },
    {
@@ -342,7 +342,7 @@
   "orgs": [
    {
     "name": "O6lvl4",
-    "count": 126
+    "count": 127
    },
    {
     "name": "almide",
@@ -364,13 +364,13 @@
   "orgCommits": [
    {
     "name": "almide",
-    "count": 23450,
+    "count": 23570,
     "of": 33
    },
    {
     "name": "O6lvl4",
-    "count": 3364,
-    "of": 126
+    "count": 3373,
+    "of": 127
    },
    {
     "name": "almide-graphics",
@@ -407,7 +407,7 @@
    },
    {
     "name": "2026",
-    "count": 27602
+    "count": 27731
    }
   ]
  },
@@ -423,7 +423,7 @@
      "label": "Repositories"
     },
     {
-     "value": "23,211",
+     "value": "23,309",
      "label": "Commits"
     },
     {
@@ -438,7 +438,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 23211
+     "count": 23309
     }
    ],
    "works": [
@@ -468,7 +468,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "19,714"
+       "value": "19,789"
       },
       {
        "label": "Started",
@@ -515,7 +515,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "2,008"
+       "value": "2,012"
       },
       {
        "label": "Started",
@@ -537,7 +537,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-10"
+      "date": "2026-12-11"
      }
     },
     {
@@ -593,14 +593,14 @@
      "url": "https://github.com/almide/docs",
      "tags": [
       "JavaScript",
-      "TypeScript",
       "CSS",
+      "TypeScript",
       "almide"
      ],
      "stats": [
       {
        "label": "Commits",
-       "value": "87"
+       "value": "91"
       },
       {
        "label": "Started",
@@ -622,7 +622,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-05"
+      "date": "2026-12-11"
      }
     },
     {
@@ -682,7 +682,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "644"
+       "value": "645"
       },
       {
        "label": "Started",
@@ -700,7 +700,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-10"
+      "date": "2026-12-11"
      }
     },
     {
@@ -821,7 +821,7 @@
      "image": "",
      "id": "almide/zstd",
      "title": "zstd",
-     "titleEn": "Zstandard in pure Almide: compress, and decompress whole or in pieces",
+     "titleEn": "A pure Almide library for Zstandard compression and decompression.",
      "date": "Dec 2026",
      "format": "Almide",
      "credit": "almide",
@@ -897,7 +897,7 @@
      "id": "almide/playground",
      "title": "playground",
      "titleEn": "Online playground to write and run Almide .almd code in the browser via WASM, no install needed",
-     "date": "Nov 2026",
+     "date": "Dec 2026",
      "format": "JavaScript",
      "credit": "almide",
      "url": "https://github.com/almide/playground",
@@ -910,7 +910,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "183"
+       "value": "189"
       },
       {
        "label": "Started",
@@ -928,7 +928,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-29"
+      "date": "2026-12-11"
      }
     },
     {
@@ -1006,6 +1006,44 @@
     },
     {
      "image": "",
+     "id": "almide/almide.github.io",
+     "title": "almide.github.io",
+     "titleEn": "A landing page introducing the Almide programming language.",
+     "date": "Dec 2026",
+     "format": "HTML",
+     "credit": "almide",
+     "url": "https://github.com/almide/almide.github.io",
+     "tags": [
+      "HTML",
+      "TypeScript",
+      "CSS"
+     ],
+     "stats": [
+      {
+       "label": "Commits",
+       "value": "73"
+      },
+      {
+       "label": "Started",
+       "value": "Nov 2026"
+      }
+     ],
+     "links": [
+      {
+       "label": "Repository",
+       "href": "https://github.com/almide/almide.github.io"
+      },
+      {
+       "label": "Site",
+       "href": "https://almide.github.io/"
+      }
+     ],
+     "order": {
+      "date": "2026-12-11"
+     }
+    },
+    {
+     "image": "",
      "id": "almide/almide-lander",
      "title": "almide-lander",
      "titleEn": "Package exporter that compiles Almide modules into native libraries for 21 languages plus npm/Wasm",
@@ -1037,44 +1075,6 @@
      ],
      "order": {
       "date": "2026-12-09"
-     }
-    },
-    {
-     "image": "",
-     "id": "almide/almide.github.io",
-     "title": "almide.github.io",
-     "titleEn": "A landing page introducing the Almide programming language.",
-     "date": "Dec 2026",
-     "format": "HTML",
-     "credit": "almide",
-     "url": "https://github.com/almide/almide.github.io",
-     "tags": [
-      "HTML",
-      "CSS",
-      "TypeScript"
-     ],
-     "stats": [
-      {
-       "label": "Commits",
-       "value": "65"
-      },
-      {
-       "label": "Started",
-       "value": "Nov 2026"
-      }
-     ],
-     "links": [
-      {
-       "label": "Repository",
-       "href": "https://github.com/almide/almide.github.io"
-      },
-      {
-       "label": "Site",
-       "href": "https://almide.github.io/"
-      }
-     ],
-     "order": {
-      "date": "2026-12-10"
      }
     },
     {
@@ -3064,7 +3064,7 @@
      "label": "Repositories"
     },
     {
-     "value": "152",
+     "value": "174",
      "label": "Commits"
     },
     {
@@ -3083,7 +3083,7 @@
     },
     {
      "name": "2026",
-     "count": 125
+     "count": 147
     }
    ],
    "works": [
@@ -3112,7 +3112,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "41"
+       "value": "63"
       },
       {
        "label": "Started",
@@ -3130,7 +3130,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-08"
+      "date": "2026-12-12"
      }
     },
     {
@@ -5067,7 +5067,7 @@
      "label": "Repositories"
     },
     {
-     "value": "262",
+     "value": "264",
      "label": "Commits"
     },
     {
@@ -5082,7 +5082,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 262
+     "count": 264
     }
    ],
    "works": [
@@ -5148,7 +5148,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "125"
+       "value": "126"
       },
       {
        "label": "Started",
@@ -5166,7 +5166,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-10"
+      "date": "2026-12-11"
      }
     },
     {
@@ -5186,7 +5186,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "76"
+       "value": "77"
       },
       {
        "label": "Started",
@@ -5204,7 +5204,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-10"
+      "date": "2026-12-11"
      }
     },
     {
@@ -6749,11 +6749,11 @@
    "intro": "Touched, compared and left standing: sound made with my own language (almide-audio-poc) and tracing written in it (almide-otel-demo), the way Go reads from version to version (go1.26-vs-go1.27, go1.27-vs-almide), and a template or a study per language and per framework. They are kept because the next time the same wall comes up, the record helps.",
    "figures": [
     {
-     "value": "36",
+     "value": "37",
      "label": "Repositories"
     },
     {
-     "value": "713",
+     "value": "720",
      "label": "Commits"
     },
     {
@@ -6784,7 +6784,7 @@
     },
     {
      "name": "2026",
-     "count": 564
+     "count": 571
     }
    ],
    "works": [
@@ -7014,7 +7014,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "174"
+       "value": "175"
       },
       {
        "label": "Started",
@@ -7028,7 +7028,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-10"
+      "date": "2026-12-11"
      }
     },
     {
@@ -7165,6 +7165,40 @@
      ],
      "order": {
       "date": "2026-11-06"
+     }
+    },
+    {
+     "image": "",
+     "id": "O6lvl4/mdv",
+     "title": "mdv",
+     "titleEn": "A Markdown viewer: GitHub-style rendering in the browser, reloaded on save. Written in Almide.",
+     "date": "Dec 2026",
+     "format": "Almide",
+     "credit": "O6lvl4",
+     "url": "https://github.com/O6lvl4/mdv",
+     "tags": [
+      "Almide",
+      "JavaScript",
+      "CSS"
+     ],
+     "stats": [
+      {
+       "label": "Commits",
+       "value": "6"
+      },
+      {
+       "label": "Started",
+       "value": "Dec 2026"
+      }
+     ],
+     "links": [
+      {
+       "label": "Repository",
+       "href": "https://github.com/O6lvl4/mdv"
+      }
+     ],
+     "order": {
+      "date": "2026-12-11"
      }
     },
     {

@@ -12,7 +12,7 @@
   "name": "O6lvl4",
   "realName": "本寺 広海",
   "nameEn": "PUBLIC WORK",
-  "life": "199 repos",
+  "life": "200 repos",
   "avatar": "assets/avatar.png",
   "role": "開発の道具を、言語からつくる。",
   "ogham": {
@@ -105,9 +105,9 @@
   "first": true
  },
  "home": {
-  "kicker": "公開リポジトリ 199 件",
+  "kicker": "公開リポジトリ 200 件",
   "lead": "Almideと、コードを書く人やエージェントのための道具を開発しています。",
-  "note": "公開リポジトリ 199 件を並べた頁です。各プロジェクトの図版は、作者が設定したプレビュー画像・そのサイトの画面・コマンドの出力・README の要約から作りました。",
+  "note": "公開リポジトリ 200 件を並べた頁です。各プロジェクトの図版は、作者が設定したプレビュー画像・そのサイトの画面・コマンドの出力・README の要約から作りました。",
   "description": "必要な道具を、言語からつくるプログラマーです。静的型付け言語 Almide を設計し、その上でコードを読む道具からエージェントの実行環境までつくっています。"
  },
  "landing": {
@@ -119,11 +119,11 @@
    {
     "heading": "よく書く言語",
     "items": [
-     "Almide（107）",
+     "Almide（108）",
      "Python（41）",
      "Shell（37）",
      "TypeScript（34）",
-     "JavaScript（33）"
+     "JavaScript（34）"
     ]
    },
    {
@@ -142,8 +142,8 @@
   "timeline": [
    {
     "period": "2026年",
-    "title": "166件を始めた",
-    "lead": "almide、porta、als、sprid ほか162件",
+    "title": "167件を始めた",
+    "lead": "almide、porta、als、sprid ほか163件",
     "tags": [
      "Rust",
      "Almide"
@@ -218,12 +218,12 @@
    },
    {
     "key": "直近の更新",
-    "value": "almide · 2026年12月"
+    "value": "bonsai-almide · 2026年12月"
    },
    {
     "key": "Almide で書いた割合",
-    "value": "45%",
-    "fill": 0.45
+    "value": "46%",
+    "fill": 0.46
    },
    {
     "key": "2026年のコミット",
@@ -233,11 +233,11 @@
   ],
   "figures": [
    {
-    "value": "199",
+    "value": "200",
     "label": "公開リポジトリ"
    },
    {
-    "value": "27,847",
+    "value": "27,976",
     "label": "コミット"
    },
    {
@@ -252,7 +252,7 @@
   "langs": [
    {
     "name": "Almide",
-    "count": 90,
+    "count": 91,
     "color": "currentColor"
    },
    {
@@ -342,7 +342,7 @@
   "orgs": [
    {
     "name": "O6lvl4",
-    "count": 126
+    "count": 127
    },
    {
     "name": "almide",
@@ -364,13 +364,13 @@
   "orgCommits": [
    {
     "name": "almide",
-    "count": 23450,
+    "count": 23570,
     "of": 33
    },
    {
     "name": "O6lvl4",
-    "count": 3364,
-    "of": 126
+    "count": 3373,
+    "of": 127
    },
    {
     "name": "almide-graphics",
@@ -407,7 +407,7 @@
    },
    {
     "name": "2026",
-    "count": 27602
+    "count": 27731
    }
   ]
  },
@@ -423,7 +423,7 @@
      "label": "公開リポジトリ"
     },
     {
-     "value": "23,211",
+     "value": "23,309",
      "label": "コミット"
     },
     {
@@ -438,7 +438,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 23211
+     "count": 23309
     }
    ],
    "works": [
@@ -468,7 +468,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "19,714"
+       "value": "19,789"
       },
       {
        "label": "初回",
@@ -515,7 +515,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "2,008"
+       "value": "2,012"
       },
       {
        "label": "初回",
@@ -537,7 +537,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-10"
+      "date": "2026-12-11"
      }
     },
     {
@@ -593,14 +593,14 @@
      "url": "https://github.com/almide/docs",
      "tags": [
       "JavaScript",
-      "TypeScript",
       "CSS",
+      "TypeScript",
       "almide"
      ],
      "stats": [
       {
        "label": "コミット",
-       "value": "87"
+       "value": "91"
       },
       {
        "label": "初回",
@@ -622,7 +622,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-05"
+      "date": "2026-12-11"
      }
     },
     {
@@ -682,7 +682,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "644"
+       "value": "645"
       },
       {
        "label": "初回",
@@ -700,7 +700,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-10"
+      "date": "2026-12-11"
      }
     },
     {
@@ -821,7 +821,7 @@
      "image": "",
      "id": "almide/zstd",
      "title": "zstd",
-     "titleEn": "Zstandard in pure Almide: compress, and decompress whole or in pieces",
+     "titleEn": "Almideだけで実装したZstandard圧縮・展開ライブラリ",
      "date": "2026年12月",
      "format": "Almide",
      "credit": "almide",
@@ -897,7 +897,7 @@
      "id": "almide/playground",
      "title": "playground",
      "titleEn": "ブラウザ上でAlmideコードを書いて実行できるオンラインplayground",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "JavaScript",
      "credit": "almide",
      "url": "https://github.com/almide/playground",
@@ -910,7 +910,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "183"
+       "value": "189"
       },
       {
        "label": "初回",
@@ -928,7 +928,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-29"
+      "date": "2026-12-11"
      }
     },
     {
@@ -1006,6 +1006,44 @@
     },
     {
      "image": "",
+     "id": "almide/almide.github.io",
+     "title": "almide.github.io",
+     "titleEn": "プログラミング言語Almideの紹介サイト",
+     "date": "2026年12月",
+     "format": "HTML",
+     "credit": "almide",
+     "url": "https://github.com/almide/almide.github.io",
+     "tags": [
+      "HTML",
+      "TypeScript",
+      "CSS"
+     ],
+     "stats": [
+      {
+       "label": "コミット",
+       "value": "73"
+      },
+      {
+       "label": "初回",
+       "value": "2026年11月"
+      }
+     ],
+     "links": [
+      {
+       "label": "リポジトリ",
+       "href": "https://github.com/almide/almide.github.io"
+      },
+      {
+       "label": "サイト",
+       "href": "https://almide.github.io/"
+      }
+     ],
+     "order": {
+      "date": "2026-12-11"
+     }
+    },
+    {
+     "image": "",
      "id": "almide/almide-lander",
      "title": "almide-lander",
      "titleEn": "AlmideモジュールをネイティブFFIや各言語向けパッケージに出力するエクスポーター",
@@ -1037,44 +1075,6 @@
      ],
      "order": {
       "date": "2026-12-09"
-     }
-    },
-    {
-     "image": "",
-     "id": "almide/almide.github.io",
-     "title": "almide.github.io",
-     "titleEn": "プログラミング言語Almideの紹介サイト",
-     "date": "2026年12月",
-     "format": "HTML",
-     "credit": "almide",
-     "url": "https://github.com/almide/almide.github.io",
-     "tags": [
-      "HTML",
-      "CSS",
-      "TypeScript"
-     ],
-     "stats": [
-      {
-       "label": "コミット",
-       "value": "65"
-      },
-      {
-       "label": "初回",
-       "value": "2026年11月"
-      }
-     ],
-     "links": [
-      {
-       "label": "リポジトリ",
-       "href": "https://github.com/almide/almide.github.io"
-      },
-      {
-       "label": "サイト",
-       "href": "https://almide.github.io/"
-      }
-     ],
-     "order": {
-      "date": "2026-12-10"
      }
     },
     {
@@ -3064,7 +3064,7 @@
      "label": "公開リポジトリ"
     },
     {
-     "value": "152",
+     "value": "174",
      "label": "コミット"
     },
     {
@@ -3083,7 +3083,7 @@
     },
     {
      "name": "2026",
-     "count": 125
+     "count": 147
     }
    ],
    "works": [
@@ -3112,7 +3112,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "41"
+       "value": "63"
       },
       {
        "label": "初回",
@@ -3130,7 +3130,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-08"
+      "date": "2026-12-12"
      }
     },
     {
@@ -5067,7 +5067,7 @@
      "label": "公開リポジトリ"
     },
     {
-     "value": "262",
+     "value": "264",
      "label": "コミット"
     },
     {
@@ -5082,7 +5082,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 262
+     "count": 264
     }
    ],
    "works": [
@@ -5148,7 +5148,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "125"
+       "value": "126"
       },
       {
        "label": "初回",
@@ -5166,7 +5166,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-10"
+      "date": "2026-12-11"
      }
     },
     {
@@ -5186,7 +5186,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "76"
+       "value": "77"
       },
       {
        "label": "初回",
@@ -5204,7 +5204,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-10"
+      "date": "2026-12-11"
      }
     },
     {
@@ -6749,11 +6749,11 @@
    "intro": "触って、比べて、置いてあるもの。自作言語で鳴らした音（almide-audio-poc）と書いたトレーシング（almide-otel-demo）、Go の版ごとの書き方くらべ（go1.26-vs-go1.27・go1.27-vs-almide）、そして言語・フレームワークごとの雛形と習作。捨てずに残してあるのは、次に同じ壁に当たったときの記録として役に立つからです。",
    "figures": [
     {
-     "value": "36",
+     "value": "37",
      "label": "公開リポジトリ"
     },
     {
-     "value": "713",
+     "value": "720",
      "label": "コミット"
     },
     {
@@ -6784,7 +6784,7 @@
     },
     {
      "name": "2026",
-     "count": 564
+     "count": 571
     }
    ],
    "works": [
@@ -7014,7 +7014,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "174"
+       "value": "175"
       },
       {
        "label": "初回",
@@ -7028,7 +7028,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-10"
+      "date": "2026-12-11"
      }
     },
     {
@@ -7165,6 +7165,40 @@
      ],
      "order": {
       "date": "2026-11-06"
+     }
+    },
+    {
+     "image": "",
+     "id": "O6lvl4/mdv",
+     "title": "mdv",
+     "titleEn": "A Markdown viewer: GitHub-style rendering in the browser, reloaded on save. Written in Almide.",
+     "date": "2026年12月",
+     "format": "Almide",
+     "credit": "O6lvl4",
+     "url": "https://github.com/O6lvl4/mdv",
+     "tags": [
+      "Almide",
+      "JavaScript",
+      "CSS"
+     ],
+     "stats": [
+      {
+       "label": "コミット",
+       "value": "6"
+      },
+      {
+       "label": "初回",
+       "value": "2026年12月"
+      }
+     ],
+     "links": [
+      {
+       "label": "リポジトリ",
+       "href": "https://github.com/O6lvl4/mdv"
+      }
+     ],
+     "order": {
+      "date": "2026-12-11"
      }
     },
     {

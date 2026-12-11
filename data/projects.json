@@ -1249,12 +1249,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 174,
+  "commits": 175,
   "years": {
-   "2026": 174
+   "2026": 175
   },
   "first": "2026-10-07",
-  "last": "2026-12-10",
+  "last": "2026-12-11",
   "topics": [],
   "plate": "code",
   "sample": {
@@ -1378,12 +1378,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 125,
+  "commits": 126,
   "years": {
-   "2026": 125
+   "2026": 126
   },
   "first": "2026-09-07",
-  "last": "2026-12-10",
+  "last": "2026-12-11",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -1772,12 +1772,12 @@
    "Python"
   ],
   "stars": 0,
-  "commits": 76,
+  "commits": 77,
   "years": {
-   "2026": 76
+   "2026": 77
   },
   "first": "2026-09-14",
-  "last": "2026-12-10",
+  "last": "2026-12-11",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -2147,6 +2147,35 @@
   "sample": {
    "lang": "bash",
    "code": "# Go 側 (go.mod が go 1.27rc2 を指しているので、Go 1.21+ ならツールチェーンが自動取得される)\ngo run ./01-generic-methods\n\n# almide 側 (https://github.com/almide/almide)\nalmide run 01-generic-methods/main.almd\n\n# 全部まとめて\n./demo.sh"
+  },
+  "score": 5.1
+ },
+ {
+  "full": "O6lvl4/mdv",
+  "owner": "O6lvl4",
+  "name": "mdv",
+  "url": "https://github.com/O6lvl4/mdv",
+  "lead": "A Markdown viewer: GitHub-style rendering in the browser, reloaded on save. Written in Almide.",
+  "heading": "mdv",
+  "language": "Almide",
+  "languages": [
+   "Almide",
+   "JavaScript",
+   "CSS"
+  ],
+  "stars": 0,
+  "commits": 6,
+  "years": {
+   "2026": 6
+  },
+  "first": "2026-12-11",
+  "last": "2026-12-11",
+  "license": "MIT",
+  "topics": [],
+  "plate": "code",
+  "sample": {
+   "lang": "bash",
+   "code": "mdv README.md            # open a file\nmdv docs                 # browse a directory\nmdv README.md --no-open  # serve without opening the browser\nmdv README.md --html     # print the rendered body and exit"
   },
   "score": 5.1
  },
@@ -3704,9 +3733,9 @@
    "Shell"
   ],
   "stars": 39,
-  "commits": 19714,
+  "commits": 19789,
   "years": {
-   "2026": 19714
+   "2026": 19789
   },
   "first": "2026-03-07",
   "last": "2026-12-11",
@@ -3793,12 +3822,12 @@
    "Python"
   ],
   "stars": 1,
-  "commits": 2008,
+  "commits": 2012,
   "years": {
-   "2026": 2008
+   "2026": 2012
   },
   "first": "2026-03-07",
-  "last": "2026-12-10",
+  "last": "2026-12-11",
   "tag": "v1.0.0",
   "release": {
    "tag": "v1.0.0",
@@ -3830,16 +3859,16 @@
   "language": "JavaScript",
   "languages": [
    "JavaScript",
-   "TypeScript",
-   "CSS"
+   "CSS",
+   "TypeScript"
   ],
   "stars": 1,
-  "commits": 87,
+  "commits": 91,
   "years": {
-   "2026": 87
+   "2026": 91
   },
   "first": "2026-03-27",
-  "last": "2026-12-05",
+  "last": "2026-12-11",
   "topics": [
    "almide",
    "documentation"
@@ -3849,7 +3878,35 @@
    "lang": "mdx",
    "code": "---\ntitle: Some page\n---\n\nimport Playground from '../../../components/Playground.astro';\n\n<Playground sample=\"hello-basic\" />\n<Playground sample=\"modules-two-files\" height={560} hide={['fixtures.almd']} />"
   },
-  "score": 11.7
+  "score": 11.8
+ },
+ {
+  "full": "almide/bonsai-almide",
+  "owner": "almide",
+  "name": "bonsai-almide",
+  "url": "https://github.com/almide/bonsai-almide",
+  "lead": "Bonsai 1-bit LLM in pure Almide → WASM. Browser demo: almide.github.io/bonsai-almide/",
+  "heading": "bonsai-almide",
+  "language": "Almide",
+  "languages": [
+   "Almide",
+   "JavaScript",
+   "HTML"
+  ],
+  "stars": 1,
+  "commits": 63,
+  "years": {
+   "2026": 63
+  },
+  "first": "2026-04-20",
+  "last": "2026-12-12",
+  "topics": [],
+  "plate": "code",
+  "sample": {
+   "lang": "bash",
+   "code": "cd check && almide build src/main.almd --release -o check\n./check Ternary-Bonsai-2-2B-Q2_0.gguf \"Hi\""
+  },
+  "score": 11.3
  },
  {
   "full": "almide/almide-bindgen",
@@ -3899,12 +3956,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 644,
+  "commits": 645,
   "years": {
-   "2026": 644
+   "2026": 645
   },
   "first": "2026-04-12",
-  "last": "2026-12-10",
+  "last": "2026-12-11",
   "license": "MIT",
   "topics": [
    "almide",
@@ -3918,34 +3975,6 @@
    "code": "almide.toml          Package manifest (the harness itself is an Almide package)\nsrc/main.almd        Harness — written in Almide, of course (the daily Almide lane)\nsrc/cellstate.almd   The cell states, the rates and the verdicts BOTH lanes speak\nsrc/msr/             The cross-language lane: neutral task model, language plugins, runner\nmsr/                 Its task set (task-set.json), behavior texts, reference solutions\ntasks/               Task bank (prompts + tests + metadata)\nruns/                Per-day results, committed to git (runs/msr/ for the cross-language lane)\ndashboards/          Static site for visualizing trends (GitHub Pages)\nalmide-pin.toml      Which Almide compiler commit we evaluate against\nmalicious-hints.md   Incident log of hint texts that misled models\nMakefile             `make msr`, `make msr-verify`, `make msr-probe`, `make test`"
   },
   "score": 11
- },
- {
-  "full": "almide/bonsai-almide",
-  "owner": "almide",
-  "name": "bonsai-almide",
-  "url": "https://github.com/almide/bonsai-almide",
-  "lead": "Bonsai 1-bit LLM in pure Almide → WASM. Browser demo: almide.github.io/bonsai-almide/",
-  "heading": "bonsai-almide",
-  "language": "Almide",
-  "languages": [
-   "Almide",
-   "JavaScript",
-   "HTML"
-  ],
-  "stars": 1,
-  "commits": 41,
-  "years": {
-   "2026": 41
-  },
-  "first": "2026-04-20",
-  "last": "2026-12-08",
-  "topics": [],
-  "plate": "code",
-  "sample": {
-   "lang": "bash",
-   "code": "# One-time: download the model into weights/\n#   huggingface-cli download prism-ml/Bonsai-1.7B-gguf --local-dir weights\n\nnpm install  # pulls @huggingface/transformers for the tokenizer + decode\n\nalmide build --fast --target wasm \\\n  examples/bonsai_wasm_entry.almd -o docs/bonsai.wasm\n\n# Greedy (matches path 1 / path 4 in bench_verify_kv)\nnode bench/bench_wasm_kv_stream.mjs\n\n# Chat-template mode (what the browser uses)\nCHAT=1 TEMP=0.8 TOP_K=40 PENALTY=1.3 DECODE=1 \\\n  node bench/bench_wasm_kv_stream.mjs"
-  },
-  "score": 10.8
  },
  {
   "full": "almide/vscode-almide",
@@ -4275,12 +4304,12 @@
    "HTML"
   ],
   "stars": 0,
-  "commits": 183,
+  "commits": 189,
   "years": {
-   "2026": 183
+   "2026": 189
   },
   "first": "2026-03-08",
-  "last": "2026-11-29",
+  "last": "2026-12-11",
   "topics": [
    "almide",
    "playground",
@@ -4292,7 +4321,7 @@
    "lang": "",
    "code": "\n## Visual output\n\nThe playground renders what you print. If a program's stdout is an SVG\ndocument (`<svg …>`) or an ASCII PPM image (`P3 …`), the **Visual** tab shows\nit as an image — vectors via a script-disabled blob `<img>`, pixels via a\ncanvas. The same program prints a valid `.svg` / `.ppm` file natively, so the\nbyte-parity harness still applies. See Examples → Graphics (Mandelbrot,\ngenerative SVG).\n\n## Embedding\n\n`?embed=1` renders a minimal chrome for iframes — no header, no AI bar, just\ntabs, editor, output and a slim Run bar with an \"Open in Playground\" escape\nhatch. `&hide=util.almd` hides tabs from the strip while still compiling them\n(Kotlin-style hidden setup code). Combine with `?example=` or `#code=`:"
   },
-  "score": 8.7
+  "score": 8.8
  },
  {
   "full": "almide/almide-grammar",
@@ -4326,6 +4355,35 @@
   "score": 7.6
  },
  {
+  "full": "almide/almide.github.io",
+  "owner": "almide",
+  "name": "almide.github.io",
+  "url": "https://github.com/almide/almide.github.io",
+  "site": "https://almide.github.io/",
+  "lead": "Landing page for the Almide programming language",
+  "heading": "almide.github.io",
+  "language": "HTML",
+  "languages": [
+   "HTML",
+   "TypeScript",
+   "CSS"
+  ],
+  "stars": 0,
+  "commits": 73,
+  "years": {
+   "2026": 73
+  },
+  "first": "2026-11-10",
+  "last": "2026-12-11",
+  "topics": [],
+  "plate": "site",
+  "sample": {
+   "lang": "sh",
+   "code": "npm ci\nnpm test\nnpx playwright install chromium\nnpm run verify"
+  },
+  "score": 6.5
+ },
+ {
   "full": "almide/almide-lander",
   "owner": "almide",
   "name": "almide-lander",
@@ -4356,35 +4414,6 @@
    "code": "# Native FFI — 21 languages via cdylib + byte-buffer protocol\nalmide run src/main.almd -- --lang python mylib.almd\nalmide run src/main.almd -- --lang python,go,swift mylib.almd   # multiple at once\nalmide run src/main.almd -- --list                               # show all 21\nalmide run src/main.almd -- --dry-run --lang ruby mylib.almd     # preview\n\n# WebAssembly + JS/TS — npm-publishable bundle (delegates to almide-wasm-bindgen)\nalmide run src/main.almd -- --target wasm --outdir dist mylib.almd\nalmide run src/main.almd -- --target wasm --outdir dist --pkg-version 1.0.0 mylib.almd\nalmide run src/main.almd -- --target wasm --outdir dist --publish-dry-run mylib.almd\nalmide run src/main.almd -- --target wasm --outdir dist --publish mylib.almd"
   },
   "score": 6.4
- },
- {
-  "full": "almide/almide.github.io",
-  "owner": "almide",
-  "name": "almide.github.io",
-  "url": "https://github.com/almide/almide.github.io",
-  "site": "https://almide.github.io/",
-  "lead": "Landing page for the Almide programming language",
-  "heading": "almide.github.io",
-  "language": "HTML",
-  "languages": [
-   "HTML",
-   "CSS",
-   "TypeScript"
-  ],
-  "stars": 0,
-  "commits": 65,
-  "years": {
-   "2026": 65
-  },
-  "first": "2026-11-10",
-  "last": "2026-12-10",
-  "topics": [],
-  "plate": "site",
-  "sample": {
-   "lang": "sh",
-   "code": "npm ci\nnpm test\nnpx playwright install chromium\nnpm run verify"
-  },
-  "score": 6.3
  },
  {
   "full": "almide/almide-wasm-bindgen",
