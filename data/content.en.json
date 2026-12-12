@@ -218,12 +218,12 @@
    },
    {
     "key": "Last touched",
-    "value": "bonsai-almide · Dec 2026"
+    "value": "almide · Dec 2026"
    },
    {
     "key": "Written in Almide",
-    "value": "46%",
-    "fill": 0.46
+    "value": "45%",
+    "fill": 0.45
    },
    {
     "key": "Commits in 2026",
@@ -237,7 +237,7 @@
     "label": "Repositories"
    },
    {
-    "value": "27,976",
+    "value": "28,181",
     "label": "Commits"
    },
    {
@@ -252,7 +252,7 @@
   "langs": [
    {
     "name": "Almide",
-    "count": 91,
+    "count": 90,
     "color": "currentColor"
    },
    {
@@ -267,7 +267,7 @@
    },
    {
     "name": "JavaScript",
-    "count": 13,
+    "count": 14,
     "color": "#f1e05a"
    },
    {
@@ -364,12 +364,12 @@
   "orgCommits": [
    {
     "name": "almide",
-    "count": 23570,
+    "count": 23772,
     "of": 33
    },
    {
     "name": "O6lvl4",
-    "count": 3373,
+    "count": 3376,
     "of": 127
    },
    {
@@ -407,7 +407,7 @@
    },
    {
     "name": "2026",
-    "count": 27731
+    "count": 27936
    }
   ]
  },
@@ -423,7 +423,7 @@
      "label": "Repositories"
     },
     {
-     "value": "23,309",
+     "value": "23,480",
      "label": "Commits"
     },
     {
@@ -438,7 +438,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 23309
+     "count": 23480
     }
    ],
    "works": [
@@ -468,7 +468,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "19,789"
+       "value": "19,950"
       },
       {
        "label": "Started",
@@ -494,7 +494,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-11"
+      "date": "2026-12-13"
      }
     },
     {
@@ -515,7 +515,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "2,012"
+       "value": "2,015"
       },
       {
        "label": "Started",
@@ -537,7 +537,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-11"
+      "date": "2026-12-13"
      }
     },
     {
@@ -682,7 +682,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "645"
+       "value": "646"
       },
       {
        "label": "Started",
@@ -700,7 +700,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-11"
+      "date": "2026-12-12"
      }
     },
     {
@@ -1021,7 +1021,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "73"
+       "value": "79"
       },
       {
        "label": "Started",
@@ -1039,7 +1039,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-11"
+      "date": "2026-12-12"
      }
     },
     {
@@ -3064,11 +3064,11 @@
      "label": "Repositories"
     },
     {
-     "value": "174",
+     "value": "205",
      "label": "Commits"
     },
     {
-     "value": "2",
+     "value": "3",
      "label": "Languages"
     },
     {
@@ -3083,7 +3083,7 @@
     },
     {
      "name": "2026",
-     "count": 147
+     "count": 178
     }
    ],
    "works": [
@@ -3101,18 +3101,18 @@
      "title": "bonsai-almide",
      "titleEn": "Browser chat demo running the Bonsai 1-bit LLM compiled to WASM through the Almide language",
      "date": "Dec 2026",
-     "format": "Almide",
+     "format": "JavaScript",
      "credit": "almide",
      "url": "https://github.com/almide/bonsai-almide",
      "tags": [
-      "Almide",
       "JavaScript",
+      "Almide",
       "HTML"
      ],
      "stats": [
       {
        "label": "Commits",
-       "value": "63"
+       "value": "94"
       },
       {
        "label": "Started",
@@ -5067,7 +5067,7 @@
      "label": "Repositories"
     },
     {
-     "value": "264",
+     "value": "266",
      "label": "Commits"
     },
     {
@@ -5082,7 +5082,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 264
+     "count": 266
     }
    ],
    "works": [
@@ -5148,7 +5148,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "126"
+       "value": "127"
       },
       {
        "label": "Started",
@@ -5166,7 +5166,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-11"
+      "date": "2026-12-12"
      }
     },
     {
@@ -5186,7 +5186,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "77"
+       "value": "78"
       },
       {
        "label": "Started",
@@ -5204,7 +5204,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-11"
+      "date": "2026-12-12"
      }
     },
     {
@@ -6753,7 +6753,7 @@
      "label": "Repositories"
     },
     {
-     "value": "720",
+     "value": "721",
      "label": "Commits"
     },
     {
@@ -6784,7 +6784,7 @@
     },
     {
      "name": "2026",
-     "count": 571
+     "count": 572
     }
    ],
    "works": [
@@ -7014,7 +7014,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "175"
+       "value": "176"
       },
       {
        "label": "Started",
@@ -7028,7 +7028,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-11"
+      "date": "2026-12-12"
      }
     },
     {
@@ -7171,7 +7171,7 @@
      "image": "",
      "id": "O6lvl4/mdv",
      "title": "mdv",
-     "titleEn": "A Markdown viewer: GitHub-style rendering in the browser, reloaded on save. Written in Almide.",
+     "titleEn": "A Markdown viewer powered by an Almide parser running in WebAssembly.",
      "date": "Dec 2026",
      "format": "Almide",
      "credit": "O6lvl4",
