@@ -5380,5 +5380,31 @@
     "支持原生和WebAssembly"
    ]
   }
+ },
+ "O6lvl4/mdv": {
+  "ja": {
+   "what": "Almide製のWebAssemblyパーサーで動くMarkdownビューア",
+   "points": [
+    "ファイル・フォルダー・貼り付け入力",
+    "Mermaid図とKaTeX数式の表示",
+    "mdvコマンドでHTML出力"
+   ]
+  },
+  "en": {
+   "what": "A Markdown viewer powered by an Almide parser running in WebAssembly.",
+   "points": [
+    "Files, folders, and pasted text",
+    "Mermaid diagrams and KaTeX math",
+    "HTML output from the mdv CLI"
+   ]
+  },
+  "zh": {
+   "what": "使用Almide解析器的网页Markdown阅读器",
+   "points": [
+    "打开文件、文件夹和粘贴文本",
+    "渲染Mermaid图与KaTeX公式",
+    "用mdv命令输出HTML"
+   ]
+  }
  }
 }
