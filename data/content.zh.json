@@ -218,7 +218,7 @@
    },
    {
     "key": "最近更新",
-    "value": "almide · 2026年12月"
+    "value": "cyber-incident-chronicle · 2026年12月"
    },
    {
     "key": "用 Almide 写的比例",
@@ -237,7 +237,7 @@
     "label": "公开仓库"
    },
    {
-    "value": "28,181",
+    "value": "28,423",
     "label": "提交"
    },
    {
@@ -364,12 +364,12 @@
   "orgCommits": [
    {
     "name": "almide",
-    "count": 23772,
+    "count": 24011,
     "of": 33
    },
    {
     "name": "O6lvl4",
-    "count": 3376,
+    "count": 3379,
     "of": 127
    },
    {
@@ -407,7 +407,7 @@
    },
    {
     "name": "2026",
-    "count": 27936
+    "count": 28178
    }
   ]
  },
@@ -423,7 +423,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "23,480",
+     "value": "23,699",
      "label": "提交"
     },
     {
@@ -438,7 +438,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 23480
+     "count": 23699
     }
    ],
    "works": [
@@ -468,7 +468,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "19,950"
+       "value": "20,153"
       },
       {
        "label": "首次",
@@ -476,7 +476,7 @@
       },
       {
        "label": "发行版",
-       "value": "v0.71.1"
+       "value": "v0.71.2"
       },
       {
        "label": "星标",
@@ -534,6 +534,49 @@
       {
        "label": "仓库",
        "href": "https://github.com/almide/als"
+      }
+     ],
+     "order": {
+      "date": "2026-12-13"
+     }
+    },
+    {
+     "image": "",
+     "id": "almide/almide-bindgen",
+     "title": "almide-bindgen",
+     "titleEn": "用Almide编写的通用FFI绑定生成库",
+     "date": "2026年12月",
+     "format": "Almide",
+     "credit": "almide",
+     "url": "https://github.com/almide/almide-bindgen",
+     "tags": [
+      "Almide",
+      "Shell",
+      "almide",
+      "bindgen"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "55"
+      },
+      {
+       "label": "首次",
+       "value": "2026年3月"
+      },
+      {
+       "label": "标签",
+       "value": "v0.2.1"
+      },
+      {
+       "label": "星标",
+       "value": "1"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/almide/almide-bindgen"
       }
      ],
      "order": {
@@ -627,45 +670,6 @@
     },
     {
      "image": "",
-     "id": "almide/almide-bindgen",
-     "title": "almide-bindgen",
-     "titleEn": "用Almide编写的通用FFI绑定生成库",
-     "date": "2026年11月",
-     "format": "Almide",
-     "credit": "almide",
-     "url": "https://github.com/almide/almide-bindgen",
-     "tags": [
-      "Almide",
-      "Shell",
-      "almide",
-      "bindgen"
-     ],
-     "stats": [
-      {
-       "label": "提交",
-       "value": "54"
-      },
-      {
-       "label": "首次",
-       "value": "2026年3月"
-      },
-      {
-       "label": "星标",
-       "value": "1"
-      }
-     ],
-     "links": [
-      {
-       "label": "仓库",
-       "href": "https://github.com/almide/almide-bindgen"
-      }
-     ],
-     "order": {
-      "date": "2026-11-06"
-     }
-    },
-    {
-     "image": "",
      "id": "almide/almide-dojo",
      "title": "almide-dojo",
      "titleEn": "每日测量Almide中LLM代码的修改存活率",
@@ -682,7 +686,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "646"
+       "value": "649"
       },
       {
        "label": "首次",
@@ -700,7 +704,46 @@
       }
      ],
      "order": {
-      "date": "2026-12-12"
+      "date": "2026-12-13"
+     }
+    },
+    {
+     "image": "",
+     "id": "almide/almide-lander",
+     "title": "almide-lander",
+     "titleEn": "将Almide模块导出为21种语言原生包的工具",
+     "date": "2026年12月",
+     "format": "Almide",
+     "credit": "almide",
+     "url": "https://github.com/almide/almide-lander",
+     "tags": [
+      "Almide",
+      "almide",
+      "code-generation",
+      "ffi"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "72"
+      },
+      {
+       "label": "首次",
+       "value": "2026年3月"
+      },
+      {
+       "label": "标签",
+       "value": "v0.2.1"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/almide/almide-lander"
+      }
+     ],
+     "order": {
+      "date": "2026-12-13"
      }
     },
     {
@@ -721,7 +764,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "32"
+       "value": "33"
       },
       {
        "label": "首次",
@@ -739,7 +782,84 @@
       }
      ],
      "order": {
-      "date": "2026-12-09"
+      "date": "2026-12-13"
+     }
+    },
+    {
+     "image": "",
+     "id": "almide/almide-grammar",
+     "title": "almide-grammar",
+     "titleEn": "Almide语法定义的唯一来源模块",
+     "date": "2026年12月",
+     "format": "Almide",
+     "credit": "almide",
+     "url": "https://github.com/almide/almide-grammar",
+     "tags": [
+      "Almide",
+      "almide",
+      "grammar",
+      "syntax-highlighting"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "32"
+      },
+      {
+       "label": "首次",
+       "value": "2026年3月"
+      },
+      {
+       "label": "标签",
+       "value": "v0.2.1"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/almide/almide-grammar"
+      }
+     ],
+     "order": {
+      "date": "2026-12-13"
+     }
+    },
+    {
+     "image": "",
+     "id": "almide/almide-wasm-bindgen",
+     "title": "almide-wasm-bindgen",
+     "titleEn": "为Almide生成WASM与JS/TS绑定的库",
+     "date": "2026年12月",
+     "format": "Almide",
+     "credit": "almide",
+     "url": "https://github.com/almide/almide-wasm-bindgen",
+     "tags": [
+      "Almide",
+      "JavaScript",
+      "HTML"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "29"
+      },
+      {
+       "label": "首次",
+       "value": "2026年4月"
+      },
+      {
+       "label": "标签",
+       "value": "v0.2.1"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/almide/almide-wasm-bindgen"
+      }
+     ],
+     "order": {
+      "date": "2026-12-13"
      }
     },
     {
@@ -786,7 +906,7 @@
      "id": "almide/llm",
      "title": "llm",
      "titleEn": "Almide的LLM流式客户端",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "Almide",
      "credit": "almide",
      "url": "https://github.com/almide/llm",
@@ -796,7 +916,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "9"
+       "value": "10"
       },
       {
        "label": "首次",
@@ -804,7 +924,7 @@
       },
       {
        "label": "标签",
-       "value": "v0.2.0"
+       "value": "v0.2.1"
       }
      ],
      "links": [
@@ -814,7 +934,82 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-13"
+     }
+    },
+    {
+     "image": "",
+     "id": "almide/parsegen",
+     "title": "parsegen",
+     "titleEn": "Almide编写的tree-sitter兼容解析器生成器",
+     "date": "2026年12月",
+     "format": "Almide",
+     "credit": "almide",
+     "url": "https://github.com/almide/parsegen",
+     "tags": [
+      "Almide",
+      "Shell"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "10"
+      },
+      {
+       "label": "首次",
+       "value": "2026年8月"
+      },
+      {
+       "label": "标签",
+       "value": "v0.1.1"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/almide/parsegen"
+      }
+     ],
+     "order": {
+      "date": "2026-12-13"
+     }
+    },
+    {
+     "image": "",
+     "id": "almide/almide-web",
+     "title": "almide-web",
+     "titleEn": "面向Almide WASM应用的浏览器API绑定",
+     "date": "2026年12月",
+     "format": "JavaScript",
+     "credit": "almide",
+     "url": "https://github.com/almide/almide-web",
+     "tags": [
+      "JavaScript",
+      "Almide",
+      "Shell"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "7"
+      },
+      {
+       "label": "首次",
+       "value": "2026年5月"
+      },
+      {
+       "label": "标签",
+       "value": "v0.1.1"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/almide/almide-web"
+      }
+     ],
+     "order": {
+      "date": "2026-12-13"
      }
     },
     {
@@ -933,45 +1128,6 @@
     },
     {
      "image": "",
-     "id": "almide/almide-grammar",
-     "title": "almide-grammar",
-     "titleEn": "Almide语法定义的唯一来源模块",
-     "date": "2026年9月",
-     "format": "Almide",
-     "credit": "almide",
-     "url": "https://github.com/almide/almide-grammar",
-     "tags": [
-      "Almide",
-      "almide",
-      "grammar",
-      "syntax-highlighting"
-     ],
-     "stats": [
-      {
-       "label": "提交",
-       "value": "29"
-      },
-      {
-       "label": "首次",
-       "value": "2026年3月"
-      },
-      {
-       "label": "标签",
-       "value": "v0.1.0"
-      }
-     ],
-     "links": [
-      {
-       "label": "仓库",
-       "href": "https://github.com/almide/almide-grammar"
-      }
-     ],
-     "order": {
-      "date": "2026-09-07"
-     }
-    },
-    {
-     "image": "",
      "id": "O6lvl4/arlk",
      "title": "arlk",
      "titleEn": "用Almide编写、追踪证明前提的语言",
@@ -1044,75 +1200,6 @@
     },
     {
      "image": "",
-     "id": "almide/almide-lander",
-     "title": "almide-lander",
-     "titleEn": "将Almide模块导出为21种语言原生包的工具",
-     "date": "2026年12月",
-     "format": "Almide",
-     "credit": "almide",
-     "url": "https://github.com/almide/almide-lander",
-     "tags": [
-      "Almide",
-      "almide",
-      "code-generation",
-      "ffi"
-     ],
-     "stats": [
-      {
-       "label": "提交",
-       "value": "68"
-      },
-      {
-       "label": "首次",
-       "value": "2026年3月"
-      }
-     ],
-     "links": [
-      {
-       "label": "仓库",
-       "href": "https://github.com/almide/almide-lander"
-      }
-     ],
-     "order": {
-      "date": "2026-12-09"
-     }
-    },
-    {
-     "image": "",
-     "id": "almide/almide-wasm-bindgen",
-     "title": "almide-wasm-bindgen",
-     "titleEn": "为Almide生成WASM与JS/TS绑定的库",
-     "date": "2026年11月",
-     "format": "Almide",
-     "credit": "almide",
-     "url": "https://github.com/almide/almide-wasm-bindgen",
-     "tags": [
-      "Almide",
-      "JavaScript",
-      "HTML"
-     ],
-     "stats": [
-      {
-       "label": "提交",
-       "value": "28"
-      },
-      {
-       "label": "首次",
-       "value": "2026年4月"
-      }
-     ],
-     "links": [
-      {
-       "label": "仓库",
-       "href": "https://github.com/almide/almide-wasm-bindgen"
-      }
-     ],
-     "order": {
-      "date": "2026-11-06"
-     }
-    },
-    {
-     "image": "",
      "id": "almide/cloud-examples",
      "title": "cloud-examples",
      "titleEn": "在多种云运行方式下复用Almide API的示例",
@@ -1176,39 +1263,6 @@
     },
     {
      "image": "",
-     "id": "almide/parsegen",
-     "title": "parsegen",
-     "titleEn": "Almide编写的tree-sitter兼容解析器生成器",
-     "date": "2026年12月",
-     "format": "Almide",
-     "credit": "almide",
-     "url": "https://github.com/almide/parsegen",
-     "tags": [
-      "Almide",
-      "Shell"
-     ],
-     "stats": [
-      {
-       "label": "提交",
-       "value": "9"
-      },
-      {
-       "label": "首次",
-       "value": "2026年8月"
-      }
-     ],
-     "links": [
-      {
-       "label": "仓库",
-       "href": "https://github.com/almide/parsegen"
-      }
-     ],
-     "order": {
-      "date": "2026-12-08"
-     }
-    },
-    {
-     "image": "",
      "id": "O6lvl4/almide-examples",
      "title": "almide-examples",
      "titleEn": "Almide语言的示例程序与mini-git基准实现",
@@ -1234,40 +1288,6 @@
       {
        "label": "仓库",
        "href": "https://github.com/O6lvl4/almide-examples"
-      }
-     ],
-     "order": {
-      "date": "2026-11-06"
-     }
-    },
-    {
-     "image": "",
-     "id": "almide/almide-web",
-     "title": "almide-web",
-     "titleEn": "面向Almide WASM应用的浏览器API绑定",
-     "date": "2026年11月",
-     "format": "JavaScript",
-     "credit": "almide",
-     "url": "https://github.com/almide/almide-web",
-     "tags": [
-      "JavaScript",
-      "Almide",
-      "Shell"
-     ],
-     "stats": [
-      {
-       "label": "提交",
-       "value": "6"
-      },
-      {
-       "label": "首次",
-       "value": "2026年5月"
-      }
-     ],
-     "links": [
-      {
-       "label": "仓库",
-       "href": "https://github.com/almide/almide-web"
       }
      ],
      "order": {
@@ -1321,7 +1341,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "102",
+     "value": "118",
      "label": "提交"
     },
     {
@@ -1336,20 +1356,59 @@
    "years": [
     {
      "name": "2026",
-     "count": 102
+     "count": 118
     }
    ],
    "works": [
     {
-     "image": "plates/zh/almide/dfa.jpg",
+     "image": "plates/zh/almide/yaml.jpg",
      "readme": {
-      "lead": "Almide的多模式DFA匹配库,将正则集编译为单一自动机",
+      "lead": "Almide 的纯 Almide YAML 解析与序列化库，支持 Codec",
       "points": [
-       "线性时间最左最长匹配",
-       "多模式融合为单一自动机",
-       "纯Almide,支持WASM"
+       "yaml.parse 与 yaml.stringify",
+       "Codec 类型的 encode/decode",
+       "支持流式序列与映射"
       ]
      },
+     "id": "almide/yaml",
+     "title": "yaml",
+     "titleEn": "Almide 的纯 Almide YAML 解析与序列化库，支持 Codec",
+     "date": "2026年12月",
+     "format": "Almide",
+     "credit": "almide",
+     "url": "https://github.com/almide/yaml",
+     "tags": [
+      "Almide",
+      "almide",
+      "parser",
+      "yaml"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "18"
+      },
+      {
+       "label": "首次",
+       "value": "2026年3月"
+      },
+      {
+       "label": "标签",
+       "value": "v0.3.1"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/almide/yaml"
+      }
+     ],
+     "order": {
+      "date": "2026-12-13"
+     }
+    },
+    {
+     "image": "",
      "id": "almide/dfa",
      "title": "dfa",
      "titleEn": "Almide的多模式DFA匹配库,将正则集编译为单一自动机",
@@ -1364,7 +1423,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "13"
+       "value": "14"
       },
       {
        "label": "首次",
@@ -1372,7 +1431,7 @@
       },
       {
        "label": "标签",
-       "value": "v0.1.1"
+       "value": "v0.1.2"
       }
      ],
      "links": [
@@ -1382,7 +1441,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-08"
+      "date": "2026-12-13"
      }
     },
     {
@@ -1403,7 +1462,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "15"
+       "value": "16"
       },
       {
        "label": "首次",
@@ -1411,7 +1470,7 @@
       },
       {
        "label": "标签",
-       "value": "v0.2.0"
+       "value": "v0.2.1"
       }
      ],
      "links": [
@@ -1421,7 +1480,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-08"
+      "date": "2026-12-13"
      }
     },
     {
@@ -1429,10 +1488,47 @@
      "id": "almide/aes",
      "title": "aes",
      "titleEn": "面向Almide的AES-128-CFB8加密库",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "Almide",
      "credit": "almide",
      "url": "https://github.com/almide/aes",
+     "tags": [
+      "Almide",
+      "Rust"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "10"
+      },
+      {
+       "label": "首次",
+       "value": "2026年5月"
+      },
+      {
+       "label": "标签",
+       "value": "v0.2.2"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/almide/aes"
+      }
+     ],
+     "order": {
+      "date": "2026-12-13"
+     }
+    },
+    {
+     "image": "",
+     "id": "almide/almide-sqlite",
+     "title": "almide-sqlite",
+     "titleEn": "面向Almide的SQLite3数据库访问库",
+     "date": "2026年12月",
+     "format": "Almide",
+     "credit": "almide",
+     "url": "https://github.com/almide/almide-sqlite",
      "tags": [
       "Almide",
       "Rust"
@@ -1448,116 +1544,7 @@
       },
       {
        "label": "标签",
-       "value": "v0.2.1"
-      }
-     ],
-     "links": [
-      {
-       "label": "仓库",
-       "href": "https://github.com/almide/aes"
-      }
-     ],
-     "order": {
-      "date": "2026-11-06"
-     }
-    },
-    {
-     "image": "",
-     "id": "almide/yaml",
-     "title": "yaml",
-     "titleEn": "Almide 的纯 Almide YAML 解析与序列化库，支持 Codec",
-     "date": "2026年11月",
-     "format": "Almide",
-     "credit": "almide",
-     "url": "https://github.com/almide/yaml",
-     "tags": [
-      "Almide",
-      "almide",
-      "parser",
-      "yaml"
-     ],
-     "stats": [
-      {
-       "label": "提交",
-       "value": "12"
-      },
-      {
-       "label": "首次",
-       "value": "2026年3月"
-      },
-      {
-       "label": "标签",
-       "value": "v0.2.1"
-      }
-     ],
-     "links": [
-      {
-       "label": "仓库",
-       "href": "https://github.com/almide/yaml"
-      }
-     ],
-     "order": {
-      "date": "2026-11-06"
-     }
-    },
-    {
-     "image": "",
-     "id": "almide/sha1",
-     "title": "sha1",
-     "titleEn": "面向Almide的SHA-1哈希库",
-     "date": "2026年11月",
-     "format": "Almide",
-     "credit": "almide",
-     "url": "https://github.com/almide/sha1",
-     "tags": [
-      "Almide",
-      "Rust"
-     ],
-     "stats": [
-      {
-       "label": "提交",
-       "value": "6"
-      },
-      {
-       "label": "首次",
-       "value": "2026年5月"
-      },
-      {
-       "label": "标签",
-       "value": "v0.2.1"
-      }
-     ],
-     "links": [
-      {
-       "label": "仓库",
-       "href": "https://github.com/almide/sha1"
-      }
-     ],
-     "order": {
-      "date": "2026-11-06"
-     }
-    },
-    {
-     "image": "",
-     "id": "almide/almide-sqlite",
-     "title": "almide-sqlite",
-     "titleEn": "面向Almide的SQLite3数据库访问库",
-     "date": "2026年11月",
-     "format": "Almide",
-     "credit": "almide",
-     "url": "https://github.com/almide/almide-sqlite",
-     "tags": [
-      "Almide",
-      "Rust"
-     ],
-     "stats": [
-      {
-       "label": "提交",
-       "value": "8"
-      },
-      {
-       "label": "首次",
-       "value": "2026年5月"
+       "value": "v0.1.1"
       }
      ],
      "links": [
@@ -1567,7 +1554,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-13"
      }
     },
     {
@@ -1575,7 +1562,7 @@
      "id": "almide/base64",
      "title": "base64",
      "titleEn": "Almide的纯Almide实现Base64编解码库",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "Almide",
      "credit": "almide",
      "url": "https://github.com/almide/base64",
@@ -1588,11 +1575,15 @@
      "stats": [
       {
        "label": "提交",
-       "value": "8"
+       "value": "9"
       },
       {
        "label": "首次",
        "value": "2026年3月"
+      },
+      {
+       "label": "标签",
+       "value": "v0.1.1"
       }
      ],
      "links": [
@@ -1602,7 +1593,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-13"
      }
     },
     {
@@ -1610,7 +1601,7 @@
      "id": "almide/csv",
      "title": "csv",
      "titleEn": "Almide 的 CSV 解析与序列化库,支持 RFC 4180",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "Almide",
      "credit": "almide",
      "url": "https://github.com/almide/csv",
@@ -1623,11 +1614,15 @@
      "stats": [
       {
        "label": "提交",
-       "value": "8"
+       "value": "9"
       },
       {
        "label": "首次",
        "value": "2026年3月"
+      },
+      {
+       "label": "标签",
+       "value": "v0.1.1"
       }
      ],
      "links": [
@@ -1637,7 +1632,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-13"
      }
     },
     {
@@ -1645,7 +1640,7 @@
      "id": "almide/toml",
      "title": "toml",
      "titleEn": "Almide 的 TOML v1.0 解析与序列化库,集成 Codec",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "Almide",
      "credit": "almide",
      "url": "https://github.com/almide/toml",
@@ -1658,11 +1653,15 @@
      "stats": [
       {
        "label": "提交",
-       "value": "11"
+       "value": "12"
       },
       {
        "label": "首次",
        "value": "2026年3月"
+      },
+      {
+       "label": "标签",
+       "value": "v0.1.1"
       }
      ],
      "links": [
@@ -1672,7 +1671,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-13"
      }
     },
     {
@@ -1680,7 +1679,7 @@
      "id": "almide/bigint",
      "title": "bigint",
      "titleEn": "面向Almide的任意精度无符号整数运算库",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "Almide",
      "credit": "almide",
      "url": "https://github.com/almide/bigint",
@@ -1690,11 +1689,15 @@
      "stats": [
       {
        "label": "提交",
-       "value": "6"
+       "value": "7"
       },
       {
        "label": "首次",
        "value": "2026年5月"
+      },
+      {
+       "label": "标签",
+       "value": "v0.1.1"
       }
      ],
      "links": [
@@ -1704,7 +1707,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-13"
      }
     },
     {
@@ -1712,7 +1715,7 @@
      "id": "almide/rsa",
      "title": "rsa",
      "titleEn": "面向Almide的RSA PKCS1v15加密与DER密钥解析库",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "Almide",
      "credit": "almide",
      "url": "https://github.com/almide/rsa",
@@ -1722,11 +1725,15 @@
      "stats": [
       {
        "label": "提交",
-       "value": "6"
+       "value": "7"
       },
       {
        "label": "首次",
        "value": "2026年5月"
+      },
+      {
+       "label": "标签",
+       "value": "v0.1.1"
       }
      ],
      "links": [
@@ -1736,7 +1743,44 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-13"
+     }
+    },
+    {
+     "image": "",
+     "id": "almide/sha1",
+     "title": "sha1",
+     "titleEn": "面向Almide的SHA-1哈希库",
+     "date": "2026年12月",
+     "format": "Almide",
+     "credit": "almide",
+     "url": "https://github.com/almide/sha1",
+     "tags": [
+      "Almide",
+      "Rust"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "7"
+      },
+      {
+       "label": "首次",
+       "value": "2026年5月"
+      },
+      {
+       "label": "标签",
+       "value": "v0.2.2"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/almide/sha1"
+      }
+     ],
+     "order": {
+      "date": "2026-12-13"
      }
     }
    ]
@@ -1752,7 +1796,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "1,418",
+     "value": "1,419",
      "label": "提交"
     },
     {
@@ -1771,7 +1815,7 @@
     },
     {
      "name": "2026",
-     "count": 1402
+     "count": 1403
     }
    ],
    "works": [
@@ -1788,7 +1832,7 @@
      "id": "almide/porta",
      "title": "porta",
      "titleEn": "只用你授予的权限来运行智能体",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "Rust",
      "credit": "almide",
      "url": "https://github.com/almide/porta",
@@ -1801,7 +1845,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "311"
+       "value": "312"
       },
       {
        "label": "首次",
@@ -1823,7 +1867,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-15"
+      "date": "2026-12-13"
      }
     },
     {
@@ -3064,7 +3108,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "205",
+     "value": "208",
      "label": "提交"
     },
     {
@@ -3083,7 +3127,7 @@
     },
     {
      "name": "2026",
-     "count": 178
+     "count": 181
     }
    ],
    "works": [
@@ -3112,11 +3156,15 @@
      "stats": [
       {
        "label": "提交",
-       "value": "94"
+       "value": "97"
       },
       {
        "label": "首次",
        "value": "2026年4月"
+      },
+      {
+       "label": "标签",
+       "value": "v0.1.1"
       },
       {
        "label": "星标",
@@ -3130,7 +3178,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-12"
+      "date": "2026-12-13"
      }
     },
     {
@@ -5067,7 +5115,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "266",
+     "value": "268",
      "label": "提交"
     },
     {
@@ -5082,7 +5130,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 266
+     "count": 268
     }
    ],
    "works": [
@@ -5148,7 +5196,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "127"
+       "value": "128"
       },
       {
        "label": "首次",
@@ -5166,7 +5214,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-12"
+      "date": "2026-12-13"
      }
     },
     {
@@ -5186,7 +5234,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "78"
+       "value": "79"
       },
       {
        "label": "首次",
@@ -5204,7 +5252,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-12"
+      "date": "2026-12-13"
      }
     },
     {
@@ -6753,7 +6801,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "721",
+     "value": "722",
      "label": "提交"
     },
     {
@@ -6784,7 +6832,7 @@
     },
     {
      "name": "2026",
-     "count": 572
+     "count": 573
     }
    ],
    "works": [
@@ -7014,7 +7062,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "176"
+       "value": "177"
       },
       {
        "label": "首次",
@@ -7028,7 +7076,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-12"
+      "date": "2026-12-13"
      }
     },
     {

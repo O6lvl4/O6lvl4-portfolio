@@ -218,7 +218,7 @@
    },
    {
     "key": "Last touched",
-    "value": "almide · Dec 2026"
+    "value": "cyber-incident-chronicle · Dec 2026"
    },
    {
     "key": "Written in Almide",
@@ -237,7 +237,7 @@
     "label": "Repositories"
    },
    {
-    "value": "28,181",
+    "value": "28,423",
     "label": "Commits"
    },
    {
@@ -364,12 +364,12 @@
   "orgCommits": [
    {
     "name": "almide",
-    "count": 23772,
+    "count": 24011,
     "of": 33
    },
    {
     "name": "O6lvl4",
-    "count": 3376,
+    "count": 3379,
     "of": 127
    },
    {
@@ -407,7 +407,7 @@
    },
    {
     "name": "2026",
-    "count": 27936
+    "count": 28178
    }
   ]
  },
@@ -423,7 +423,7 @@
      "label": "Repositories"
     },
     {
-     "value": "23,480",
+     "value": "23,699",
      "label": "Commits"
     },
     {
@@ -438,7 +438,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 23480
+     "count": 23699
     }
    ],
    "works": [
@@ -468,7 +468,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "19,950"
+       "value": "20,153"
       },
       {
        "label": "Started",
@@ -476,7 +476,7 @@
       },
       {
        "label": "Release",
-       "value": "v0.71.1"
+       "value": "v0.71.2"
       },
       {
        "label": "Stars",
@@ -534,6 +534,49 @@
       {
        "label": "Repository",
        "href": "https://github.com/almide/als"
+      }
+     ],
+     "order": {
+      "date": "2026-12-13"
+     }
+    },
+    {
+     "image": "",
+     "id": "almide/almide-bindgen",
+     "title": "almide-bindgen",
+     "titleEn": "Universal FFI binding generator library for Almide, written entirely in Almide",
+     "date": "Dec 2026",
+     "format": "Almide",
+     "credit": "almide",
+     "url": "https://github.com/almide/almide-bindgen",
+     "tags": [
+      "Almide",
+      "Shell",
+      "almide",
+      "bindgen"
+     ],
+     "stats": [
+      {
+       "label": "Commits",
+       "value": "55"
+      },
+      {
+       "label": "Started",
+       "value": "Mar 2026"
+      },
+      {
+       "label": "Tag",
+       "value": "v0.2.1"
+      },
+      {
+       "label": "Stars",
+       "value": "1"
+      }
+     ],
+     "links": [
+      {
+       "label": "Repository",
+       "href": "https://github.com/almide/almide-bindgen"
       }
      ],
      "order": {
@@ -627,45 +670,6 @@
     },
     {
      "image": "",
-     "id": "almide/almide-bindgen",
-     "title": "almide-bindgen",
-     "titleEn": "Universal FFI binding generator library for Almide, written entirely in Almide",
-     "date": "Nov 2026",
-     "format": "Almide",
-     "credit": "almide",
-     "url": "https://github.com/almide/almide-bindgen",
-     "tags": [
-      "Almide",
-      "Shell",
-      "almide",
-      "bindgen"
-     ],
-     "stats": [
-      {
-       "label": "Commits",
-       "value": "54"
-      },
-      {
-       "label": "Started",
-       "value": "Mar 2026"
-      },
-      {
-       "label": "Stars",
-       "value": "1"
-      }
-     ],
-     "links": [
-      {
-       "label": "Repository",
-       "href": "https://github.com/almide/almide-bindgen"
-      }
-     ],
-     "order": {
-      "date": "2026-11-06"
-     }
-    },
-    {
-     "image": "",
      "id": "almide/almide-dojo",
      "title": "almide-dojo",
      "titleEn": "Daily measurement of how often LLM-written code survives modification in Almide, with a harness written in Almide.",
@@ -682,7 +686,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "646"
+       "value": "649"
       },
       {
        "label": "Started",
@@ -700,7 +704,46 @@
       }
      ],
      "order": {
-      "date": "2026-12-12"
+      "date": "2026-12-13"
+     }
+    },
+    {
+     "image": "",
+     "id": "almide/almide-lander",
+     "title": "almide-lander",
+     "titleEn": "Package exporter that compiles Almide modules into native libraries for 21 languages plus npm/Wasm",
+     "date": "Dec 2026",
+     "format": "Almide",
+     "credit": "almide",
+     "url": "https://github.com/almide/almide-lander",
+     "tags": [
+      "Almide",
+      "almide",
+      "code-generation",
+      "ffi"
+     ],
+     "stats": [
+      {
+       "label": "Commits",
+       "value": "72"
+      },
+      {
+       "label": "Started",
+       "value": "Mar 2026"
+      },
+      {
+       "label": "Tag",
+       "value": "v0.2.1"
+      }
+     ],
+     "links": [
+      {
+       "label": "Repository",
+       "href": "https://github.com/almide/almide-lander"
+      }
+     ],
+     "order": {
+      "date": "2026-12-13"
      }
     },
     {
@@ -721,7 +764,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "32"
+       "value": "33"
       },
       {
        "label": "Started",
@@ -739,7 +782,84 @@
       }
      ],
      "order": {
-      "date": "2026-12-09"
+      "date": "2026-12-13"
+     }
+    },
+    {
+     "image": "",
+     "id": "almide/almide-grammar",
+     "title": "almide-grammar",
+     "titleEn": "Single source of truth for Almide syntax: keywords, operators, precedence and TextMate scopes.",
+     "date": "Dec 2026",
+     "format": "Almide",
+     "credit": "almide",
+     "url": "https://github.com/almide/almide-grammar",
+     "tags": [
+      "Almide",
+      "almide",
+      "grammar",
+      "syntax-highlighting"
+     ],
+     "stats": [
+      {
+       "label": "Commits",
+       "value": "32"
+      },
+      {
+       "label": "Started",
+       "value": "Mar 2026"
+      },
+      {
+       "label": "Tag",
+       "value": "v0.2.1"
+      }
+     ],
+     "links": [
+      {
+       "label": "Repository",
+       "href": "https://github.com/almide/almide-grammar"
+      }
+     ],
+     "order": {
+      "date": "2026-12-13"
+     }
+    },
+    {
+     "image": "",
+     "id": "almide/almide-wasm-bindgen",
+     "title": "almide-wasm-bindgen",
+     "titleEn": "Library that generates WebAssembly and JS/TS bindings for Almide, written in Almide",
+     "date": "Dec 2026",
+     "format": "Almide",
+     "credit": "almide",
+     "url": "https://github.com/almide/almide-wasm-bindgen",
+     "tags": [
+      "Almide",
+      "JavaScript",
+      "HTML"
+     ],
+     "stats": [
+      {
+       "label": "Commits",
+       "value": "29"
+      },
+      {
+       "label": "Started",
+       "value": "Apr 2026"
+      },
+      {
+       "label": "Tag",
+       "value": "v0.2.1"
+      }
+     ],
+     "links": [
+      {
+       "label": "Repository",
+       "href": "https://github.com/almide/almide-wasm-bindgen"
+      }
+     ],
+     "order": {
+      "date": "2026-12-13"
      }
     },
     {
@@ -786,7 +906,7 @@
      "id": "almide/llm",
      "title": "llm",
      "titleEn": "Streaming LLM clients for Almide with a shared response format.",
-     "date": "Nov 2026",
+     "date": "Dec 2026",
      "format": "Almide",
      "credit": "almide",
      "url": "https://github.com/almide/llm",
@@ -796,7 +916,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "9"
+       "value": "10"
       },
       {
        "label": "Started",
@@ -804,7 +924,7 @@
       },
       {
        "label": "Tag",
-       "value": "v0.2.0"
+       "value": "v0.2.1"
       }
      ],
      "links": [
@@ -814,7 +934,82 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-13"
+     }
+    },
+    {
+     "image": "",
+     "id": "almide/parsegen",
+     "title": "parsegen",
+     "titleEn": "Pure-Almide, tree-sitter compatible parser generator that reads grammar.json to build syntax trees",
+     "date": "Dec 2026",
+     "format": "Almide",
+     "credit": "almide",
+     "url": "https://github.com/almide/parsegen",
+     "tags": [
+      "Almide",
+      "Shell"
+     ],
+     "stats": [
+      {
+       "label": "Commits",
+       "value": "10"
+      },
+      {
+       "label": "Started",
+       "value": "Aug 2026"
+      },
+      {
+       "label": "Tag",
+       "value": "v0.1.1"
+      }
+     ],
+     "links": [
+      {
+       "label": "Repository",
+       "href": "https://github.com/almide/parsegen"
+      }
+     ],
+     "order": {
+      "date": "2026-12-13"
+     }
+    },
+    {
+     "image": "",
+     "id": "almide/almide-web",
+     "title": "almide-web",
+     "titleEn": "Browser API bindings for Almide WASM apps, bridging Almide code to DOM, fetch and timers.",
+     "date": "Dec 2026",
+     "format": "JavaScript",
+     "credit": "almide",
+     "url": "https://github.com/almide/almide-web",
+     "tags": [
+      "JavaScript",
+      "Almide",
+      "Shell"
+     ],
+     "stats": [
+      {
+       "label": "Commits",
+       "value": "7"
+      },
+      {
+       "label": "Started",
+       "value": "May 2026"
+      },
+      {
+       "label": "Tag",
+       "value": "v0.1.1"
+      }
+     ],
+     "links": [
+      {
+       "label": "Repository",
+       "href": "https://github.com/almide/almide-web"
+      }
+     ],
+     "order": {
+      "date": "2026-12-13"
      }
     },
     {
@@ -933,45 +1128,6 @@
     },
     {
      "image": "",
-     "id": "almide/almide-grammar",
-     "title": "almide-grammar",
-     "titleEn": "Single source of truth for Almide syntax: keywords, operators, precedence and TextMate scopes.",
-     "date": "Sep 2026",
-     "format": "Almide",
-     "credit": "almide",
-     "url": "https://github.com/almide/almide-grammar",
-     "tags": [
-      "Almide",
-      "almide",
-      "grammar",
-      "syntax-highlighting"
-     ],
-     "stats": [
-      {
-       "label": "Commits",
-       "value": "29"
-      },
-      {
-       "label": "Started",
-       "value": "Mar 2026"
-      },
-      {
-       "label": "Tag",
-       "value": "v0.1.0"
-      }
-     ],
-     "links": [
-      {
-       "label": "Repository",
-       "href": "https://github.com/almide/almide-grammar"
-      }
-     ],
-     "order": {
-      "date": "2026-09-07"
-     }
-    },
-    {
-     "image": "",
      "id": "O6lvl4/arlk",
      "title": "arlk",
      "titleEn": "A proof language in Almide that tracks the assumptions behind checked proofs",
@@ -1044,75 +1200,6 @@
     },
     {
      "image": "",
-     "id": "almide/almide-lander",
-     "title": "almide-lander",
-     "titleEn": "Package exporter that compiles Almide modules into native libraries for 21 languages plus npm/Wasm",
-     "date": "Dec 2026",
-     "format": "Almide",
-     "credit": "almide",
-     "url": "https://github.com/almide/almide-lander",
-     "tags": [
-      "Almide",
-      "almide",
-      "code-generation",
-      "ffi"
-     ],
-     "stats": [
-      {
-       "label": "Commits",
-       "value": "68"
-      },
-      {
-       "label": "Started",
-       "value": "Mar 2026"
-      }
-     ],
-     "links": [
-      {
-       "label": "Repository",
-       "href": "https://github.com/almide/almide-lander"
-      }
-     ],
-     "order": {
-      "date": "2026-12-09"
-     }
-    },
-    {
-     "image": "",
-     "id": "almide/almide-wasm-bindgen",
-     "title": "almide-wasm-bindgen",
-     "titleEn": "Library that generates WebAssembly and JS/TS bindings for Almide, written in Almide",
-     "date": "Nov 2026",
-     "format": "Almide",
-     "credit": "almide",
-     "url": "https://github.com/almide/almide-wasm-bindgen",
-     "tags": [
-      "Almide",
-      "JavaScript",
-      "HTML"
-     ],
-     "stats": [
-      {
-       "label": "Commits",
-       "value": "28"
-      },
-      {
-       "label": "Started",
-       "value": "Apr 2026"
-      }
-     ],
-     "links": [
-      {
-       "label": "Repository",
-       "href": "https://github.com/almide/almide-wasm-bindgen"
-      }
-     ],
-     "order": {
-      "date": "2026-11-06"
-     }
-    },
-    {
-     "image": "",
      "id": "almide/cloud-examples",
      "title": "cloud-examples",
      "titleEn": "Examples of one shared Almide JSON API across multiple cloud execution routes",
@@ -1176,39 +1263,6 @@
     },
     {
      "image": "",
-     "id": "almide/parsegen",
-     "title": "parsegen",
-     "titleEn": "Pure-Almide, tree-sitter compatible parser generator that reads grammar.json to build syntax trees",
-     "date": "Dec 2026",
-     "format": "Almide",
-     "credit": "almide",
-     "url": "https://github.com/almide/parsegen",
-     "tags": [
-      "Almide",
-      "Shell"
-     ],
-     "stats": [
-      {
-       "label": "Commits",
-       "value": "9"
-      },
-      {
-       "label": "Started",
-       "value": "Aug 2026"
-      }
-     ],
-     "links": [
-      {
-       "label": "Repository",
-       "href": "https://github.com/almide/parsegen"
-      }
-     ],
-     "order": {
-      "date": "2026-12-08"
-     }
-    },
-    {
-     "image": "",
      "id": "O6lvl4/almide-examples",
      "title": "almide-examples",
      "titleEn": "Example programs and a mini-git benchmark implementation for the Almide programming language",
@@ -1234,40 +1288,6 @@
       {
        "label": "Repository",
        "href": "https://github.com/O6lvl4/almide-examples"
-      }
-     ],
-     "order": {
-      "date": "2026-11-06"
-     }
-    },
-    {
-     "image": "",
-     "id": "almide/almide-web",
-     "title": "almide-web",
-     "titleEn": "Browser API bindings for Almide WASM apps, bridging Almide code to DOM, fetch and timers.",
-     "date": "Nov 2026",
-     "format": "JavaScript",
-     "credit": "almide",
-     "url": "https://github.com/almide/almide-web",
-     "tags": [
-      "JavaScript",
-      "Almide",
-      "Shell"
-     ],
-     "stats": [
-      {
-       "label": "Commits",
-       "value": "6"
-      },
-      {
-       "label": "Started",
-       "value": "May 2026"
-      }
-     ],
-     "links": [
-      {
-       "label": "Repository",
-       "href": "https://github.com/almide/almide-web"
       }
      ],
      "order": {
@@ -1321,7 +1341,7 @@
      "label": "Repositories"
     },
     {
-     "value": "102",
+     "value": "118",
      "label": "Commits"
     },
     {
@@ -1336,20 +1356,59 @@
    "years": [
     {
      "name": "2026",
-     "count": 102
+     "count": 118
     }
    ],
    "works": [
     {
-     "image": "plates/en/almide/dfa.jpg",
+     "image": "plates/en/almide/yaml.jpg",
      "readme": {
-      "lead": "Multi-pattern DFA matcher for Almide: compiles a regex set into one leftmost-longest automaton.",
+      "lead": "Pure Almide YAML parser and serializer for Almide, with Codec integration for typed records",
       "points": [
-       "Leftmost-longest matching in linear time",
-       "One fused automaton for N patterns",
-       "Pure Almide, no @extern, native and WASM"
+       "yaml.parse and yaml.stringify",
+       "yaml.encode and decode for Codec types",
+       "Flow sequences, flow mappings, nesting"
       ]
      },
+     "id": "almide/yaml",
+     "title": "yaml",
+     "titleEn": "Pure Almide YAML parser and serializer for Almide, with Codec integration for typed records",
+     "date": "Dec 2026",
+     "format": "Almide",
+     "credit": "almide",
+     "url": "https://github.com/almide/yaml",
+     "tags": [
+      "Almide",
+      "almide",
+      "parser",
+      "yaml"
+     ],
+     "stats": [
+      {
+       "label": "Commits",
+       "value": "18"
+      },
+      {
+       "label": "Started",
+       "value": "Mar 2026"
+      },
+      {
+       "label": "Tag",
+       "value": "v0.3.1"
+      }
+     ],
+     "links": [
+      {
+       "label": "Repository",
+       "href": "https://github.com/almide/yaml"
+      }
+     ],
+     "order": {
+      "date": "2026-12-13"
+     }
+    },
+    {
+     "image": "",
      "id": "almide/dfa",
      "title": "dfa",
      "titleEn": "Multi-pattern DFA matcher for Almide: compiles a regex set into one leftmost-longest automaton.",
@@ -1364,7 +1423,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "13"
+       "value": "14"
       },
       {
        "label": "Started",
@@ -1372,7 +1431,7 @@
       },
       {
        "label": "Tag",
-       "value": "v0.1.1"
+       "value": "v0.1.2"
       }
      ],
      "links": [
@@ -1382,7 +1441,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-08"
+      "date": "2026-12-13"
      }
     },
     {
@@ -1403,7 +1462,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "15"
+       "value": "16"
       },
       {
        "label": "Started",
@@ -1411,7 +1470,7 @@
       },
       {
        "label": "Tag",
-       "value": "v0.2.0"
+       "value": "v0.2.1"
       }
      ],
      "links": [
@@ -1421,7 +1480,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-08"
+      "date": "2026-12-13"
      }
     },
     {
@@ -1429,10 +1488,47 @@
      "id": "almide/aes",
      "title": "aes",
      "titleEn": "AES-128-CFB8 encryption library for Almide, using AES-NI on Rust and pure Almide on WASM",
-     "date": "Nov 2026",
+     "date": "Dec 2026",
      "format": "Almide",
      "credit": "almide",
      "url": "https://github.com/almide/aes",
+     "tags": [
+      "Almide",
+      "Rust"
+     ],
+     "stats": [
+      {
+       "label": "Commits",
+       "value": "10"
+      },
+      {
+       "label": "Started",
+       "value": "May 2026"
+      },
+      {
+       "label": "Tag",
+       "value": "v0.2.2"
+      }
+     ],
+     "links": [
+      {
+       "label": "Repository",
+       "href": "https://github.com/almide/aes"
+      }
+     ],
+     "order": {
+      "date": "2026-12-13"
+     }
+    },
+    {
+     "image": "",
+     "id": "almide/almide-sqlite",
+     "title": "almide-sqlite",
+     "titleEn": "SQLite3 database access library for the Almide language, installed with almide add",
+     "date": "Dec 2026",
+     "format": "Almide",
+     "credit": "almide",
+     "url": "https://github.com/almide/almide-sqlite",
      "tags": [
       "Almide",
       "Rust"
@@ -1448,116 +1544,7 @@
       },
       {
        "label": "Tag",
-       "value": "v0.2.1"
-      }
-     ],
-     "links": [
-      {
-       "label": "Repository",
-       "href": "https://github.com/almide/aes"
-      }
-     ],
-     "order": {
-      "date": "2026-11-06"
-     }
-    },
-    {
-     "image": "",
-     "id": "almide/yaml",
-     "title": "yaml",
-     "titleEn": "Pure Almide YAML parser and serializer for Almide, with Codec integration for typed records",
-     "date": "Nov 2026",
-     "format": "Almide",
-     "credit": "almide",
-     "url": "https://github.com/almide/yaml",
-     "tags": [
-      "Almide",
-      "almide",
-      "parser",
-      "yaml"
-     ],
-     "stats": [
-      {
-       "label": "Commits",
-       "value": "12"
-      },
-      {
-       "label": "Started",
-       "value": "Mar 2026"
-      },
-      {
-       "label": "Tag",
-       "value": "v0.2.1"
-      }
-     ],
-     "links": [
-      {
-       "label": "Repository",
-       "href": "https://github.com/almide/yaml"
-      }
-     ],
-     "order": {
-      "date": "2026-11-06"
-     }
-    },
-    {
-     "image": "",
-     "id": "almide/sha1",
-     "title": "sha1",
-     "titleEn": "SHA-1 hash library for Almide, native-accelerated on Rust with a pure Almide WASM fallback",
-     "date": "Nov 2026",
-     "format": "Almide",
-     "credit": "almide",
-     "url": "https://github.com/almide/sha1",
-     "tags": [
-      "Almide",
-      "Rust"
-     ],
-     "stats": [
-      {
-       "label": "Commits",
-       "value": "6"
-      },
-      {
-       "label": "Started",
-       "value": "May 2026"
-      },
-      {
-       "label": "Tag",
-       "value": "v0.2.1"
-      }
-     ],
-     "links": [
-      {
-       "label": "Repository",
-       "href": "https://github.com/almide/sha1"
-      }
-     ],
-     "order": {
-      "date": "2026-11-06"
-     }
-    },
-    {
-     "image": "",
-     "id": "almide/almide-sqlite",
-     "title": "almide-sqlite",
-     "titleEn": "SQLite3 database access library for the Almide language, installed with almide add",
-     "date": "Nov 2026",
-     "format": "Almide",
-     "credit": "almide",
-     "url": "https://github.com/almide/almide-sqlite",
-     "tags": [
-      "Almide",
-      "Rust"
-     ],
-     "stats": [
-      {
-       "label": "Commits",
-       "value": "8"
-      },
-      {
-       "label": "Started",
-       "value": "May 2026"
+       "value": "v0.1.1"
       }
      ],
      "links": [
@@ -1567,7 +1554,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-13"
      }
     },
     {
@@ -1575,7 +1562,7 @@
      "id": "almide/base64",
      "title": "base64",
      "titleEn": "Pure Almide Base64 encoding and decoding library, with standard and URL-safe variants.",
-     "date": "Nov 2026",
+     "date": "Dec 2026",
      "format": "Almide",
      "credit": "almide",
      "url": "https://github.com/almide/base64",
@@ -1588,11 +1575,15 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "8"
+       "value": "9"
       },
       {
        "label": "Started",
        "value": "Mar 2026"
+      },
+      {
+       "label": "Tag",
+       "value": "v0.1.1"
       }
      ],
      "links": [
@@ -1602,7 +1593,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-13"
      }
     },
     {
@@ -1610,7 +1601,7 @@
      "id": "almide/csv",
      "title": "csv",
      "titleEn": "Pure Almide CSV parser and serializer with RFC 4180 support, for the Almide language",
-     "date": "Nov 2026",
+     "date": "Dec 2026",
      "format": "Almide",
      "credit": "almide",
      "url": "https://github.com/almide/csv",
@@ -1623,11 +1614,15 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "8"
+       "value": "9"
       },
       {
        "label": "Started",
        "value": "Mar 2026"
+      },
+      {
+       "label": "Tag",
+       "value": "v0.1.1"
       }
      ],
      "links": [
@@ -1637,7 +1632,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-13"
      }
     },
     {
@@ -1645,7 +1640,7 @@
      "id": "almide/toml",
      "title": "toml",
      "titleEn": "TOML v1.0 parser and serializer for Almide, written in pure Almide with Codec integration",
-     "date": "Nov 2026",
+     "date": "Dec 2026",
      "format": "Almide",
      "credit": "almide",
      "url": "https://github.com/almide/toml",
@@ -1658,11 +1653,15 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "11"
+       "value": "12"
       },
       {
        "label": "Started",
        "value": "Mar 2026"
+      },
+      {
+       "label": "Tag",
+       "value": "v0.1.1"
       }
      ],
      "links": [
@@ -1672,7 +1671,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-13"
      }
     },
     {
@@ -1680,7 +1679,7 @@
      "id": "almide/bigint",
      "title": "bigint",
      "titleEn": "Arbitrary-precision unsigned integer arithmetic library for the Almide language",
-     "date": "Nov 2026",
+     "date": "Dec 2026",
      "format": "Almide",
      "credit": "almide",
      "url": "https://github.com/almide/bigint",
@@ -1690,11 +1689,15 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "6"
+       "value": "7"
       },
       {
        "label": "Started",
        "value": "May 2026"
+      },
+      {
+       "label": "Tag",
+       "value": "v0.1.1"
       }
      ],
      "links": [
@@ -1704,7 +1707,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-13"
      }
     },
     {
@@ -1712,7 +1715,7 @@
      "id": "almide/rsa",
      "title": "rsa",
      "titleEn": "An Almide library for RSA PKCS1v15 encryption with DER key parsing.",
-     "date": "Nov 2026",
+     "date": "Dec 2026",
      "format": "Almide",
      "credit": "almide",
      "url": "https://github.com/almide/rsa",
@@ -1722,11 +1725,15 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "6"
+       "value": "7"
       },
       {
        "label": "Started",
        "value": "May 2026"
+      },
+      {
+       "label": "Tag",
+       "value": "v0.1.1"
       }
      ],
      "links": [
@@ -1736,7 +1743,44 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-13"
+     }
+    },
+    {
+     "image": "",
+     "id": "almide/sha1",
+     "title": "sha1",
+     "titleEn": "SHA-1 hash library for Almide, native-accelerated on Rust with a pure Almide WASM fallback",
+     "date": "Dec 2026",
+     "format": "Almide",
+     "credit": "almide",
+     "url": "https://github.com/almide/sha1",
+     "tags": [
+      "Almide",
+      "Rust"
+     ],
+     "stats": [
+      {
+       "label": "Commits",
+       "value": "7"
+      },
+      {
+       "label": "Started",
+       "value": "May 2026"
+      },
+      {
+       "label": "Tag",
+       "value": "v0.2.2"
+      }
+     ],
+     "links": [
+      {
+       "label": "Repository",
+       "href": "https://github.com/almide/sha1"
+      }
+     ],
+     "order": {
+      "date": "2026-12-13"
      }
     }
    ]
@@ -1752,7 +1796,7 @@
      "label": "Repositories"
     },
     {
-     "value": "1,418",
+     "value": "1,419",
      "label": "Commits"
     },
     {
@@ -1771,7 +1815,7 @@
     },
     {
      "name": "2026",
-     "count": 1402
+     "count": 1403
     }
    ],
    "works": [
@@ -1788,7 +1832,7 @@
      "id": "almide/porta",
      "title": "porta",
      "titleEn": "Run an agent with only the permissions you actually granted it",
-     "date": "Nov 2026",
+     "date": "Dec 2026",
      "format": "Rust",
      "credit": "almide",
      "url": "https://github.com/almide/porta",
@@ -1801,7 +1845,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "311"
+       "value": "312"
       },
       {
        "label": "Started",
@@ -1823,7 +1867,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-15"
+      "date": "2026-12-13"
      }
     },
     {
@@ -3064,7 +3108,7 @@
      "label": "Repositories"
     },
     {
-     "value": "205",
+     "value": "208",
      "label": "Commits"
     },
     {
@@ -3083,7 +3127,7 @@
     },
     {
      "name": "2026",
-     "count": 178
+     "count": 181
     }
    ],
    "works": [
@@ -3112,11 +3156,15 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "94"
+       "value": "97"
       },
       {
        "label": "Started",
        "value": "Apr 2026"
+      },
+      {
+       "label": "Tag",
+       "value": "v0.1.1"
       },
       {
        "label": "Stars",
@@ -3130,7 +3178,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-12"
+      "date": "2026-12-13"
      }
     },
     {
@@ -5067,7 +5115,7 @@
      "label": "Repositories"
     },
     {
-     "value": "266",
+     "value": "268",
      "label": "Commits"
     },
     {
@@ -5082,7 +5130,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 266
+     "count": 268
     }
    ],
    "works": [
@@ -5148,7 +5196,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "127"
+       "value": "128"
       },
       {
        "label": "Started",
@@ -5166,7 +5214,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-12"
+      "date": "2026-12-13"
      }
     },
     {
@@ -5186,7 +5234,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "78"
+       "value": "79"
       },
       {
        "label": "Started",
@@ -5204,7 +5252,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-12"
+      "date": "2026-12-13"
      }
     },
     {
@@ -6753,7 +6801,7 @@
      "label": "Repositories"
     },
     {
-     "value": "721",
+     "value": "722",
      "label": "Commits"
     },
     {
@@ -6784,7 +6832,7 @@
     },
     {
      "name": "2026",
-     "count": 572
+     "count": 573
     }
    ],
    "works": [
@@ -7014,7 +7062,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "176"
+       "value": "177"
       },
       {
        "label": "Started",
@@ -7028,7 +7076,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-12"
+      "date": "2026-12-13"
      }
     },
     {

@@ -1249,12 +1249,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 176,
+  "commits": 177,
   "years": {
-   "2026": 176
+   "2026": 177
   },
   "first": "2026-10-07",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "topics": [],
   "plate": "code",
   "sample": {
@@ -1378,19 +1378,19 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 127,
+  "commits": 128,
   "years": {
-   "2026": 127
+   "2026": 128
   },
   "first": "2026-09-07",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "topics": [],
   "plate": "site",
   "sample": {
    "lang": "ts",
    "code": "// src/data/events/2024/si.ts\n{\n  id: 'si-11', threadId: 'si', date: '2024-02-24', weight: 2,\n  title: 'TSMC熊本 JASM第1工場 開所式',\n  body: '…',\n  source: 'TSMC プレスリリース',\n  sourceUrl: 'https://pr.tsmc.com/...',\n  sourceTier: 'primary',\n}"
   },
-  "score": 7.5
+  "score": 7.6
  },
  {
   "full": "O6lvl4/gv",
@@ -1772,12 +1772,12 @@
    "Python"
   ],
   "stars": 0,
-  "commits": 78,
+  "commits": 79,
   "years": {
-   "2026": 78
+   "2026": 79
   },
   "first": "2026-09-14",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -3733,17 +3733,17 @@
    "Shell"
   ],
   "stars": 39,
-  "commits": 19950,
+  "commits": 20153,
   "years": {
-   "2026": 19950
+   "2026": 20153
   },
   "first": "2026-03-07",
   "last": "2026-12-13",
   "tag": "v0.60.0-rc3",
   "release": {
-   "tag": "v0.71.1",
-   "url": "https://github.com/almide/almide/releases/tag/v0.71.1",
-   "publishedAt": "2026-12-09T13:29:12Z"
+   "tag": "v0.71.2",
+   "url": "https://github.com/almide/almide/releases/tag/v0.71.2",
+   "publishedAt": "2026-12-13T06:28:37Z"
   },
   "license": "NOASSERTION",
   "topics": [
@@ -3776,12 +3776,12 @@
    "Almide"
   ],
   "stars": 3,
-  "commits": 311,
+  "commits": 312,
   "years": {
-   "2026": 311
+   "2026": 312
   },
   "first": "2026-04-07",
-  "last": "2026-11-15",
+  "last": "2026-12-13",
   "tag": "v0.6.1",
   "release": {
    "tag": "v0.6.17",
@@ -3862,19 +3862,54 @@
    "HTML"
   ],
   "stars": 1,
-  "commits": 94,
+  "commits": 97,
   "years": {
-   "2026": 94
+   "2026": 97
   },
   "first": "2026-04-20",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
+  "tag": "v0.1.1",
   "topics": [],
   "plate": "code",
   "sample": {
    "lang": "bash",
    "code": "cd check && almide build src/main.almd --release -o check\n./check Ternary-Bonsai-2-2B-Q2_0.gguf \"Hi\""
   },
-  "score": 11.9
+  "score": 15.9
+ },
+ {
+  "full": "almide/almide-bindgen",
+  "owner": "almide",
+  "name": "almide-bindgen",
+  "url": "https://github.com/almide/almide-bindgen",
+  "lead": "Universal FFI binding generator for Almide — 20 language targets, written in Almide",
+  "heading": "almide-bindgen",
+  "language": "Almide",
+  "languages": [
+   "Almide",
+   "Shell"
+  ],
+  "stars": 1,
+  "commits": 55,
+  "years": {
+   "2026": 55
+  },
+  "first": "2026-03-28",
+  "last": "2026-12-13",
+  "tag": "v0.2.1",
+  "license": "MIT",
+  "topics": [
+   "almide",
+   "bindgen",
+   "code-generation",
+   "ffi"
+  ],
+  "plate": "code",
+  "sample": {
+   "lang": "almide",
+   "code": "import bindgen\n\n// Version + supported languages\nbindgen.version()                    // \"0.1.0\"\nbindgen.supported_languages()        // [\"python\", \"go\", ..., \"powershell\"]\n\n// Generate Rust FFI scaffolding\nlet lib_rs = bindgen.scaffolding.generate(iface_json, rust_source)\nlet cargo  = bindgen.scaffolding.generate_cargo(iface_json)\n\n// Generate language bindings (all return String)\nlet py_code = bindgen.bindings.python.generate(iface_json)\nlet go_code = bindgen.bindings.go.generate(iface_json)\n// ... 20 languages"
+  },
+  "score": 15.1
  },
  {
   "full": "almide/docs",
@@ -3909,39 +3944,6 @@
   "score": 11.8
  },
  {
-  "full": "almide/almide-bindgen",
-  "owner": "almide",
-  "name": "almide-bindgen",
-  "url": "https://github.com/almide/almide-bindgen",
-  "lead": "Universal FFI binding generator for Almide — 20 language targets, written in Almide",
-  "heading": "almide-bindgen",
-  "language": "Almide",
-  "languages": [
-   "Almide",
-   "Shell"
-  ],
-  "stars": 1,
-  "commits": 54,
-  "years": {
-   "2026": 54
-  },
-  "first": "2026-03-28",
-  "last": "2026-11-06",
-  "license": "MIT",
-  "topics": [
-   "almide",
-   "bindgen",
-   "code-generation",
-   "ffi"
-  ],
-  "plate": "code",
-  "sample": {
-   "lang": "almide",
-   "code": "import bindgen\n\n// Version + supported languages\nbindgen.version()                    // \"0.1.0\"\nbindgen.supported_languages()        // [\"python\", \"go\", ..., \"powershell\"]\n\n// Generate Rust FFI scaffolding\nlet lib_rs = bindgen.scaffolding.generate(iface_json, rust_source)\nlet cargo  = bindgen.scaffolding.generate_cargo(iface_json)\n\n// Generate language bindings (all return String)\nlet py_code = bindgen.bindings.python.generate(iface_json)\nlet go_code = bindgen.bindings.go.generate(iface_json)\n// ... 20 languages"
-  },
-  "score": 11.1
- },
- {
   "full": "almide/almide-dojo",
   "owner": "almide",
   "name": "almide-dojo",
@@ -3956,12 +3958,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 646,
+  "commits": 649,
   "years": {
-   "2026": 646
+   "2026": 649
   },
   "first": "2026-04-12",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "license": "MIT",
   "topics": [
    "almide",
@@ -3977,6 +3979,39 @@
   "score": 11
  },
  {
+  "full": "almide/almide-lander",
+  "owner": "almide",
+  "name": "almide-lander",
+  "url": "https://github.com/almide/almide-lander",
+  "lead": "Cross-language package exporter — compile Almide modules to native shared libraries with bindings for Python, Go, Swift, Ruby, C, and more",
+  "heading": "Native FFI — 21 languages via cdylib + byte-buffer protocol",
+  "language": "Almide",
+  "languages": [
+   "Almide"
+  ],
+  "stars": 0,
+  "commits": 72,
+  "years": {
+   "2026": 72
+  },
+  "first": "2026-03-28",
+  "last": "2026-12-13",
+  "tag": "v0.2.1",
+  "license": "MIT",
+  "topics": [
+   "almide",
+   "code-generation",
+   "ffi",
+   "package-manager"
+  ],
+  "plate": "code",
+  "sample": {
+   "lang": "bash",
+   "code": "# Native FFI — 21 languages via cdylib + byte-buffer protocol\nalmide run src/main.almd -- --lang python mylib.almd\nalmide run src/main.almd -- --lang python,go,swift mylib.almd   # multiple at once\nalmide run src/main.almd -- --list                               # show all 21\nalmide run src/main.almd -- --dry-run --lang ruby mylib.almd     # preview\n\n# WebAssembly + JS/TS — npm-publishable bundle (delegates to almide-wasm-bindgen)\nalmide run src/main.almd -- --target wasm --outdir dist mylib.almd\nalmide run src/main.almd -- --target wasm --outdir dist --pkg-version 1.0.0 mylib.almd\nalmide run src/main.almd -- --target wasm --outdir dist --publish-dry-run mylib.almd\nalmide run src/main.almd -- --target wasm --outdir dist --publish mylib.almd"
+  },
+  "score": 10.4
+ },
+ {
   "full": "almide/vscode-almide",
   "owner": "almide",
   "name": "vscode-almide",
@@ -3988,12 +4023,12 @@
    "Almide"
   ],
   "stars": 0,
-  "commits": 32,
+  "commits": 33,
   "years": {
-   "2026": 32
+   "2026": 33
   },
   "first": "2026-03-09",
-  "last": "2026-12-09",
+  "last": "2026-12-13",
   "tag": "v0.4.1",
   "release": {
    "tag": "v0.4.1",
@@ -4012,6 +4047,66 @@
   "sample": {
    "lang": "bash",
    "code": "cd vscode\nnpx vsce package\ncode --install-extension almide-lang-*.vsix"
+  },
+  "score": 9.7
+ },
+ {
+  "full": "almide/almide-grammar",
+  "owner": "almide",
+  "name": "almide-grammar",
+  "url": "https://github.com/almide/almide-grammar",
+  "lead": "Single source of truth for Almide language grammar — keywords, operators, precedence.",
+  "heading": "almide-grammar",
+  "language": "Almide",
+  "languages": [
+   "Almide"
+  ],
+  "stars": 0,
+  "commits": 32,
+  "years": {
+   "2026": 32
+  },
+  "first": "2026-03-13",
+  "last": "2026-12-13",
+  "tag": "v0.2.1",
+  "topics": [
+   "almide",
+   "grammar",
+   "syntax-highlighting"
+  ],
+  "plate": "code",
+  "sample": {
+   "lang": "toml",
+   "code": "[dependencies]\nalmide-grammar = { git = \"https://github.com/almide/almide-grammar\" }"
+  },
+  "score": 9.6
+ },
+ {
+  "full": "almide/almide-wasm-bindgen",
+  "owner": "almide",
+  "name": "almide-wasm-bindgen",
+  "url": "https://github.com/almide/almide-wasm-bindgen",
+  "lead": "WebAssembly + JS/TS binding generator for Almide (written in Almide)",
+  "heading": "almide-wasm-bindgen",
+  "language": "Almide",
+  "languages": [
+   "Almide",
+   "JavaScript",
+   "HTML"
+  ],
+  "stars": 0,
+  "commits": 29,
+  "years": {
+   "2026": 29
+  },
+  "first": "2026-04-14",
+  "last": "2026-12-13",
+  "tag": "v0.2.1",
+  "topics": [],
+  "plate": "code",
+  "sample": {
+   "lang": "",
+   "code": "almide-bindgen          Native FFI (cdylib + byte-buffer, 21 languages)\nalmide-wasm-bindgen     WASM target (linear memory + __alloc, JS/TS surface)  ← this repo\nalmide-lander           CLI that orchestrates both"
   },
   "score": 9.6
  },
@@ -4056,6 +4151,37 @@
   "score": 9.5
  },
  {
+  "full": "almide/yaml",
+  "owner": "almide",
+  "name": "yaml",
+  "url": "https://github.com/almide/yaml",
+  "lead": "YAML parser and serializer for Almide with Codec integration. 146 tests.",
+  "heading": "almide/yaml",
+  "language": "Almide",
+  "languages": [
+   "Almide"
+  ],
+  "stars": 0,
+  "commits": 18,
+  "years": {
+   "2026": 18
+  },
+  "first": "2026-03-29",
+  "last": "2026-12-13",
+  "tag": "v0.3.1",
+  "topics": [
+   "almide",
+   "parser",
+   "yaml"
+  ],
+  "plate": "code",
+  "sample": {
+   "lang": "bash",
+   "code": "almide add almide/yaml\n```\n\n## Usage\n\n```almide\nimport yaml\n\n// Parse YAML text\nlet config = yaml.parse(\"\"\"\n  server:\n    host: localhost\n    port: 8080\n  debug: true\n  \"\"\")!\n\n// Stringify Value to YAML\nlet text = yaml.stringify(config)"
+  },
+  "score": 9.4
+ },
+ {
   "full": "almide/dfa",
   "owner": "almide",
   "name": "dfa",
@@ -4068,13 +4194,13 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 13,
+  "commits": 14,
   "years": {
-   "2026": 13
+   "2026": 14
   },
   "first": "2026-08-16",
-  "last": "2026-12-08",
-  "tag": "v0.1.1",
+  "last": "2026-12-13",
+  "tag": "v0.1.2",
   "topics": [],
   "plate": "code",
   "sample": {
@@ -4095,13 +4221,13 @@
    "Almide"
   ],
   "stars": 0,
-  "commits": 15,
+  "commits": 16,
   "years": {
-   "2026": 15
+   "2026": 16
   },
   "first": "2026-04-08",
-  "last": "2026-12-08",
-  "tag": "v0.2.0",
+  "last": "2026-12-13",
+  "tag": "v0.2.1",
   "topics": [
    "almide",
    "codegen",
@@ -4128,18 +4254,108 @@
    "Rust"
   ],
   "stars": 0,
-  "commits": 9,
+  "commits": 10,
   "years": {
-   "2026": 9
+   "2026": 10
   },
   "first": "2026-05-21",
-  "last": "2026-11-06",
-  "tag": "v0.2.1",
+  "last": "2026-12-13",
+  "tag": "v0.2.2",
   "topics": [],
   "plate": "code",
   "sample": {
    "lang": "almide",
    "code": "import aes\nimport bytes\n\nlet key = bytes.from_list([0x00, 0x01, 0x02, 0x03, 0x04, 0x05, 0x06, 0x07,\n                           0x08, 0x09, 0x0A, 0x0B, 0x0C, 0x0D, 0x0E, 0x0F])\nlet iv = key\nlet state = aes.new_cfb8(key, iv)\n\nlet encrypted = aes.cfb8_encrypt(state, plaintext)\n// encrypted.data   — ciphertext\n// encrypted.state  — updated state for next call\n\nlet decrypted = aes.cfb8_decrypt(encrypted.state, encrypted.data)"
+  },
+  "score": 9.2
+ },
+ {
+  "full": "almide/almide-sqlite",
+  "owner": "almide",
+  "name": "almide-sqlite",
+  "url": "https://github.com/almide/almide-sqlite",
+  "lead": "SQLite3 database access for Almide",
+  "heading": "almide-sqlite",
+  "language": "Almide",
+  "languages": [
+   "Almide",
+   "Rust"
+  ],
+  "stars": 0,
+  "commits": 9,
+  "years": {
+   "2026": 9
+  },
+  "first": "2026-05-12",
+  "last": "2026-12-13",
+  "tag": "v0.1.1",
+  "topics": [],
+  "plate": "code",
+  "sample": {
+   "lang": "bash",
+   "code": "almide add almide-sqlite@v0.1.0\n```\n\n## Usage"
+  },
+  "score": 9.2
+ },
+ {
+  "full": "almide/base64",
+  "owner": "almide",
+  "name": "base64",
+  "url": "https://github.com/almide/base64",
+  "lead": "Base64 encoding and decoding for Almide. Standard and URL-safe variants.",
+  "heading": "almide/base64",
+  "language": "Almide",
+  "languages": [
+   "Almide"
+  ],
+  "stars": 0,
+  "commits": 9,
+  "years": {
+   "2026": 9
+  },
+  "first": "2026-03-29",
+  "last": "2026-12-13",
+  "tag": "v0.1.1",
+  "topics": [
+   "almide",
+   "base64",
+   "encoding"
+  ],
+  "plate": "code",
+  "sample": {
+   "lang": "bash",
+   "code": "almide add almide/base64\n```\n\n## Usage"
+  },
+  "score": 9.2
+ },
+ {
+  "full": "almide/csv",
+  "owner": "almide",
+  "name": "csv",
+  "url": "https://github.com/almide/csv",
+  "lead": "CSV parser and serializer for Almide. Quoted fields, header rows, roundtrip-safe.",
+  "heading": "almide/csv",
+  "language": "Almide",
+  "languages": [
+   "Almide"
+  ],
+  "stars": 0,
+  "commits": 9,
+  "years": {
+   "2026": 9
+  },
+  "first": "2026-03-29",
+  "last": "2026-12-13",
+  "tag": "v0.1.1",
+  "topics": [
+   "almide",
+   "csv",
+   "parser"
+  ],
+  "plate": "code",
+  "sample": {
+   "lang": "bash",
+   "code": "almide add almide/csv\n```\n\n## Usage\n\n```almide\nimport csv\n\n// Parse CSV text to array of arrays\nlet data = csv.parse(\"name,age\\nAlice,30\\nBob,25\")!\n\n// Parse with header row → array of objects\nlet records = csv.parse_records(\"name,age\\nAlice,30\\nBob,25\")!\n\n// Stringify array of arrays\nlet text = csv.stringify(data)\n\n// Stringify array of objects (auto-generates header)\nlet text = csv.stringify_records(records)"
   },
   "score": 9.2
  },
@@ -4155,13 +4371,13 @@
    "Almide"
   ],
   "stars": 0,
-  "commits": 9,
+  "commits": 10,
   "years": {
-   "2026": 9
+   "2026": 10
   },
   "first": "2026-10-18",
-  "last": "2026-11-06",
-  "tag": "v0.2.0",
+  "last": "2026-12-13",
+  "tag": "v0.2.1",
   "license": "NOASSERTION",
   "topics": [],
   "plate": "code",
@@ -4172,12 +4388,36 @@
   "score": 9.2
  },
  {
-  "full": "almide/yaml",
+  "full": "almide/parsegen",
   "owner": "almide",
-  "name": "yaml",
-  "url": "https://github.com/almide/yaml",
-  "lead": "YAML parser and serializer for Almide with Codec integration. 146 tests.",
-  "heading": "almide/yaml",
+  "name": "parsegen",
+  "url": "https://github.com/almide/parsegen",
+  "lead": "tree-sitter compatible parser generator for Almide. Reads grammar.json — no C, no dynamic loading, runs in WASM.",
+  "heading": "almide/parsegen",
+  "language": "Almide",
+  "languages": [
+   "Almide",
+   "Shell"
+  ],
+  "stars": 0,
+  "commits": 10,
+  "years": {
+   "2026": 10
+  },
+  "first": "2026-08-16",
+  "last": "2026-12-13",
+  "tag": "v0.1.1",
+  "topics": [],
+  "plate": "code",
+  "score": 9.2
+ },
+ {
+  "full": "almide/toml",
+  "owner": "almide",
+  "name": "toml",
+  "url": "https://github.com/almide/toml",
+  "lead": "TOML v1.0 parser and serializer for Almide with Codec integration. 70 tests.",
+  "heading": "almide/toml",
   "language": "Almide",
   "languages": [
    "Almide"
@@ -4188,19 +4428,92 @@
    "2026": 12
   },
   "first": "2026-03-29",
-  "last": "2026-11-06",
-  "tag": "v0.2.1",
+  "last": "2026-12-13",
+  "tag": "v0.1.1",
   "topics": [
    "almide",
    "parser",
-   "yaml"
+   "toml"
   ],
   "plate": "code",
   "sample": {
    "lang": "bash",
-   "code": "almide add almide/yaml\n```\n\n## Usage\n\n```almide\nimport yaml\n\n// Parse YAML text\nlet config = yaml.parse(\"\"\"\n  server:\n    host: localhost\n    port: 8080\n  debug: true\n  \"\"\")!\n\n// Stringify Value to YAML\nlet text = yaml.stringify(config)"
+   "code": "almide add almide/toml\n```\n\n## Usage\n\n```almide\nimport toml\n\n// Parse TOML text\nlet config = toml.parse(\"\"\"\n[server]\nhost = \"localhost\"\nport = 8080\ndebug = false\n\"\"\")!\n\n// Stringify Value to TOML\nlet text = toml.stringify(config)"
   },
   "score": 9.2
+ },
+ {
+  "full": "almide/almide-web",
+  "owner": "almide",
+  "name": "almide-web",
+  "url": "https://github.com/almide/almide-web",
+  "lead": "Browser API bindings for Almide WASM (DOM, fetch, storage, timer, console)",
+  "heading": "almide-web",
+  "language": "JavaScript",
+  "languages": [
+   "JavaScript",
+   "Almide",
+   "Shell"
+  ],
+  "stars": 0,
+  "commits": 7,
+  "years": {
+   "2026": 7
+  },
+  "first": "2026-05-16",
+  "last": "2026-12-13",
+  "tag": "v0.1.1",
+  "topics": [],
+  "plate": "code",
+  "sample": {
+   "lang": "almide",
+   "code": "import almide-web.dom as dom\nimport almide-web.fetch as fetch\n\nlet url = dom.str(\"https://api.example.com/data\")\nlet req_id = fetch.get(url)"
+  },
+  "score": 9.1
+ },
+ {
+  "full": "almide/bigint",
+  "owner": "almide",
+  "name": "bigint",
+  "url": "https://github.com/almide/bigint",
+  "lead": "Arbitrary-precision unsigned integer arithmetic for Almide",
+  "language": "Almide",
+  "languages": [
+   "Almide"
+  ],
+  "stars": 0,
+  "commits": 7,
+  "years": {
+   "2026": 7
+  },
+  "first": "2026-05-21",
+  "last": "2026-12-13",
+  "tag": "v0.1.1",
+  "topics": [],
+  "plate": "code",
+  "score": 9.1
+ },
+ {
+  "full": "almide/rsa",
+  "owner": "almide",
+  "name": "rsa",
+  "url": "https://github.com/almide/rsa",
+  "lead": "RSA PKCS1v15 encryption with DER key parsing for Almide",
+  "language": "Almide",
+  "languages": [
+   "Almide"
+  ],
+  "stars": 0,
+  "commits": 7,
+  "years": {
+   "2026": 7
+  },
+  "first": "2026-05-21",
+  "last": "2026-12-13",
+  "tag": "v0.1.1",
+  "topics": [],
+  "plate": "code",
+  "score": 9.1
  },
  {
   "full": "almide/sha1",
@@ -4215,13 +4528,13 @@
    "Rust"
   ],
   "stars": 0,
-  "commits": 6,
+  "commits": 7,
   "years": {
-   "2026": 6
+   "2026": 7
   },
   "first": "2026-05-21",
-  "last": "2026-11-06",
-  "tag": "v0.2.1",
+  "last": "2026-12-13",
+  "tag": "v0.2.2",
   "topics": [],
   "plate": "code",
   "sample": {
@@ -4324,37 +4637,6 @@
   "score": 8.8
  },
  {
-  "full": "almide/almide-grammar",
-  "owner": "almide",
-  "name": "almide-grammar",
-  "url": "https://github.com/almide/almide-grammar",
-  "lead": "Single source of truth for Almide language grammar — keywords, operators, precedence.",
-  "heading": "almide-grammar",
-  "language": "Almide",
-  "languages": [
-   "Almide"
-  ],
-  "stars": 0,
-  "commits": 29,
-  "years": {
-   "2026": 29
-  },
-  "first": "2026-03-13",
-  "last": "2026-09-07",
-  "tag": "v0.1.0",
-  "topics": [
-   "almide",
-   "grammar",
-   "syntax-highlighting"
-  ],
-  "plate": "code",
-  "sample": {
-   "lang": "toml",
-   "code": "[dependencies]\nalmide-grammar = { git = \"https://github.com/almide/almide-grammar\" }"
-  },
-  "score": 7.6
- },
- {
   "full": "almide/almide.github.io",
   "owner": "almide",
   "name": "almide.github.io",
@@ -4382,66 +4664,6 @@
    "code": "npm ci\nnpm test\nnpx playwright install chromium\nnpm run verify"
   },
   "score": 6.6
- },
- {
-  "full": "almide/almide-lander",
-  "owner": "almide",
-  "name": "almide-lander",
-  "url": "https://github.com/almide/almide-lander",
-  "lead": "Cross-language package exporter — compile Almide modules to native shared libraries with bindings for Python, Go, Swift, Ruby, C, and more",
-  "heading": "Native FFI — 21 languages via cdylib + byte-buffer protocol",
-  "language": "Almide",
-  "languages": [
-   "Almide"
-  ],
-  "stars": 0,
-  "commits": 68,
-  "years": {
-   "2026": 68
-  },
-  "first": "2026-03-28",
-  "last": "2026-12-09",
-  "license": "MIT",
-  "topics": [
-   "almide",
-   "code-generation",
-   "ffi",
-   "package-manager"
-  ],
-  "plate": "code",
-  "sample": {
-   "lang": "bash",
-   "code": "# Native FFI — 21 languages via cdylib + byte-buffer protocol\nalmide run src/main.almd -- --lang python mylib.almd\nalmide run src/main.almd -- --lang python,go,swift mylib.almd   # multiple at once\nalmide run src/main.almd -- --list                               # show all 21\nalmide run src/main.almd -- --dry-run --lang ruby mylib.almd     # preview\n\n# WebAssembly + JS/TS — npm-publishable bundle (delegates to almide-wasm-bindgen)\nalmide run src/main.almd -- --target wasm --outdir dist mylib.almd\nalmide run src/main.almd -- --target wasm --outdir dist --pkg-version 1.0.0 mylib.almd\nalmide run src/main.almd -- --target wasm --outdir dist --publish-dry-run mylib.almd\nalmide run src/main.almd -- --target wasm --outdir dist --publish mylib.almd"
-  },
-  "score": 6.4
- },
- {
-  "full": "almide/almide-wasm-bindgen",
-  "owner": "almide",
-  "name": "almide-wasm-bindgen",
-  "url": "https://github.com/almide/almide-wasm-bindgen",
-  "lead": "WebAssembly + JS/TS binding generator for Almide (written in Almide)",
-  "heading": "almide-wasm-bindgen",
-  "language": "Almide",
-  "languages": [
-   "Almide",
-   "JavaScript",
-   "HTML"
-  ],
-  "stars": 0,
-  "commits": 28,
-  "years": {
-   "2026": 28
-  },
-  "first": "2026-04-14",
-  "last": "2026-11-06",
-  "topics": [],
-  "plate": "code",
-  "sample": {
-   "lang": "",
-   "code": "almide-bindgen          Native FFI (cdylib + byte-buffer, 21 languages)\nalmide-wasm-bindgen     WASM target (linear memory + __alloc, JS/TS surface)  ← this repo\nalmide-lander           CLI that orchestrates both"
-  },
-  "score": 5.6
  },
  {
   "full": "almide/cloud-examples",
@@ -4496,216 +4718,6 @@
    "code": "# macOS / Linux\ncurl -fsSL https://raw.githubusercontent.com/almide/almide/main/tools/install.sh | sh"
   },
   "score": 5.2
- },
- {
-  "full": "almide/almide-sqlite",
-  "owner": "almide",
-  "name": "almide-sqlite",
-  "url": "https://github.com/almide/almide-sqlite",
-  "lead": "SQLite3 database access for Almide",
-  "heading": "almide-sqlite",
-  "language": "Almide",
-  "languages": [
-   "Almide",
-   "Rust"
-  ],
-  "stars": 0,
-  "commits": 8,
-  "years": {
-   "2026": 8
-  },
-  "first": "2026-05-12",
-  "last": "2026-11-06",
-  "topics": [],
-  "plate": "code",
-  "sample": {
-   "lang": "bash",
-   "code": "almide add almide-sqlite@v0.1.0\n```\n\n## Usage"
-  },
-  "score": 5.2
- },
- {
-  "full": "almide/base64",
-  "owner": "almide",
-  "name": "base64",
-  "url": "https://github.com/almide/base64",
-  "lead": "Base64 encoding and decoding for Almide. Standard and URL-safe variants.",
-  "heading": "almide/base64",
-  "language": "Almide",
-  "languages": [
-   "Almide"
-  ],
-  "stars": 0,
-  "commits": 8,
-  "years": {
-   "2026": 8
-  },
-  "first": "2026-03-29",
-  "last": "2026-11-06",
-  "topics": [
-   "almide",
-   "base64",
-   "encoding"
-  ],
-  "plate": "code",
-  "sample": {
-   "lang": "bash",
-   "code": "almide add almide/base64\n```\n\n## Usage"
-  },
-  "score": 5.2
- },
- {
-  "full": "almide/csv",
-  "owner": "almide",
-  "name": "csv",
-  "url": "https://github.com/almide/csv",
-  "lead": "CSV parser and serializer for Almide. Quoted fields, header rows, roundtrip-safe.",
-  "heading": "almide/csv",
-  "language": "Almide",
-  "languages": [
-   "Almide"
-  ],
-  "stars": 0,
-  "commits": 8,
-  "years": {
-   "2026": 8
-  },
-  "first": "2026-03-29",
-  "last": "2026-11-06",
-  "topics": [
-   "almide",
-   "csv",
-   "parser"
-  ],
-  "plate": "code",
-  "sample": {
-   "lang": "bash",
-   "code": "almide add almide/csv\n```\n\n## Usage\n\n```almide\nimport csv\n\n// Parse CSV text to array of arrays\nlet data = csv.parse(\"name,age\\nAlice,30\\nBob,25\")!\n\n// Parse with header row → array of objects\nlet records = csv.parse_records(\"name,age\\nAlice,30\\nBob,25\")!\n\n// Stringify array of arrays\nlet text = csv.stringify(data)\n\n// Stringify array of objects (auto-generates header)\nlet text = csv.stringify_records(records)"
-  },
-  "score": 5.2
- },
- {
-  "full": "almide/parsegen",
-  "owner": "almide",
-  "name": "parsegen",
-  "url": "https://github.com/almide/parsegen",
-  "lead": "tree-sitter compatible parser generator for Almide. Reads grammar.json — no C, no dynamic loading, runs in WASM.",
-  "heading": "almide/parsegen",
-  "language": "Almide",
-  "languages": [
-   "Almide",
-   "Shell"
-  ],
-  "stars": 0,
-  "commits": 9,
-  "years": {
-   "2026": 9
-  },
-  "first": "2026-08-16",
-  "last": "2026-12-08",
-  "topics": [],
-  "plate": "code",
-  "score": 5.2
- },
- {
-  "full": "almide/toml",
-  "owner": "almide",
-  "name": "toml",
-  "url": "https://github.com/almide/toml",
-  "lead": "TOML v1.0 parser and serializer for Almide with Codec integration. 70 tests.",
-  "heading": "almide/toml",
-  "language": "Almide",
-  "languages": [
-   "Almide"
-  ],
-  "stars": 0,
-  "commits": 11,
-  "years": {
-   "2026": 11
-  },
-  "first": "2026-03-29",
-  "last": "2026-11-06",
-  "topics": [
-   "almide",
-   "parser",
-   "toml"
-  ],
-  "plate": "code",
-  "sample": {
-   "lang": "bash",
-   "code": "almide add almide/toml\n```\n\n## Usage\n\n```almide\nimport toml\n\n// Parse TOML text\nlet config = toml.parse(\"\"\"\n[server]\nhost = \"localhost\"\nport = 8080\ndebug = false\n\"\"\")!\n\n// Stringify Value to TOML\nlet text = toml.stringify(config)"
-  },
-  "score": 5.2
- },
- {
-  "full": "almide/almide-web",
-  "owner": "almide",
-  "name": "almide-web",
-  "url": "https://github.com/almide/almide-web",
-  "lead": "Browser API bindings for Almide WASM (DOM, fetch, storage, timer, console)",
-  "heading": "almide-web",
-  "language": "JavaScript",
-  "languages": [
-   "JavaScript",
-   "Almide",
-   "Shell"
-  ],
-  "stars": 0,
-  "commits": 6,
-  "years": {
-   "2026": 6
-  },
-  "first": "2026-05-16",
-  "last": "2026-11-06",
-  "topics": [],
-  "plate": "code",
-  "sample": {
-   "lang": "almide",
-   "code": "import almide-web.dom as dom\nimport almide-web.fetch as fetch\n\nlet url = dom.str(\"https://api.example.com/data\")\nlet req_id = fetch.get(url)"
-  },
-  "score": 5.1
- },
- {
-  "full": "almide/bigint",
-  "owner": "almide",
-  "name": "bigint",
-  "url": "https://github.com/almide/bigint",
-  "lead": "Arbitrary-precision unsigned integer arithmetic for Almide",
-  "language": "Almide",
-  "languages": [
-   "Almide"
-  ],
-  "stars": 0,
-  "commits": 6,
-  "years": {
-   "2026": 6
-  },
-  "first": "2026-05-21",
-  "last": "2026-11-06",
-  "topics": [],
-  "plate": "code",
-  "score": 5.1
- },
- {
-  "full": "almide/rsa",
-  "owner": "almide",
-  "name": "rsa",
-  "url": "https://github.com/almide/rsa",
-  "lead": "RSA PKCS1v15 encryption with DER key parsing for Almide",
-  "language": "Almide",
-  "languages": [
-   "Almide"
-  ],
-  "stars": 0,
-  "commits": 6,
-  "years": {
-   "2026": 6
-  },
-  "first": "2026-05-21",
-  "last": "2026-11-06",
-  "topics": [],
-  "plate": "code",
-  "score": 5.1
  },
  {
   "full": "almide/almide-js",
