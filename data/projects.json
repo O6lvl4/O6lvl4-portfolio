@@ -713,6 +713,42 @@
   "score": 10
  },
  {
+  "full": "O6lvl4/pqc-litmus",
+  "owner": "O6lvl4",
+  "name": "pqc-litmus",
+  "url": "https://github.com/O6lvl4/pqc-litmus",
+  "site": "https://o6lvl4.github.io/pqc-litmus/",
+  "lead": "Check your site's certificate and key exchange: a web page, a command, an API and a Claude Code skill. Shows whether the change that was given a date after the U.S. government's December 2026 statement applies to you.",
+  "heading": "pqc-litmus",
+  "language": "Go",
+  "languages": [
+   "Go",
+   "Almide",
+   "TypeScript"
+  ],
+  "stars": 0,
+  "commits": 44,
+  "years": {
+   "2026": 44
+  },
+  "first": "2026-12-06",
+  "last": "2026-12-15",
+  "tag": "v0.2.1",
+  "release": {
+   "tag": "v0.2.1",
+   "url": "https://github.com/O6lvl4/pqc-litmus/releases/tag/v0.2.1",
+   "publishedAt": "2026-12-06T23:01:32Z"
+  },
+  "license": "MIT",
+  "topics": [],
+  "plate": "site",
+  "sample": {
+   "lang": "",
+   "code": "$ go install github.com/O6lvl4/pqc-litmus/cmd/pqc-litmus@latest          # install it\n$ go run github.com/O6lvl4/pqc-litmus/cmd/pqc-litmus@latest example.com  # run it once without installing it"
+  },
+  "score": 9.9
+ },
+ {
   "full": "O6lvl4/gramide-javascript",
   "owner": "O6lvl4",
   "name": "gramide-javascript",
@@ -769,42 +805,6 @@
   "sample": {
    "lang": "",
    "code": "gramide_typescript check   src/*.ts      exit 0 if it parses, else `file:line:col: unexpected X (expected …)`\ngramide_typescript outline app.ts        `L12-40 class Widget`, `  L20-24 method Widget.render`, `L50-61 interface Props`\ngramide_typescript symbols app.ts        versioned JSON names, owners, line and byte ranges\ngramide_typescript tags    app.ts        definitions and references: a repo map's input\ngramide_typescript map .   --budget 1024 --task \"fix the retry\""
-  },
-  "score": 9.7
- },
- {
-  "full": "O6lvl4/pqc-litmus",
-  "owner": "O6lvl4",
-  "name": "pqc-litmus",
-  "url": "https://github.com/O6lvl4/pqc-litmus",
-  "site": "https://o6lvl4.github.io/pqc-litmus/",
-  "lead": "Check your site's certificate and key exchange: a web page, a command, an API and a Claude Code skill. Shows whether the change that was given a date after the U.S. government's December 2026 statement applies to you.",
-  "heading": "pqc-litmus",
-  "language": "Go",
-  "languages": [
-   "Go",
-   "Almide",
-   "TypeScript"
-  ],
-  "stars": 0,
-  "commits": 36,
-  "years": {
-   "2026": 36
-  },
-  "first": "2026-12-06",
-  "last": "2026-12-07",
-  "tag": "v0.2.1",
-  "release": {
-   "tag": "v0.2.1",
-   "url": "https://github.com/O6lvl4/pqc-litmus/releases/tag/v0.2.1",
-   "publishedAt": "2026-12-06T23:01:32Z"
-  },
-  "license": "MIT",
-  "topics": [],
-  "plate": "site",
-  "sample": {
-   "lang": "",
-   "code": "$ go install github.com/O6lvl4/pqc-litmus/cmd/pqc-litmus@latest          # install it\n$ go run github.com/O6lvl4/pqc-litmus/cmd/pqc-litmus@latest example.com  # run it once without installing it"
   },
   "score": 9.7
  },
@@ -1249,19 +1249,19 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 177,
+  "commits": 178,
   "years": {
-   "2026": 177
+   "2026": 178
   },
   "first": "2026-10-07",
-  "last": "2026-12-13",
+  "last": "2026-12-14",
   "topics": [],
   "plate": "code",
   "sample": {
    "lang": "sh",
    "code": "pnpm install --frozen-lockfile\npnpm data:prepare    # 初回は固定公開ソースを取得・再生成し、ハッシュと全件分母を検証\npnpm dev\npnpm check           # データ検証、単体テスト、型チェック、production build\npnpm quality         # codopsyによる品質検査（codopsyの導入が必要）\npnpm exec playwright install --with-deps chromium webkit\npnpm preview --host 127.0.0.1 --port 4173\npnpm test:ui         # 別ターミナルで実行\npnpm perf            # Pixel 5相当のフリック性能予算"
   },
-  "score": 8.5
+  "score": 8.6
  },
  {
   "full": "O6lvl4/O6lvl4-knowledge",
@@ -1378,12 +1378,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 128,
+  "commits": 129,
   "years": {
-   "2026": 128
+   "2026": 129
   },
   "first": "2026-09-07",
-  "last": "2026-12-13",
+  "last": "2026-12-14",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -3733,12 +3733,12 @@
    "Shell"
   ],
   "stars": 39,
-  "commits": 20153,
+  "commits": 20290,
   "years": {
-   "2026": 20153
+   "2026": 20290
   },
   "first": "2026-03-07",
-  "last": "2026-12-13",
+  "last": "2026-12-15",
   "tag": "v0.60.0-rc3",
   "release": {
    "tag": "v0.71.2",
@@ -3958,12 +3958,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 649,
+  "commits": 651,
   "years": {
-   "2026": 649
+   "2026": 651
   },
   "first": "2026-04-12",
-  "last": "2026-12-13",
+  "last": "2026-12-14",
   "license": "MIT",
   "topics": [
    "almide",
