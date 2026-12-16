@@ -119,8 +119,8 @@
    {
     "heading": "常写的语言",
     "items": [
-     "Almide（108）",
-     "Python（41）",
+     "Almide（109）",
+     "Python（42）",
      "Shell（37）",
      "TypeScript（34）",
      "JavaScript（34）"
@@ -142,8 +142,8 @@
   "timeline": [
    {
     "period": "2026年",
-    "title": "开始了 167 个",
-    "lead": "almide、porta、als、sprid 等 163 个",
+    "title": "开始了 168 个",
+    "lead": "almide、porta、als、sprid 等 164 个",
     "tags": [
      "Rust",
      "Almide"
@@ -237,7 +237,7 @@
     "label": "公开仓库"
    },
    {
-    "value": "28,776",
+    "value": "28,964",
     "label": "提交"
    },
    {
@@ -272,7 +272,7 @@
    },
    {
     "name": "Rust",
-    "count": 11,
+    "count": 12,
     "color": "#dea584"
    },
    {
@@ -364,12 +364,12 @@
   "orgCommits": [
    {
     "name": "almide",
-    "count": 24349,
+    "count": 24534,
     "of": 34
    },
    {
     "name": "O6lvl4",
-    "count": 3394,
+    "count": 3397,
     "of": 127
    },
    {
@@ -407,7 +407,7 @@
    },
    {
     "name": "2026",
-    "count": 28531
+    "count": 28719
    }
   ]
  },
@@ -423,7 +423,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "24,037",
+     "value": "24,222",
      "label": "提交"
     },
     {
@@ -438,7 +438,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 24037
+     "count": 24222
     }
    ],
    "works": [
@@ -468,7 +468,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "20,484"
+       "value": "20,646"
       },
       {
        "label": "首次",
@@ -494,7 +494,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-16"
+      "date": "2026-12-17"
      }
     },
     {
@@ -515,7 +515,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "2,017"
+       "value": "2,021"
       },
       {
        "label": "首次",
@@ -686,7 +686,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "651"
+       "value": "653"
       },
       {
        "label": "首次",
@@ -704,7 +704,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-14"
+      "date": "2026-12-16"
      }
     },
     {
@@ -1177,7 +1177,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "82"
+       "value": "86"
       },
       {
        "label": "首次",
@@ -1195,7 +1195,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-15"
+      "date": "2026-12-17"
      }
     },
     {
@@ -1230,6 +1230,40 @@
      ],
      "order": {
       "date": "2026-11-06"
+     }
+    },
+    {
+     "image": "",
+     "id": "almide/wasmhost",
+     "title": "wasmhost",
+     "titleEn": "在Almide程序中运行WASI来宾的库",
+     "date": "2026年12月",
+     "format": "Rust",
+     "credit": "almide",
+     "url": "https://github.com/almide/wasmhost",
+     "tags": [
+      "Rust",
+      "Almide",
+      "Python"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "13"
+      },
+      {
+       "label": "首次",
+       "value": "2026年12月"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/almide/wasmhost"
+      }
+     ],
+     "order": {
+      "date": "2026-12-16"
      }
     },
     {
@@ -1326,30 +1360,6 @@
      ],
      "order": {
       "date": "2026-04-15"
-     }
-    },
-    {
-     "image": "",
-     "id": "almide/wasmhost",
-     "title": "wasmhost",
-     "titleEn": "Run WebAssembly from an Almide program: wasmtime, held to the same review records and evidence as any package",
-     "credit": "almide",
-     "url": "https://github.com/almide/wasmhost",
-     "tags": [],
-     "stats": [
-      {
-       "label": "提交",
-       "value": "0"
-      }
-     ],
-     "links": [
-      {
-       "label": "仓库",
-       "href": "https://github.com/almide/wasmhost"
-      }
-     ],
-     "order": {
-      "date": ""
      }
     }
    ]
@@ -5139,7 +5149,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "271",
+     "value": "273",
      "label": "提交"
     },
     {
@@ -5154,7 +5164,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 271
+     "count": 273
     }
    ],
    "works": [
@@ -5220,7 +5230,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "130"
+       "value": "131"
       },
       {
        "label": "首次",
@@ -5238,7 +5248,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-15"
+      "date": "2026-12-16"
      }
     },
     {
@@ -5258,7 +5268,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "80"
+       "value": "81"
       },
       {
        "label": "首次",
@@ -5276,7 +5286,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-15"
+      "date": "2026-12-16"
      }
     },
     {
@@ -6466,7 +6476,7 @@
       },
       {
        "label": "星标",
-       "value": "2"
+       "value": "3"
       }
      ],
      "links": [
@@ -6825,7 +6835,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "734",
+     "value": "735",
      "label": "提交"
     },
     {
@@ -6856,7 +6866,7 @@
     },
     {
      "name": "2026",
-     "count": 585
+     "count": 586
     }
    ],
    "works": [
@@ -7086,7 +7096,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "179"
+       "value": "180"
       },
       {
        "label": "首次",
@@ -7100,7 +7110,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-15"
+      "date": "2026-12-16"
      }
     },
     {

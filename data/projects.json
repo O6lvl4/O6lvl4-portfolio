@@ -35,6 +35,42 @@
   "score": 18.6
  },
  {
+  "full": "O6lvl4/lean2ts",
+  "owner": "O6lvl4",
+  "name": "lean2ts",
+  "url": "https://github.com/O6lvl4/lean2ts",
+  "lead": "Convert Lean 4 theorems into TypeScript property-based tests (fast-check) — prove once, test everywhere",
+  "heading": "OpenAI",
+  "language": "TypeScript",
+  "languages": [
+   "TypeScript",
+   "Lean"
+  ],
+  "stars": 3,
+  "commits": 25,
+  "years": {
+   "2026": 25
+  },
+  "first": "2026-03-01",
+  "last": "2026-03-02",
+  "license": "MIT",
+  "topics": [
+   "code-generation",
+   "fast-check",
+   "formal-verification",
+   "lean4",
+   "property-based-testing",
+   "theorem-prover",
+   "typescript"
+  ],
+  "plate": "code",
+  "sample": {
+   "lang": "",
+   "code": "                    ┌─────────────────────────┐\n  pricing.lean      │  Lean 4 compiler        │\n  ─────────────────▶│  Proves theorems ✓      │\n                    └──────────┬──────────────┘\n                               │\n                    ┌──────────▼──────────────┐\n  npx lean2ts       │  lean2ts                │\n  ─────────────────▶│  Generates TypeScript   │\n                    └──────────┬──────────────┘\n                               │\n               ┌───────────────┼───────────────┐\n               ▼               ▼               ▼\n          types.ts        stubs.ts     properties.test.ts\n       (interfaces,    (function      (theorems become\n        unions)         signatures)    fast-check tests)"
+  },
+  "score": 18.5
+ },
+ {
   "full": "O6lvl4/codopsy",
   "owner": "O6lvl4",
   "name": "codopsy",
@@ -150,42 +186,6 @@
    "code": "@effect(reads(x, y), writes(y))\n@vectorize(require, width: 8)\n+ (void)saxpy:(float)a\n            x:(@noalias const float *)x\n            y:(@noalias float *)y\n        count:(usize)n;"
   },
   "score": 14.2
- },
- {
-  "full": "O6lvl4/lean2ts",
-  "owner": "O6lvl4",
-  "name": "lean2ts",
-  "url": "https://github.com/O6lvl4/lean2ts",
-  "lead": "Convert Lean 4 theorems into TypeScript property-based tests (fast-check) — prove once, test everywhere",
-  "heading": "OpenAI",
-  "language": "TypeScript",
-  "languages": [
-   "TypeScript",
-   "Lean"
-  ],
-  "stars": 2,
-  "commits": 25,
-  "years": {
-   "2026": 25
-  },
-  "first": "2026-03-01",
-  "last": "2026-03-02",
-  "license": "MIT",
-  "topics": [
-   "code-generation",
-   "fast-check",
-   "formal-verification",
-   "lean4",
-   "property-based-testing",
-   "theorem-prover",
-   "typescript"
-  ],
-  "plate": "code",
-  "sample": {
-   "lang": "",
-   "code": "                    ┌─────────────────────────┐\n  pricing.lean      │  Lean 4 compiler        │\n  ─────────────────▶│  Proves theorems ✓      │\n                    └──────────┬──────────────┘\n                               │\n                    ┌──────────▼──────────────┐\n  npx lean2ts       │  lean2ts                │\n  ─────────────────▶│  Generates TypeScript   │\n                    └──────────┬──────────────┘\n                               │\n               ┌───────────────┼───────────────┐\n               ▼               ▼               ▼\n          types.ts        stubs.ts     properties.test.ts\n       (interfaces,    (function      (theorems become\n        unions)         signatures)    fast-check tests)"
-  },
-  "score": 13.5
  },
  {
   "full": "O6lvl4/gformiac",
@@ -1249,12 +1249,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 179,
+  "commits": 180,
   "years": {
-   "2026": 179
+   "2026": 180
   },
   "first": "2026-10-07",
-  "last": "2026-12-15",
+  "last": "2026-12-16",
   "topics": [],
   "plate": "code",
   "sample": {
@@ -1378,12 +1378,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 130,
+  "commits": 131,
   "years": {
-   "2026": 130
+   "2026": 131
   },
   "first": "2026-09-07",
-  "last": "2026-12-15",
+  "last": "2026-12-16",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -1772,12 +1772,12 @@
    "Python"
   ],
   "stars": 0,
-  "commits": 80,
+  "commits": 81,
   "years": {
-   "2026": 80
+   "2026": 81
   },
   "first": "2026-09-14",
-  "last": "2026-12-15",
+  "last": "2026-12-16",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -3733,12 +3733,12 @@
    "Shell"
   ],
   "stars": 39,
-  "commits": 20484,
+  "commits": 20646,
   "years": {
-   "2026": 20484
+   "2026": 20646
   },
   "first": "2026-03-07",
-  "last": "2026-12-16",
+  "last": "2026-12-17",
   "tag": "v0.60.0-rc3",
   "release": {
    "tag": "v0.71.3",
@@ -3822,9 +3822,9 @@
    "Python"
   ],
   "stars": 1,
-  "commits": 2017,
+  "commits": 2021,
   "years": {
-   "2026": 2017
+   "2026": 2021
   },
   "first": "2026-03-07",
   "last": "2026-12-16",
@@ -3958,12 +3958,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 651,
+  "commits": 653,
   "years": {
-   "2026": 651
+   "2026": 653
   },
   "first": "2026-04-12",
-  "last": "2026-12-14",
+  "last": "2026-12-16",
   "license": "MIT",
   "topics": [
    "almide",
@@ -4651,19 +4651,19 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 82,
+  "commits": 86,
   "years": {
-   "2026": 82
+   "2026": 86
   },
   "first": "2026-11-10",
-  "last": "2026-12-15",
+  "last": "2026-12-17",
   "topics": [],
   "plate": "site",
   "sample": {
    "lang": "sh",
    "code": "npm ci\nnpm test\nnpx playwright install chromium\nnpm run verify"
   },
-  "score": 6.6
+  "score": 6.7
  },
  {
   "full": "almide/cloud-examples",
@@ -4693,6 +4693,35 @@
    "code": "./scripts/install-almide.sh  # downloads the pinned release and checks its sha256 (seconds)\nnpm ci\nnpm run build\nnpm test\nPORT=8080 ./build/server"
   },
   "score": 5.4
+ },
+ {
+  "full": "almide/wasmhost",
+  "owner": "almide",
+  "name": "wasmhost",
+  "url": "https://github.com/almide/wasmhost",
+  "lead": "Run WebAssembly from an Almide program: wasmtime, held to the same review records and evidence as any package",
+  "heading": "wasmhost",
+  "language": "Rust",
+  "languages": [
+   "Rust",
+   "Almide",
+   "Python"
+  ],
+  "stars": 0,
+  "commits": 13,
+  "years": {
+   "2026": 13
+  },
+  "first": "2026-12-16",
+  "last": "2026-12-16",
+  "license": "NOASSERTION",
+  "topics": [],
+  "plate": "code",
+  "sample": {
+   "lang": "almide",
+   "code": "import wasmhost\n\neffect fn main() -> Unit = {\n  let wasm = fs.read_bytes(\"guest.wasm\")!\n  let data = wasmhost.preopen_read(\"./data\", \"/data\")!\n  let run = wasmhost.run(wasm, wasmhost.GuestCommand { args: [\"guest\"], dirs: [data], capture: 65536, timeout_ms: 5000 })!\n  match run.ended {\n    Exited(code) => println(\"exit ${int.to_string(code)}: ${bytes.to_string(run.stdout) ?? \"\"}\"),\n    PastDeadline => println(\"stopped at its deadline\"),\n    OutOfFuel => println(\"stopped: its fuel is used up\"),\n    Trapped(why) => println(\"trapped: ${why}\"),\n  }\n}"
+  },
+  "score": 5.3
  },
  {
   "full": "almide/almide-agents",
@@ -4746,23 +4775,6 @@
    "code": "# Install almide (once)\ncurl -fsSL https://almide.dev/install.sh | sh\n\n# Write a matrix library in Almide\ncat > mylib.almd <<'EOF'\npub fn axpy(a: Matrix, b: Matrix, ka: Float, kb: Float) -> Matrix =\n  matrix.add(matrix.scale(a, ka), matrix.scale(b, kb))\nEOF\n\n# One command to .wasm + ESM + .d.ts + .wit + package.json, wasm-opt'd\nalmide run src/main.almd -- --target wasm --outdir dist mylib.almd  # from almide-lander"
   },
   "score": 3
- },
- {
-  "full": "almide/wasmhost",
-  "owner": "almide",
-  "name": "wasmhost",
-  "url": "https://github.com/almide/wasmhost",
-  "lead": "Run WebAssembly from an Almide program: wasmtime, held to the same review records and evidence as any package",
-  "language": "",
-  "languages": [],
-  "stars": 0,
-  "commits": 0,
-  "years": {},
-  "first": "",
-  "last": "",
-  "topics": [],
-  "plate": "code",
-  "score": 2
  },
  {
   "full": "almide-graphics/ceangal2",
