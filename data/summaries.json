@@ -5406,5 +5406,31 @@
     "用mdv命令输出HTML"
    ]
   }
+ },
+ "almide/wasmhost": {
+  "ja": {
+   "what": "AlmideプログラムからWASIゲストを実行するライブラリ",
+   "points": [
+    "WasmtimeによるWASIコマンド実行",
+    "ゲストに渡すディレクトリの読み書き指定",
+    "実行時間・メモリ・燃料の上限設定"
+   ]
+  },
+  "en": {
+   "what": "Runs WASI guests from Almide programs using Wasmtime.",
+   "points": [
+    "WASI commands from modules and components",
+    "Read-only or writable guest directories",
+    "Time, memory, and fuel limits"
+   ]
+  },
+  "zh": {
+   "what": "在Almide程序中运行WASI来宾的库",
+   "points": [
+    "运行WASI命令",
+    "指定来宾目录为只读或可写",
+    "限制时间、内存和燃料"
+   ]
+  }
  }
 }
