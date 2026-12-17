@@ -237,7 +237,7 @@
     "label": "公開リポジトリ"
    },
    {
-    "value": "28,964",
+    "value": "28,976",
     "label": "コミット"
    },
    {
@@ -364,12 +364,12 @@
   "orgCommits": [
    {
     "name": "almide",
-    "count": 24534,
+    "count": 24543,
     "of": 34
    },
    {
     "name": "O6lvl4",
-    "count": 3397,
+    "count": 3400,
     "of": 127
    },
    {
@@ -407,7 +407,7 @@
    },
    {
     "name": "2026",
-    "count": 28719
+    "count": 28731
    }
   ]
  },
@@ -423,7 +423,7 @@
      "label": "公開リポジトリ"
     },
     {
-     "value": "24,222",
+     "value": "24,231",
      "label": "コミット"
     },
     {
@@ -438,7 +438,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 24222
+     "count": 24231
     }
    ],
    "works": [
@@ -468,7 +468,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "20,646"
+       "value": "20,654"
       },
       {
        "label": "初回",
@@ -494,7 +494,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-17"
+      "date": "2026-12-18"
      }
     },
     {
@@ -686,7 +686,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "653"
+       "value": "654"
       },
       {
        "label": "初回",
@@ -704,7 +704,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-16"
+      "date": "2026-12-17"
      }
     },
     {
@@ -5149,7 +5149,7 @@
      "label": "公開リポジトリ"
     },
     {
-     "value": "273",
+     "value": "275",
      "label": "コミット"
     },
     {
@@ -5164,7 +5164,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 273
+     "count": 275
     }
    ],
    "works": [
@@ -5230,7 +5230,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "131"
+       "value": "132"
       },
       {
        "label": "初回",
@@ -5248,7 +5248,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-16"
+      "date": "2026-12-17"
      }
     },
     {
@@ -5268,7 +5268,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "81"
+       "value": "82"
       },
       {
        "label": "初回",
@@ -5286,46 +5286,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-16"
-     }
-    },
-    {
-     "image": "",
-     "id": "O6lvl4/hokusai-portfolio",
-     "title": "hokusai-portfolio",
-     "titleEn": "北斎の風景版画64図で組んだ、日本の作家向けポートフォリオサイトの見本",
-     "date": "2026年9月",
-     "format": "JavaScript",
-     "credit": "O6lvl4",
-     "url": "https://github.com/O6lvl4/hokusai-portfolio",
-     "tags": [
-      "JavaScript",
-      "CSS",
-      "HTML",
-      "github-pages"
-     ],
-     "stats": [
-      {
-       "label": "コミット",
-       "value": "2"
-      },
-      {
-       "label": "初回",
-       "value": "2026年9月"
-      }
-     ],
-     "links": [
-      {
-       "label": "リポジトリ",
-       "href": "https://github.com/O6lvl4/hokusai-portfolio"
-      },
-      {
-       "label": "サイト",
-       "href": "https://o6lvl4.github.io/hokusai-portfolio/"
-      }
-     ],
-     "order": {
-      "date": "2026-09-18"
+      "date": "2026-12-17"
      }
     },
     {
@@ -5434,6 +5395,45 @@
      ],
      "order": {
       "date": "2026-04-24"
+     }
+    },
+    {
+     "image": "",
+     "id": "O6lvl4/hokusai-portfolio",
+     "title": "hokusai-portfolio",
+     "titleEn": "北斎の風景版画64図で組んだ、日本の作家向けポートフォリオサイトの見本",
+     "date": "2026年9月",
+     "format": "JavaScript",
+     "credit": "O6lvl4",
+     "url": "https://github.com/O6lvl4/hokusai-portfolio",
+     "tags": [
+      "JavaScript",
+      "CSS",
+      "HTML",
+      "github-pages"
+     ],
+     "stats": [
+      {
+       "label": "コミット",
+       "value": "2"
+      },
+      {
+       "label": "初回",
+       "value": "2026年9月"
+      }
+     ],
+     "links": [
+      {
+       "label": "リポジトリ",
+       "href": "https://github.com/O6lvl4/hokusai-portfolio"
+      },
+      {
+       "label": "サイト",
+       "href": "https://o6lvl4.github.io/hokusai-portfolio/"
+      }
+     ],
+     "order": {
+      "date": "2026-09-18"
      }
     },
     {
@@ -5881,48 +5881,6 @@
      }
     },
     {
-     "image": "plates/ja/O6lvl4/uimodulay.jpg",
-     "readme": {
-      "lead": "URLをデザイナー視点のモジュール構造に変換するUI構造解析ツール",
-      "points": [
-       "Layout ASTとJSON Schemaの出力",
-       "手描き風ワイヤーフレームのSVG生成",
-       "幅ごとの配置変化を示すresponsive diff"
-      ]
-     },
-     "id": "O6lvl4/uimodulay",
-     "title": "uimodulay",
-     "titleEn": "URLをデザイナー視点のモジュール構造に変換するUI構造解析ツール",
-     "date": "2026年9月",
-     "format": "TypeScript",
-     "credit": "O6lvl4",
-     "url": "https://github.com/O6lvl4/uimodulay",
-     "tags": [
-      "TypeScript",
-      "HTML",
-      "JavaScript"
-     ],
-     "stats": [
-      {
-       "label": "コミット",
-       "value": "14"
-      },
-      {
-       "label": "初回",
-       "value": "2026年9月"
-      }
-     ],
-     "links": [
-      {
-       "label": "リポジトリ",
-       "href": "https://github.com/O6lvl4/uimodulay"
-      }
-     ],
-     "order": {
-      "date": "2026-09-18"
-     }
-    },
-    {
      "image": "",
      "id": "O6lvl4/pagina",
      "title": "pagina",
@@ -5989,6 +5947,48 @@
      ],
      "order": {
       "date": "2026-06-19"
+     }
+    },
+    {
+     "image": "plates/ja/O6lvl4/uimodulay.jpg",
+     "readme": {
+      "lead": "URLをデザイナー視点のモジュール構造に変換するUI構造解析ツール",
+      "points": [
+       "Layout ASTとJSON Schemaの出力",
+       "手描き風ワイヤーフレームのSVG生成",
+       "幅ごとの配置変化を示すresponsive diff"
+      ]
+     },
+     "id": "O6lvl4/uimodulay",
+     "title": "uimodulay",
+     "titleEn": "URLをデザイナー視点のモジュール構造に変換するUI構造解析ツール",
+     "date": "2026年9月",
+     "format": "TypeScript",
+     "credit": "O6lvl4",
+     "url": "https://github.com/O6lvl4/uimodulay",
+     "tags": [
+      "TypeScript",
+      "HTML",
+      "JavaScript"
+     ],
+     "stats": [
+      {
+       "label": "コミット",
+       "value": "14"
+      },
+      {
+       "label": "初回",
+       "value": "2026年9月"
+      }
+     ],
+     "links": [
+      {
+       "label": "リポジトリ",
+       "href": "https://github.com/O6lvl4/uimodulay"
+      }
+     ],
+     "order": {
+      "date": "2026-09-18"
      }
     },
     {
@@ -6835,7 +6835,7 @@
      "label": "公開リポジトリ"
     },
     {
-     "value": "735",
+     "value": "736",
      "label": "コミット"
     },
     {
@@ -6866,7 +6866,7 @@
     },
     {
      "name": "2026",
-     "count": 586
+     "count": 587
     }
    ],
    "works": [
@@ -7096,7 +7096,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "180"
+       "value": "181"
       },
       {
        "label": "初回",
@@ -7110,7 +7110,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-16"
+      "date": "2026-12-17"
      }
     },
     {

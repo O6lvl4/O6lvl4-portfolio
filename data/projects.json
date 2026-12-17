@@ -1249,12 +1249,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 180,
+  "commits": 181,
   "years": {
-   "2026": 180
+   "2026": 181
   },
   "first": "2026-10-07",
-  "last": "2026-12-16",
+  "last": "2026-12-17",
   "topics": [],
   "plate": "code",
   "sample": {
@@ -1378,12 +1378,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 131,
+  "commits": 132,
   "years": {
-   "2026": 131
+   "2026": 132
   },
   "first": "2026-09-07",
-  "last": "2026-12-16",
+  "last": "2026-12-17",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -1772,12 +1772,12 @@
    "Python"
   ],
   "stars": 0,
-  "commits": 81,
+  "commits": 82,
   "years": {
-   "2026": 81
+   "2026": 82
   },
   "first": "2026-09-14",
-  "last": "2026-12-16",
+  "last": "2026-12-17",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -2040,34 +2040,6 @@
   "score": 5.3
  },
  {
-  "full": "O6lvl4/uimodulay",
-  "owner": "O6lvl4",
-  "name": "uimodulay",
-  "url": "https://github.com/O6lvl4/uimodulay",
-  "lead": "Semantic UI structure analyzer: URL → Layout AST, hand-drawn wireframes, responsive diff",
-  "language": "TypeScript",
-  "languages": [
-   "TypeScript",
-   "HTML",
-   "JavaScript"
-  ],
-  "stars": 0,
-  "commits": 14,
-  "years": {
-   "2026": 14
-  },
-  "first": "2026-09-18",
-  "last": "2026-09-18",
-  "license": "MIT",
-  "topics": [],
-  "plate": "code",
-  "sample": {
-   "lang": "",
-   "code": "$ uimodulay https://playwright.dev --ai --depth 2\n\nPage\n├── Header [row 2]\n│   ├── Nav [row 6]\n│   └── Toolbar [row 4]\n├── Hero\n│   ├── Heading \"enables reliable web automation…\"\n│   ├── Paragraph \"One API to drive Chromium, Fire…\"\n│   └── CTA [row 2]\n├── Main\n│   ├── CardGrid [row 3]\n│   ├── Feature\n│   ├── Feature\n│   ├── Feature\n│   ├── BrowserSupport\n│   └── Showcase\n└── Footer\n    ├── LinkColumns [row 3]\n    └── Copyright \"Copyright © 2026 Microsoft\""
-  },
-  "score": 5.3
- },
- {
   "full": "O6lvl4/almide-examples",
   "owner": "O6lvl4",
   "name": "almide-examples",
@@ -2203,42 +2175,6 @@
   "sample": {
    "lang": "sh",
    "code": "git clone https://github.com/O6lvl4/harnessmith\ncd harnessmith\nfor s in setup run status; do ln -s \"$PWD/skills/harnessmith-$s\" ~/.claude/skills/harnessmith-$s; done\n\n# 一度だけ: 作業エージェント用の、隔離した設定でログインする\nCLAUDE_CONFIG_DIR=~/.harnessmith/config claude   # /login して抜ける"
-  },
-  "score": 5
- },
- {
-  "full": "O6lvl4/hokusai-portfolio",
-  "owner": "O6lvl4",
-  "name": "hokusai-portfolio",
-  "url": "https://github.com/O6lvl4/hokusai-portfolio",
-  "site": "https://o6lvl4.github.io/hokusai-portfolio/",
-  "lead": "A portfolio site for a Japanese artist, built with Hokusai's public-domain prints (The Met Open Access) on a modified Bridget Hugo theme",
-  "heading": "hokusai-portfolio",
-  "language": "JavaScript",
-  "languages": [
-   "JavaScript",
-   "CSS",
-   "HTML"
-  ],
-  "stars": 0,
-  "commits": 2,
-  "years": {
-   "2026": 2
-  },
-  "first": "2026-09-18",
-  "last": "2026-09-18",
-  "license": "NOASSERTION",
-  "topics": [
-   "github-pages",
-   "hokusai",
-   "hugo",
-   "portfolio",
-   "ukiyoe"
-  ],
-  "plate": "site",
-  "sample": {
-   "lang": "bash",
-   "code": "hugo server                      # http://localhost:1313/hokusai-portfolio/\nhugo --minify --gc               # into public/"
   },
   "score": 5
  },
@@ -2392,6 +2328,34 @@
   "sample": {
    "lang": "sh",
    "code": "npm install\nnpx tsx src/index.ts plan --budget 400000"
+  },
+  "score": 3.3
+ },
+ {
+  "full": "O6lvl4/uimodulay",
+  "owner": "O6lvl4",
+  "name": "uimodulay",
+  "url": "https://github.com/O6lvl4/uimodulay",
+  "lead": "Semantic UI structure analyzer: URL → Layout AST, hand-drawn wireframes, responsive diff",
+  "language": "TypeScript",
+  "languages": [
+   "TypeScript",
+   "HTML",
+   "JavaScript"
+  ],
+  "stars": 0,
+  "commits": 14,
+  "years": {
+   "2026": 14
+  },
+  "first": "2026-09-18",
+  "last": "2026-09-18",
+  "license": "MIT",
+  "topics": [],
+  "plate": "code",
+  "sample": {
+   "lang": "",
+   "code": "$ uimodulay https://playwright.dev --ai --depth 2\n\nPage\n├── Header [row 2]\n│   ├── Nav [row 6]\n│   └── Toolbar [row 4]\n├── Hero\n│   ├── Heading \"enables reliable web automation…\"\n│   ├── Paragraph \"One API to drive Chromium, Fire…\"\n│   └── CTA [row 2]\n├── Main\n│   ├── CardGrid [row 3]\n│   ├── Feature\n│   ├── Feature\n│   ├── Feature\n│   ├── BrowserSupport\n│   └── Showcase\n└── Footer\n    ├── LinkColumns [row 3]\n    └── Copyright \"Copyright © 2026 Microsoft\""
   },
   "score": 3.3
  },
@@ -2839,6 +2803,42 @@
   "sample": {
    "lang": "sh",
    "code": "# デフォルト (1〜15)\nfizzbuzzcli\n\n# 範囲を指定\nfizzbuzzcli 30"
+  },
+  "score": 3
+ },
+ {
+  "full": "O6lvl4/hokusai-portfolio",
+  "owner": "O6lvl4",
+  "name": "hokusai-portfolio",
+  "url": "https://github.com/O6lvl4/hokusai-portfolio",
+  "site": "https://o6lvl4.github.io/hokusai-portfolio/",
+  "lead": "A portfolio site for a Japanese artist, built with Hokusai's public-domain prints (The Met Open Access) on a modified Bridget Hugo theme",
+  "heading": "hokusai-portfolio",
+  "language": "JavaScript",
+  "languages": [
+   "JavaScript",
+   "CSS",
+   "HTML"
+  ],
+  "stars": 0,
+  "commits": 2,
+  "years": {
+   "2026": 2
+  },
+  "first": "2026-09-18",
+  "last": "2026-09-18",
+  "license": "NOASSERTION",
+  "topics": [
+   "github-pages",
+   "hokusai",
+   "hugo",
+   "portfolio",
+   "ukiyoe"
+  ],
+  "plate": "site",
+  "sample": {
+   "lang": "bash",
+   "code": "hugo server                      # http://localhost:1313/hokusai-portfolio/\nhugo --minify --gc               # into public/"
   },
   "score": 3
  },
@@ -3733,12 +3733,12 @@
    "Shell"
   ],
   "stars": 39,
-  "commits": 20646,
+  "commits": 20654,
   "years": {
-   "2026": 20646
+   "2026": 20654
   },
   "first": "2026-03-07",
-  "last": "2026-12-17",
+  "last": "2026-12-18",
   "tag": "v0.60.0-rc3",
   "release": {
    "tag": "v0.71.3",
@@ -3958,12 +3958,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 653,
+  "commits": 654,
   "years": {
-   "2026": 653
+   "2026": 654
   },
   "first": "2026-04-12",
-  "last": "2026-12-16",
+  "last": "2026-12-17",
   "license": "MIT",
   "topics": [
    "almide",

@@ -237,7 +237,7 @@
     "label": "公开仓库"
    },
    {
-    "value": "28,964",
+    "value": "28,976",
     "label": "提交"
    },
    {
@@ -364,12 +364,12 @@
   "orgCommits": [
    {
     "name": "almide",
-    "count": 24534,
+    "count": 24543,
     "of": 34
    },
    {
     "name": "O6lvl4",
-    "count": 3397,
+    "count": 3400,
     "of": 127
    },
    {
@@ -407,7 +407,7 @@
    },
    {
     "name": "2026",
-    "count": 28719
+    "count": 28731
    }
   ]
  },
@@ -423,7 +423,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "24,222",
+     "value": "24,231",
      "label": "提交"
     },
     {
@@ -438,7 +438,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 24222
+     "count": 24231
     }
    ],
    "works": [
@@ -468,7 +468,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "20,646"
+       "value": "20,654"
       },
       {
        "label": "首次",
@@ -494,7 +494,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-17"
+      "date": "2026-12-18"
      }
     },
     {
@@ -686,7 +686,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "653"
+       "value": "654"
       },
       {
        "label": "首次",
@@ -704,7 +704,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-16"
+      "date": "2026-12-17"
      }
     },
     {
@@ -5149,7 +5149,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "273",
+     "value": "275",
      "label": "提交"
     },
     {
@@ -5164,7 +5164,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 273
+     "count": 275
     }
    ],
    "works": [
@@ -5230,7 +5230,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "131"
+       "value": "132"
       },
       {
        "label": "首次",
@@ -5248,7 +5248,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-16"
+      "date": "2026-12-17"
      }
     },
     {
@@ -5268,7 +5268,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "81"
+       "value": "82"
       },
       {
        "label": "首次",
@@ -5286,46 +5286,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-16"
-     }
-    },
-    {
-     "image": "",
-     "id": "O6lvl4/hokusai-portfolio",
-     "title": "hokusai-portfolio",
-     "titleEn": "以北斋64幅风景版画制作的日本艺术家作品集示例",
-     "date": "2026年9月",
-     "format": "JavaScript",
-     "credit": "O6lvl4",
-     "url": "https://github.com/O6lvl4/hokusai-portfolio",
-     "tags": [
-      "JavaScript",
-      "CSS",
-      "HTML",
-      "github-pages"
-     ],
-     "stats": [
-      {
-       "label": "提交",
-       "value": "2"
-      },
-      {
-       "label": "首次",
-       "value": "2026年9月"
-      }
-     ],
-     "links": [
-      {
-       "label": "仓库",
-       "href": "https://github.com/O6lvl4/hokusai-portfolio"
-      },
-      {
-       "label": "站点",
-       "href": "https://o6lvl4.github.io/hokusai-portfolio/"
-      }
-     ],
-     "order": {
-      "date": "2026-09-18"
+      "date": "2026-12-17"
      }
     },
     {
@@ -5434,6 +5395,45 @@
      ],
      "order": {
       "date": "2026-04-24"
+     }
+    },
+    {
+     "image": "",
+     "id": "O6lvl4/hokusai-portfolio",
+     "title": "hokusai-portfolio",
+     "titleEn": "以北斋64幅风景版画制作的日本艺术家作品集示例",
+     "date": "2026年9月",
+     "format": "JavaScript",
+     "credit": "O6lvl4",
+     "url": "https://github.com/O6lvl4/hokusai-portfolio",
+     "tags": [
+      "JavaScript",
+      "CSS",
+      "HTML",
+      "github-pages"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "2"
+      },
+      {
+       "label": "首次",
+       "value": "2026年9月"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/O6lvl4/hokusai-portfolio"
+      },
+      {
+       "label": "站点",
+       "href": "https://o6lvl4.github.io/hokusai-portfolio/"
+      }
+     ],
+     "order": {
+      "date": "2026-09-18"
      }
     },
     {
@@ -5881,48 +5881,6 @@
      }
     },
     {
-     "image": "plates/zh/O6lvl4/uimodulay.jpg",
-     "readme": {
-      "lead": "将URL解析为设计师视角模块结构的UI分析器",
-      "points": [
-       "带版本的Layout AST输出",
-       "手绘风格线框图SVG",
-       "多宽度响应式差异对比"
-      ]
-     },
-     "id": "O6lvl4/uimodulay",
-     "title": "uimodulay",
-     "titleEn": "将URL解析为设计师视角模块结构的UI分析器",
-     "date": "2026年9月",
-     "format": "TypeScript",
-     "credit": "O6lvl4",
-     "url": "https://github.com/O6lvl4/uimodulay",
-     "tags": [
-      "TypeScript",
-      "HTML",
-      "JavaScript"
-     ],
-     "stats": [
-      {
-       "label": "提交",
-       "value": "14"
-      },
-      {
-       "label": "首次",
-       "value": "2026年9月"
-      }
-     ],
-     "links": [
-      {
-       "label": "仓库",
-       "href": "https://github.com/O6lvl4/uimodulay"
-      }
-     ],
-     "order": {
-      "date": "2026-09-18"
-     }
-    },
-    {
      "image": "",
      "id": "O6lvl4/pagina",
      "title": "pagina",
@@ -5989,6 +5947,48 @@
      ],
      "order": {
       "date": "2026-06-19"
+     }
+    },
+    {
+     "image": "plates/zh/O6lvl4/uimodulay.jpg",
+     "readme": {
+      "lead": "将URL解析为设计师视角模块结构的UI分析器",
+      "points": [
+       "带版本的Layout AST输出",
+       "手绘风格线框图SVG",
+       "多宽度响应式差异对比"
+      ]
+     },
+     "id": "O6lvl4/uimodulay",
+     "title": "uimodulay",
+     "titleEn": "将URL解析为设计师视角模块结构的UI分析器",
+     "date": "2026年9月",
+     "format": "TypeScript",
+     "credit": "O6lvl4",
+     "url": "https://github.com/O6lvl4/uimodulay",
+     "tags": [
+      "TypeScript",
+      "HTML",
+      "JavaScript"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "14"
+      },
+      {
+       "label": "首次",
+       "value": "2026年9月"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/O6lvl4/uimodulay"
+      }
+     ],
+     "order": {
+      "date": "2026-09-18"
      }
     },
     {
@@ -6835,7 +6835,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "735",
+     "value": "736",
      "label": "提交"
     },
     {
@@ -6866,7 +6866,7 @@
     },
     {
      "name": "2026",
-     "count": 586
+     "count": 587
     }
    ],
    "works": [
@@ -7096,7 +7096,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "180"
+       "value": "181"
       },
       {
        "label": "首次",
@@ -7110,7 +7110,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-16"
+      "date": "2026-12-17"
      }
     },
     {

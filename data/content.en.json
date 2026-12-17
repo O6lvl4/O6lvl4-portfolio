@@ -237,7 +237,7 @@
     "label": "Repositories"
    },
    {
-    "value": "28,964",
+    "value": "28,976",
     "label": "Commits"
    },
    {
@@ -364,12 +364,12 @@
   "orgCommits": [
    {
     "name": "almide",
-    "count": 24534,
+    "count": 24543,
     "of": 34
    },
    {
     "name": "O6lvl4",
-    "count": 3397,
+    "count": 3400,
     "of": 127
    },
    {
@@ -407,7 +407,7 @@
    },
    {
     "name": "2026",
-    "count": 28719
+    "count": 28731
    }
   ]
  },
@@ -423,7 +423,7 @@
      "label": "Repositories"
     },
     {
-     "value": "24,222",
+     "value": "24,231",
      "label": "Commits"
     },
     {
@@ -438,7 +438,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 24222
+     "count": 24231
     }
    ],
    "works": [
@@ -468,7 +468,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "20,646"
+       "value": "20,654"
       },
       {
        "label": "Started",
@@ -494,7 +494,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-17"
+      "date": "2026-12-18"
      }
     },
     {
@@ -686,7 +686,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "653"
+       "value": "654"
       },
       {
        "label": "Started",
@@ -704,7 +704,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-16"
+      "date": "2026-12-17"
      }
     },
     {
@@ -5149,7 +5149,7 @@
      "label": "Repositories"
     },
     {
-     "value": "273",
+     "value": "275",
      "label": "Commits"
     },
     {
@@ -5164,7 +5164,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 273
+     "count": 275
     }
    ],
    "works": [
@@ -5230,7 +5230,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "131"
+       "value": "132"
       },
       {
        "label": "Started",
@@ -5248,7 +5248,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-16"
+      "date": "2026-12-17"
      }
     },
     {
@@ -5268,7 +5268,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "81"
+       "value": "82"
       },
       {
        "label": "Started",
@@ -5286,46 +5286,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-16"
-     }
-    },
-    {
-     "image": "",
-     "id": "O6lvl4/hokusai-portfolio",
-     "title": "hokusai-portfolio",
-     "titleEn": "Sample portfolio site for a Japanese artist, built from 64 Hokusai landscape prints (The Met Open Access)",
-     "date": "Sep 2026",
-     "format": "JavaScript",
-     "credit": "O6lvl4",
-     "url": "https://github.com/O6lvl4/hokusai-portfolio",
-     "tags": [
-      "JavaScript",
-      "CSS",
-      "HTML",
-      "github-pages"
-     ],
-     "stats": [
-      {
-       "label": "Commits",
-       "value": "2"
-      },
-      {
-       "label": "Started",
-       "value": "Sep 2026"
-      }
-     ],
-     "links": [
-      {
-       "label": "Repository",
-       "href": "https://github.com/O6lvl4/hokusai-portfolio"
-      },
-      {
-       "label": "Site",
-       "href": "https://o6lvl4.github.io/hokusai-portfolio/"
-      }
-     ],
-     "order": {
-      "date": "2026-09-18"
+      "date": "2026-12-17"
      }
     },
     {
@@ -5434,6 +5395,45 @@
      ],
      "order": {
       "date": "2026-04-24"
+     }
+    },
+    {
+     "image": "",
+     "id": "O6lvl4/hokusai-portfolio",
+     "title": "hokusai-portfolio",
+     "titleEn": "Sample portfolio site for a Japanese artist, built from 64 Hokusai landscape prints (The Met Open Access)",
+     "date": "Sep 2026",
+     "format": "JavaScript",
+     "credit": "O6lvl4",
+     "url": "https://github.com/O6lvl4/hokusai-portfolio",
+     "tags": [
+      "JavaScript",
+      "CSS",
+      "HTML",
+      "github-pages"
+     ],
+     "stats": [
+      {
+       "label": "Commits",
+       "value": "2"
+      },
+      {
+       "label": "Started",
+       "value": "Sep 2026"
+      }
+     ],
+     "links": [
+      {
+       "label": "Repository",
+       "href": "https://github.com/O6lvl4/hokusai-portfolio"
+      },
+      {
+       "label": "Site",
+       "href": "https://o6lvl4.github.io/hokusai-portfolio/"
+      }
+     ],
+     "order": {
+      "date": "2026-09-18"
      }
     },
     {
@@ -5881,48 +5881,6 @@
      }
     },
     {
-     "image": "plates/en/O6lvl4/uimodulay.jpg",
-     "readme": {
-      "lead": "Semantic UI structure analyzer that turns a URL into the modules a designer would draw, not the DOM",
-      "points": [
-       "Versioned Layout AST with JSON Schema",
-       "Hand-drawn wireframe SVG via sketch",
-       "Responsive diff across widths, Tailwind emit"
-      ]
-     },
-     "id": "O6lvl4/uimodulay",
-     "title": "uimodulay",
-     "titleEn": "Semantic UI structure analyzer that turns a URL into the modules a designer would draw, not the DOM",
-     "date": "Sep 2026",
-     "format": "TypeScript",
-     "credit": "O6lvl4",
-     "url": "https://github.com/O6lvl4/uimodulay",
-     "tags": [
-      "TypeScript",
-      "HTML",
-      "JavaScript"
-     ],
-     "stats": [
-      {
-       "label": "Commits",
-       "value": "14"
-      },
-      {
-       "label": "Started",
-       "value": "Sep 2026"
-      }
-     ],
-     "links": [
-      {
-       "label": "Repository",
-       "href": "https://github.com/O6lvl4/uimodulay"
-      }
-     ],
-     "order": {
-      "date": "2026-09-18"
-     }
-    },
-    {
      "image": "",
      "id": "O6lvl4/pagina",
      "title": "pagina",
@@ -5989,6 +5947,48 @@
      ],
      "order": {
       "date": "2026-06-19"
+     }
+    },
+    {
+     "image": "plates/en/O6lvl4/uimodulay.jpg",
+     "readme": {
+      "lead": "Semantic UI structure analyzer that turns a URL into the modules a designer would draw, not the DOM",
+      "points": [
+       "Versioned Layout AST with JSON Schema",
+       "Hand-drawn wireframe SVG via sketch",
+       "Responsive diff across widths, Tailwind emit"
+      ]
+     },
+     "id": "O6lvl4/uimodulay",
+     "title": "uimodulay",
+     "titleEn": "Semantic UI structure analyzer that turns a URL into the modules a designer would draw, not the DOM",
+     "date": "Sep 2026",
+     "format": "TypeScript",
+     "credit": "O6lvl4",
+     "url": "https://github.com/O6lvl4/uimodulay",
+     "tags": [
+      "TypeScript",
+      "HTML",
+      "JavaScript"
+     ],
+     "stats": [
+      {
+       "label": "Commits",
+       "value": "14"
+      },
+      {
+       "label": "Started",
+       "value": "Sep 2026"
+      }
+     ],
+     "links": [
+      {
+       "label": "Repository",
+       "href": "https://github.com/O6lvl4/uimodulay"
+      }
+     ],
+     "order": {
+      "date": "2026-09-18"
      }
     },
     {
@@ -6835,7 +6835,7 @@
      "label": "Repositories"
     },
     {
-     "value": "735",
+     "value": "736",
      "label": "Commits"
     },
     {
@@ -6866,7 +6866,7 @@
     },
     {
      "name": "2026",
-     "count": 586
+     "count": 587
     }
    ],
    "works": [
@@ -7096,7 +7096,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "180"
+       "value": "181"
       },
       {
        "label": "Started",
@@ -7110,7 +7110,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-16"
+      "date": "2026-12-17"
      }
     },
     {
