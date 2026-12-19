@@ -218,7 +218,7 @@
    },
    {
     "key": "Last touched",
-    "value": "cyber-incident-chronicle · Dec 2026"
+    "value": "gramide-cli · Dec 2026"
    },
    {
     "key": "Written in Almide",
@@ -237,7 +237,7 @@
     "label": "Repositories"
    },
    {
-    "value": "28,988",
+    "value": "29,095",
     "label": "Commits"
    },
    {
@@ -346,11 +346,11 @@
    },
    {
     "name": "almide",
-    "count": 34
+    "count": 36
    },
    {
     "name": "almide-graphics",
-    "count": 13
+    "count": 11
    },
    {
     "name": "almide-ai",
@@ -364,18 +364,18 @@
   "orgCommits": [
    {
     "name": "almide",
-    "count": 24552,
-    "of": 34
+    "count": 24783,
+    "of": 36
    },
    {
     "name": "O6lvl4",
-    "count": 3403,
+    "count": 3437,
     "of": 127
    },
    {
     "name": "almide-graphics",
-    "count": 756,
-    "of": 13
+    "count": 598,
+    "of": 11
    },
    {
     "name": "almd-mc",
@@ -407,7 +407,7 @@
    },
    {
     "name": "2026",
-    "count": 28743
+    "count": 28850
    }
   ]
  },
@@ -419,11 +419,11 @@
    "intro": "Almide itself — a statically-typed language — and everything around it: the normative semantics with its conformance corpus (als), one source of truth for the grammar (almide-grammar) and the parsers built from it (parsegen, tree-sitter-almide), editor support (vscode-almide), exports to other languages and to WASM (almide-bindgen, almide-wasm-bindgen, almide-lander), the documentation and the playground, and a ground that measures every day how much generated code survives being modified (almide-dojo). Arlk is a proof language written in Almide that tracks a theorem's assumptions. wyve, written in Racket, puts static semantics above LLVM IR and asks the optimizer to record its contracts.",
    "figures": [
     {
-     "value": "24",
+     "value": "26",
      "label": "Repositories"
     },
     {
-     "value": "24,240",
+     "value": "24,463",
      "label": "Commits"
     },
     {
@@ -438,7 +438,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 24240
+     "count": 24463
     }
    ],
    "works": [
@@ -468,7 +468,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "20,661"
+       "value": "20,682"
       },
       {
        "label": "Started",
@@ -480,7 +480,7 @@
       },
       {
        "label": "Stars",
-       "value": "39"
+       "value": "41"
       }
      ],
      "links": [
@@ -494,7 +494,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-18"
+      "date": "2026-12-19"
      }
     },
     {
@@ -627,6 +627,48 @@
     },
     {
      "image": "",
+     "id": "almide/almide-ui",
+     "title": "almide-ui",
+     "titleEn": "ceangal rebuilt for every platform: one Almide program on web, iOS, macOS, Android, Windows, Linux — and the Almide Playground on top",
+     "date": "Dec 2026",
+     "format": "Almide",
+     "credit": "almide",
+     "url": "https://github.com/almide/almide-ui",
+     "tags": [
+      "Almide",
+      "Rust",
+      "JavaScript"
+     ],
+     "stats": [
+      {
+       "label": "Commits",
+       "value": "183"
+      },
+      {
+       "label": "Started",
+       "value": "Oct 2026"
+      },
+      {
+       "label": "Release",
+       "value": "v0.2.0"
+      }
+     ],
+     "links": [
+      {
+       "label": "Repository",
+       "href": "https://github.com/almide/almide-ui"
+      },
+      {
+       "label": "Site",
+       "href": "https://almide.github.io/almide-ui/"
+      }
+     ],
+     "order": {
+      "date": "2026-12-20"
+     }
+    },
+    {
+     "image": "",
      "id": "almide/docs",
      "title": "docs",
      "titleEn": "Astro + Starlight documentation site for Almide, with code samples runnable in the browser.",
@@ -686,7 +728,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "655"
+       "value": "656"
       },
       {
        "label": "Started",
@@ -704,7 +746,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-18"
+      "date": "2026-12-19"
      }
     },
     {
@@ -903,6 +945,82 @@
     },
     {
      "image": "",
+     "id": "almide/wasmhost",
+     "title": "wasmhost",
+     "titleEn": "Runs WASI guests from Almide programs using Wasmtime.",
+     "date": "Dec 2026",
+     "format": "Rust",
+     "credit": "almide",
+     "url": "https://github.com/almide/wasmhost",
+     "tags": [
+      "Rust",
+      "Almide",
+      "Python"
+     ],
+     "stats": [
+      {
+       "label": "Commits",
+       "value": "24"
+      },
+      {
+       "label": "Started",
+       "value": "Dec 2026"
+      },
+      {
+       "label": "Tag",
+       "value": "v0.1.1"
+      }
+     ],
+     "links": [
+      {
+       "label": "Repository",
+       "href": "https://github.com/almide/wasmhost"
+      }
+     ],
+     "order": {
+      "date": "2026-12-20"
+     }
+    },
+    {
+     "image": "",
+     "id": "almide/almide-web",
+     "title": "almide-web",
+     "titleEn": "Browser API bindings for Almide WASM apps, bridging Almide code to DOM, fetch and timers.",
+     "date": "Dec 2026",
+     "format": "JavaScript",
+     "credit": "almide",
+     "url": "https://github.com/almide/almide-web",
+     "tags": [
+      "JavaScript",
+      "Almide",
+      "Shell"
+     ],
+     "stats": [
+      {
+       "label": "Commits",
+       "value": "8"
+      },
+      {
+       "label": "Started",
+       "value": "May 2026"
+      },
+      {
+       "label": "Tag",
+       "value": "v0.1.1"
+      }
+     ],
+     "links": [
+      {
+       "label": "Repository",
+       "href": "https://github.com/almide/almide-web"
+      }
+     ],
+     "order": {
+      "date": "2026-12-19"
+     }
+    },
+    {
+     "image": "",
      "id": "almide/llm",
      "title": "llm",
      "titleEn": "Streaming LLM clients for Almide with a shared response format.",
@@ -976,44 +1094,6 @@
     },
     {
      "image": "",
-     "id": "almide/almide-web",
-     "title": "almide-web",
-     "titleEn": "Browser API bindings for Almide WASM apps, bridging Almide code to DOM, fetch and timers.",
-     "date": "Dec 2026",
-     "format": "JavaScript",
-     "credit": "almide",
-     "url": "https://github.com/almide/almide-web",
-     "tags": [
-      "JavaScript",
-      "Almide",
-      "Shell"
-     ],
-     "stats": [
-      {
-       "label": "Commits",
-       "value": "7"
-      },
-      {
-       "label": "Started",
-       "value": "May 2026"
-      },
-      {
-       "label": "Tag",
-       "value": "v0.1.1"
-      }
-     ],
-     "links": [
-      {
-       "label": "Repository",
-       "href": "https://github.com/almide/almide-web"
-      }
-     ],
-     "order": {
-      "date": "2026-12-13"
-     }
-    },
-    {
-     "image": "",
      "id": "almide/zstd",
      "title": "zstd",
      "titleEn": "A pure Almide library for Zstandard compression and decompression.",
@@ -1029,7 +1109,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "3"
+       "value": "5"
       },
       {
        "label": "Started",
@@ -1047,7 +1127,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-10"
+      "date": "2026-12-20"
      }
     },
     {
@@ -1177,7 +1257,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "87"
+       "value": "88"
       },
       {
        "label": "Started",
@@ -1195,7 +1275,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-18"
+      "date": "2026-12-19"
      }
     },
     {
@@ -1230,40 +1310,6 @@
      ],
      "order": {
       "date": "2026-11-06"
-     }
-    },
-    {
-     "image": "",
-     "id": "almide/wasmhost",
-     "title": "wasmhost",
-     "titleEn": "Runs WASI guests from Almide programs using Wasmtime.",
-     "date": "Dec 2026",
-     "format": "Rust",
-     "credit": "almide",
-     "url": "https://github.com/almide/wasmhost",
-     "tags": [
-      "Rust",
-      "Almide",
-      "Python"
-     ],
-     "stats": [
-      {
-       "label": "Commits",
-       "value": "13"
-      },
-      {
-       "label": "Started",
-       "value": "Dec 2026"
-      }
-     ],
-     "links": [
-      {
-       "label": "Repository",
-       "href": "https://github.com/almide/wasmhost"
-      }
-     ],
-     "order": {
-      "date": "2026-12-16"
      }
     },
     {
@@ -1330,6 +1376,38 @@
     },
     {
      "image": "",
+     "id": "almide/almide-ui-hello",
+     "title": "almide-ui-hello",
+     "titleEn": "The ceangal starter app, built for every platform from one Almide source",
+     "date": "Oct 2026",
+     "format": "Almide",
+     "credit": "almide",
+     "url": "https://github.com/almide/almide-ui-hello",
+     "tags": [
+      "Almide"
+     ],
+     "stats": [
+      {
+       "label": "Commits",
+       "value": "3"
+      },
+      {
+       "label": "Started",
+       "value": "Oct 2026"
+      }
+     ],
+     "links": [
+      {
+       "label": "Repository",
+       "href": "https://github.com/almide/almide-ui-hello"
+      }
+     ],
+     "order": {
+      "date": "2026-10-05"
+     }
+    },
+    {
+     "image": "",
      "id": "almide/almide-js",
      "title": "almide-js",
      "titleEn": "Progress log and benchmarks for Almide's JS/TS-friendly WASM SDK and its binding generator.",
@@ -1375,7 +1453,7 @@
      "label": "Repositories"
     },
     {
-     "value": "118",
+     "value": "122",
      "label": "Commits"
     },
     {
@@ -1390,7 +1468,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 118
+     "count": 122
     }
    ],
    "works": [
@@ -1632,6 +1710,42 @@
     },
     {
      "image": "",
+     "id": "almide/bigint",
+     "title": "bigint",
+     "titleEn": "Arbitrary-precision unsigned integer arithmetic library for the Almide language",
+     "date": "Dec 2026",
+     "format": "Almide",
+     "credit": "almide",
+     "url": "https://github.com/almide/bigint",
+     "tags": [
+      "Almide"
+     ],
+     "stats": [
+      {
+       "label": "Commits",
+       "value": "9"
+      },
+      {
+       "label": "Started",
+       "value": "May 2026"
+      },
+      {
+       "label": "Tag",
+       "value": "v0.1.1"
+      }
+     ],
+     "links": [
+      {
+       "label": "Repository",
+       "href": "https://github.com/almide/bigint"
+      }
+     ],
+     "order": {
+      "date": "2026-12-19"
+     }
+    },
+    {
+     "image": "",
      "id": "almide/csv",
      "title": "csv",
      "titleEn": "Pure Almide CSV parser and serializer with RFC 4180 support, for the Almide language",
@@ -1671,6 +1785,42 @@
     },
     {
      "image": "",
+     "id": "almide/rsa",
+     "title": "rsa",
+     "titleEn": "An Almide library for RSA PKCS1v15 encryption with DER key parsing.",
+     "date": "Dec 2026",
+     "format": "Almide",
+     "credit": "almide",
+     "url": "https://github.com/almide/rsa",
+     "tags": [
+      "Almide"
+     ],
+     "stats": [
+      {
+       "label": "Commits",
+       "value": "9"
+      },
+      {
+       "label": "Started",
+       "value": "May 2026"
+      },
+      {
+       "label": "Tag",
+       "value": "v0.1.1"
+      }
+     ],
+     "links": [
+      {
+       "label": "Repository",
+       "href": "https://github.com/almide/rsa"
+      }
+     ],
+     "order": {
+      "date": "2026-12-19"
+     }
+    },
+    {
+     "image": "",
      "id": "almide/toml",
      "title": "toml",
      "titleEn": "TOML v1.0 parser and serializer for Almide, written in pure Almide with Codec integration",
@@ -1702,78 +1852,6 @@
       {
        "label": "Repository",
        "href": "https://github.com/almide/toml"
-      }
-     ],
-     "order": {
-      "date": "2026-12-13"
-     }
-    },
-    {
-     "image": "",
-     "id": "almide/bigint",
-     "title": "bigint",
-     "titleEn": "Arbitrary-precision unsigned integer arithmetic library for the Almide language",
-     "date": "Dec 2026",
-     "format": "Almide",
-     "credit": "almide",
-     "url": "https://github.com/almide/bigint",
-     "tags": [
-      "Almide"
-     ],
-     "stats": [
-      {
-       "label": "Commits",
-       "value": "7"
-      },
-      {
-       "label": "Started",
-       "value": "May 2026"
-      },
-      {
-       "label": "Tag",
-       "value": "v0.1.1"
-      }
-     ],
-     "links": [
-      {
-       "label": "Repository",
-       "href": "https://github.com/almide/bigint"
-      }
-     ],
-     "order": {
-      "date": "2026-12-13"
-     }
-    },
-    {
-     "image": "",
-     "id": "almide/rsa",
-     "title": "rsa",
-     "titleEn": "An Almide library for RSA PKCS1v15 encryption with DER key parsing.",
-     "date": "Dec 2026",
-     "format": "Almide",
-     "credit": "almide",
-     "url": "https://github.com/almide/rsa",
-     "tags": [
-      "Almide"
-     ],
-     "stats": [
-      {
-       "label": "Commits",
-       "value": "7"
-      },
-      {
-       "label": "Started",
-       "value": "May 2026"
-      },
-      {
-       "label": "Tag",
-       "value": "v0.1.1"
-      }
-     ],
-     "links": [
-      {
-       "label": "Repository",
-       "href": "https://github.com/almide/rsa"
       }
      ],
      "order": {
@@ -1830,7 +1908,7 @@
      "label": "Repositories"
     },
     {
-     "value": "1,419",
+     "value": "1,452",
      "label": "Commits"
     },
     {
@@ -1849,7 +1927,7 @@
     },
     {
      "name": "2026",
-     "count": 1403
+     "count": 1436
     }
    ],
    "works": [
@@ -1879,7 +1957,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "312"
+       "value": "316"
       },
       {
        "label": "Started",
@@ -1901,7 +1979,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-13"
+      "date": "2026-12-19"
      }
     },
     {
@@ -2007,7 +2085,7 @@
      "id": "O6lvl4/gramide",
      "title": "gramide",
      "titleEn": "Syntax-tree engine in Almide for coding agents: lexer, grammar-driven parser, readers, CLI library",
-     "date": "Nov 2026",
+     "date": "Dec 2026",
      "format": "Almide",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/gramide",
@@ -2019,7 +2097,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "198"
+       "value": "202"
       },
       {
        "label": "Started",
@@ -2027,7 +2105,7 @@
       },
       {
        "label": "Tag",
-       "value": "v0.2.12"
+       "value": "v0.2.13"
       }
      ],
      "links": [
@@ -2037,7 +2115,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-21"
+      "date": "2026-12-19"
      }
     },
     {
@@ -2057,7 +2135,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "157"
+       "value": "160"
       },
       {
        "label": "Started",
@@ -2075,7 +2153,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-09"
+      "date": "2026-12-20"
      }
     },
     {
@@ -2141,7 +2219,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "138"
+       "value": "140"
       },
       {
        "label": "Started",
@@ -2159,7 +2237,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-09"
+      "date": "2026-12-20"
      }
     },
     {
@@ -2179,7 +2257,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "138"
+       "value": "140"
       },
       {
        "label": "Started",
@@ -2197,7 +2275,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-09"
+      "date": "2026-12-20"
      }
     },
     {
@@ -2217,7 +2295,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "140"
+       "value": "142"
       },
       {
        "label": "Started",
@@ -2235,7 +2313,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-09"
+      "date": "2026-12-20"
      }
     },
     {
@@ -2255,7 +2333,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "139"
+       "value": "141"
       },
       {
        "label": "Started",
@@ -2273,7 +2351,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-09"
+      "date": "2026-12-20"
      }
     },
     {
@@ -2301,7 +2379,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "107"
+       "value": "109"
       },
       {
        "label": "Started",
@@ -2319,7 +2397,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-09"
+      "date": "2026-12-20"
      }
     },
     {
@@ -2347,7 +2425,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "66"
+       "value": "70"
       },
       {
        "label": "Started",
@@ -2365,7 +2443,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-09"
+      "date": "2026-12-20"
      }
     },
     {
@@ -2385,7 +2463,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "40"
+       "value": "42"
       },
       {
        "label": "Started",
@@ -2403,7 +2481,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-09"
+      "date": "2026-12-20"
      }
     },
     {
@@ -2423,7 +2501,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "33"
+       "value": "35"
       },
       {
        "label": "Started",
@@ -2441,7 +2519,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-09"
+      "date": "2026-12-20"
      }
     },
     {
@@ -2449,7 +2527,7 @@
      "id": "O6lvl4/onomly",
      "title": "onomly",
      "titleEn": "Claude Code skill that runs due diligence on product-name candidates and returns a verdict report",
-     "date": "Nov 2026",
+     "date": "Dec 2026",
      "format": "Almide",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/onomly",
@@ -2462,7 +2540,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "19"
+       "value": "20"
       },
       {
        "label": "Started",
@@ -2480,7 +2558,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-19"
      }
     },
     {
@@ -2878,7 +2956,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "44"
+       "value": "46"
       },
       {
        "label": "Started",
@@ -2892,7 +2970,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-10"
+      "date": "2026-12-20"
      }
     },
     {
@@ -2900,7 +2978,7 @@
      "id": "O6lvl4/assay",
      "title": "assay",
      "titleEn": "Stores coding-agent benchmark figures with their qualifiers intact, plus a harness to measure missing ones.",
-     "date": "Nov 2026",
+     "date": "Dec 2026",
      "format": "Python",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/assay",
@@ -2912,7 +2990,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "19"
+       "value": "20"
       },
       {
        "label": "Started",
@@ -2926,7 +3004,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-19"
      }
     },
     {
@@ -4220,11 +4298,11 @@
    "intro": "The layer for drawing in Almide: a GPU-native UI (ceangal) and its animation engine (ceangal-anime), Canvas and WebGL driven from WASM (obsid), pure maths primitives (lumen), a VRM/glTF character layer (cruth) with a toolkit for the files themselves (nendo), neural-network primitives (nn), and a differentiable-programming base with reverse-mode autograd (slabhra).",
    "figures": [
     {
-     "value": "13",
+     "value": "11",
      "label": "Repositories"
     },
     {
-     "value": "756",
+     "value": "598",
      "label": "Commits"
     },
     {
@@ -4239,58 +4317,20 @@
    "years": [
     {
      "name": "2026",
-     "count": 756
+     "count": 598
     }
    ],
    "works": [
     {
-     "image": "plates/en/almide-graphics/ceangal2.jpg",
+     "image": "plates/en/almide-graphics/nendo.jpg",
      "readme": {
-      "lead": "A UI framework for running one Almide program across the web and native platforms",
+      "lead": "Avatar sculpting toolkit to inspect, edit and visually customize VRM 3D avatar files",
       "points": [
-       "Pixels drawn by snaidhm",
-       "A shared host ABI across platforms",
-       "An Almide Playground built on the framework"
+       "CLI: inspect, validate, meta, migrate, bake",
+       "Browser editor for parts, shape, face, textures",
+       "Blender headless FBX-to-VRM conversion"
       ]
      },
-     "id": "almide-graphics/ceangal2",
-     "title": "ceangal2",
-     "titleEn": "A UI framework for running one Almide program across the web and native platforms",
-     "date": "Nov 2026",
-     "format": "Almide",
-     "credit": "almide-graphics",
-     "url": "https://github.com/almide-graphics/ceangal2",
-     "tags": [
-      "Almide",
-      "Rust",
-      "JavaScript"
-     ],
-     "stats": [
-      {
-       "label": "Commits",
-       "value": "155"
-      },
-      {
-       "label": "Started",
-       "value": "Oct 2026"
-      },
-      {
-       "label": "Release",
-       "value": "v0.2.0"
-      }
-     ],
-     "links": [
-      {
-       "label": "Repository",
-       "href": "https://github.com/almide-graphics/ceangal2"
-      }
-     ],
-     "order": {
-      "date": "2026-11-08"
-     }
-    },
-    {
-     "image": "",
      "id": "almide-graphics/nendo",
      "title": "nendo",
      "titleEn": "Avatar sculpting toolkit to inspect, edit and visually customize VRM 3D avatar files",
@@ -4655,38 +4695,6 @@
      ],
      "order": {
       "date": "2026-11-06"
-     }
-    },
-    {
-     "image": "",
-     "id": "almide-graphics/ceangal-hello",
-     "title": "ceangal-hello",
-     "titleEn": "A ceangal counter built for six platforms from one Almide source.",
-     "date": "Oct 2026",
-     "format": "Almide",
-     "credit": "almide-graphics",
-     "url": "https://github.com/almide-graphics/ceangal-hello",
-     "tags": [
-      "Almide"
-     ],
-     "stats": [
-      {
-       "label": "Commits",
-       "value": "3"
-      },
-      {
-       "label": "Started",
-       "value": "Oct 2026"
-      }
-     ],
-     "links": [
-      {
-       "label": "Repository",
-       "href": "https://github.com/almide-graphics/ceangal-hello"
-      }
-     ],
-     "order": {
-      "date": "2026-10-05"
      }
     },
     {
@@ -5149,7 +5157,7 @@
      "label": "Repositories"
     },
     {
-     "value": "277",
+     "value": "280",
      "label": "Commits"
     },
     {
@@ -5164,7 +5172,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 277
+     "count": 280
     }
    ],
    "works": [
@@ -5230,7 +5238,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "133"
+       "value": "134"
       },
       {
        "label": "Started",
@@ -5248,7 +5256,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-18"
+      "date": "2026-12-19"
      }
     },
     {
@@ -5268,7 +5276,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "83"
+       "value": "85"
       },
       {
        "label": "Started",
@@ -5286,7 +5294,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-18"
+      "date": "2026-12-19"
      }
     },
     {
@@ -6835,7 +6843,7 @@
      "label": "Repositories"
     },
     {
-     "value": "737",
+     "value": "739",
      "label": "Commits"
     },
     {
@@ -6866,7 +6874,7 @@
     },
     {
      "name": "2026",
-     "count": 588
+     "count": 590
     }
    ],
    "works": [
@@ -7009,7 +7017,7 @@
      "id": "O6lvl4/aitrium",
      "title": "aitrium",
      "titleEn": "A runtime that confines a coding agent's tools with the operating system's kernel",
-     "date": "Nov 2026",
+     "date": "Dec 2026",
      "format": "Python",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/aitrium",
@@ -7021,7 +7029,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "27"
+       "value": "28"
       },
       {
        "label": "Started",
@@ -7039,7 +7047,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-18"
+      "date": "2026-12-19"
      }
     },
     {
@@ -7096,7 +7104,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "182"
+       "value": "183"
       },
       {
        "label": "Started",
@@ -7110,7 +7118,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-18"
+      "date": "2026-12-19"
      }
     },
     {

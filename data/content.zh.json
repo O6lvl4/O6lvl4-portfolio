@@ -218,7 +218,7 @@
    },
    {
     "key": "最近更新",
-    "value": "cyber-incident-chronicle · 2026年12月"
+    "value": "gramide-cli · 2026年12月"
    },
    {
     "key": "用 Almide 写的比例",
@@ -237,7 +237,7 @@
     "label": "公开仓库"
    },
    {
-    "value": "28,988",
+    "value": "29,095",
     "label": "提交"
    },
    {
@@ -346,11 +346,11 @@
    },
    {
     "name": "almide",
-    "count": 34
+    "count": 36
    },
    {
     "name": "almide-graphics",
-    "count": 13
+    "count": 11
    },
    {
     "name": "almide-ai",
@@ -364,18 +364,18 @@
   "orgCommits": [
    {
     "name": "almide",
-    "count": 24552,
-    "of": 34
+    "count": 24783,
+    "of": 36
    },
    {
     "name": "O6lvl4",
-    "count": 3403,
+    "count": 3437,
     "of": 127
    },
    {
     "name": "almide-graphics",
-    "count": 756,
-    "of": 13
+    "count": 598,
+    "of": 11
    },
    {
     "name": "almd-mc",
@@ -407,7 +407,7 @@
    },
    {
     "name": "2026",
-    "count": 28743
+    "count": 28850
    }
   ]
  },
@@ -419,11 +419,11 @@
    "intro": "静态类型语言 Almide 本体及其周边：规范语义与一致性语料（als）、统一管理的文法（almide-grammar）与由它生成的解析器（parsegen、tree-sitter-almide）、编辑器支持（vscode-almide）、导出到其他语言与 WASM（almide-bindgen、almide-wasm-bindgen、almide-lander）、文档与 playground，以及每天测量生成代码被改动后存活率的场地（almide-dojo）。Arlk是用Almide编写、追踪定理前提的证明语言。用Racket编写的wyve在LLVM IR之上放置静态语义，让优化器记录契约。",
    "figures": [
     {
-     "value": "24",
+     "value": "26",
      "label": "公开仓库"
     },
     {
-     "value": "24,240",
+     "value": "24,463",
      "label": "提交"
     },
     {
@@ -438,7 +438,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 24240
+     "count": 24463
     }
    ],
    "works": [
@@ -468,7 +468,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "20,661"
+       "value": "20,682"
       },
       {
        "label": "首次",
@@ -480,7 +480,7 @@
       },
       {
        "label": "星标",
-       "value": "39"
+       "value": "41"
       }
      ],
      "links": [
@@ -494,7 +494,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-18"
+      "date": "2026-12-19"
      }
     },
     {
@@ -627,6 +627,48 @@
     },
     {
      "image": "",
+     "id": "almide/almide-ui",
+     "title": "almide-ui",
+     "titleEn": "ceangal rebuilt for every platform: one Almide program on web, iOS, macOS, Android, Windows, Linux — and the Almide Playground on top",
+     "date": "2026年12月",
+     "format": "Almide",
+     "credit": "almide",
+     "url": "https://github.com/almide/almide-ui",
+     "tags": [
+      "Almide",
+      "Rust",
+      "JavaScript"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "183"
+      },
+      {
+       "label": "首次",
+       "value": "2026年10月"
+      },
+      {
+       "label": "发行版",
+       "value": "v0.2.0"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/almide/almide-ui"
+      },
+      {
+       "label": "站点",
+       "href": "https://almide.github.io/almide-ui/"
+      }
+     ],
+     "order": {
+      "date": "2026-12-20"
+     }
+    },
+    {
+     "image": "",
      "id": "almide/docs",
      "title": "docs",
      "titleEn": "Almide语言文档站,示例可在浏览器运行",
@@ -686,7 +728,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "655"
+       "value": "656"
       },
       {
        "label": "首次",
@@ -704,7 +746,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-18"
+      "date": "2026-12-19"
      }
     },
     {
@@ -903,6 +945,82 @@
     },
     {
      "image": "",
+     "id": "almide/wasmhost",
+     "title": "wasmhost",
+     "titleEn": "在Almide程序中运行WASI来宾的库",
+     "date": "2026年12月",
+     "format": "Rust",
+     "credit": "almide",
+     "url": "https://github.com/almide/wasmhost",
+     "tags": [
+      "Rust",
+      "Almide",
+      "Python"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "24"
+      },
+      {
+       "label": "首次",
+       "value": "2026年12月"
+      },
+      {
+       "label": "标签",
+       "value": "v0.1.1"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/almide/wasmhost"
+      }
+     ],
+     "order": {
+      "date": "2026-12-20"
+     }
+    },
+    {
+     "image": "",
+     "id": "almide/almide-web",
+     "title": "almide-web",
+     "titleEn": "面向Almide WASM应用的浏览器API绑定",
+     "date": "2026年12月",
+     "format": "JavaScript",
+     "credit": "almide",
+     "url": "https://github.com/almide/almide-web",
+     "tags": [
+      "JavaScript",
+      "Almide",
+      "Shell"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "8"
+      },
+      {
+       "label": "首次",
+       "value": "2026年5月"
+      },
+      {
+       "label": "标签",
+       "value": "v0.1.1"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/almide/almide-web"
+      }
+     ],
+     "order": {
+      "date": "2026-12-19"
+     }
+    },
+    {
+     "image": "",
      "id": "almide/llm",
      "title": "llm",
      "titleEn": "Almide的LLM流式客户端",
@@ -976,44 +1094,6 @@
     },
     {
      "image": "",
-     "id": "almide/almide-web",
-     "title": "almide-web",
-     "titleEn": "面向Almide WASM应用的浏览器API绑定",
-     "date": "2026年12月",
-     "format": "JavaScript",
-     "credit": "almide",
-     "url": "https://github.com/almide/almide-web",
-     "tags": [
-      "JavaScript",
-      "Almide",
-      "Shell"
-     ],
-     "stats": [
-      {
-       "label": "提交",
-       "value": "7"
-      },
-      {
-       "label": "首次",
-       "value": "2026年5月"
-      },
-      {
-       "label": "标签",
-       "value": "v0.1.1"
-      }
-     ],
-     "links": [
-      {
-       "label": "仓库",
-       "href": "https://github.com/almide/almide-web"
-      }
-     ],
-     "order": {
-      "date": "2026-12-13"
-     }
-    },
-    {
-     "image": "",
      "id": "almide/zstd",
      "title": "zstd",
      "titleEn": "纯Almide编写的Zstandard压缩解压库",
@@ -1029,7 +1109,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "3"
+       "value": "5"
       },
       {
        "label": "首次",
@@ -1047,7 +1127,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-10"
+      "date": "2026-12-20"
      }
     },
     {
@@ -1177,7 +1257,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "87"
+       "value": "88"
       },
       {
        "label": "首次",
@@ -1195,7 +1275,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-18"
+      "date": "2026-12-19"
      }
     },
     {
@@ -1230,40 +1310,6 @@
      ],
      "order": {
       "date": "2026-11-06"
-     }
-    },
-    {
-     "image": "",
-     "id": "almide/wasmhost",
-     "title": "wasmhost",
-     "titleEn": "在Almide程序中运行WASI来宾的库",
-     "date": "2026年12月",
-     "format": "Rust",
-     "credit": "almide",
-     "url": "https://github.com/almide/wasmhost",
-     "tags": [
-      "Rust",
-      "Almide",
-      "Python"
-     ],
-     "stats": [
-      {
-       "label": "提交",
-       "value": "13"
-      },
-      {
-       "label": "首次",
-       "value": "2026年12月"
-      }
-     ],
-     "links": [
-      {
-       "label": "仓库",
-       "href": "https://github.com/almide/wasmhost"
-      }
-     ],
-     "order": {
-      "date": "2026-12-16"
      }
     },
     {
@@ -1330,6 +1376,38 @@
     },
     {
      "image": "",
+     "id": "almide/almide-ui-hello",
+     "title": "almide-ui-hello",
+     "titleEn": "The ceangal starter app, built for every platform from one Almide source",
+     "date": "2026年10月",
+     "format": "Almide",
+     "credit": "almide",
+     "url": "https://github.com/almide/almide-ui-hello",
+     "tags": [
+      "Almide"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "3"
+      },
+      {
+       "label": "首次",
+       "value": "2026年10月"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/almide/almide-ui-hello"
+      }
+     ],
+     "order": {
+      "date": "2026-10-05"
+     }
+    },
+    {
+     "image": "",
      "id": "almide/almide-js",
      "title": "almide-js",
      "titleEn": "Almide的JS/TS向WASM SDK进度与基准记录",
@@ -1375,7 +1453,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "118",
+     "value": "122",
      "label": "提交"
     },
     {
@@ -1390,7 +1468,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 118
+     "count": 122
     }
    ],
    "works": [
@@ -1632,6 +1710,42 @@
     },
     {
      "image": "",
+     "id": "almide/bigint",
+     "title": "bigint",
+     "titleEn": "面向Almide的任意精度无符号整数运算库",
+     "date": "2026年12月",
+     "format": "Almide",
+     "credit": "almide",
+     "url": "https://github.com/almide/bigint",
+     "tags": [
+      "Almide"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "9"
+      },
+      {
+       "label": "首次",
+       "value": "2026年5月"
+      },
+      {
+       "label": "标签",
+       "value": "v0.1.1"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/almide/bigint"
+      }
+     ],
+     "order": {
+      "date": "2026-12-19"
+     }
+    },
+    {
+     "image": "",
      "id": "almide/csv",
      "title": "csv",
      "titleEn": "Almide 的 CSV 解析与序列化库,支持 RFC 4180",
@@ -1671,6 +1785,42 @@
     },
     {
      "image": "",
+     "id": "almide/rsa",
+     "title": "rsa",
+     "titleEn": "面向Almide的RSA PKCS1v15加密与DER密钥解析库",
+     "date": "2026年12月",
+     "format": "Almide",
+     "credit": "almide",
+     "url": "https://github.com/almide/rsa",
+     "tags": [
+      "Almide"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "9"
+      },
+      {
+       "label": "首次",
+       "value": "2026年5月"
+      },
+      {
+       "label": "标签",
+       "value": "v0.1.1"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/almide/rsa"
+      }
+     ],
+     "order": {
+      "date": "2026-12-19"
+     }
+    },
+    {
+     "image": "",
      "id": "almide/toml",
      "title": "toml",
      "titleEn": "Almide 的 TOML v1.0 解析与序列化库,集成 Codec",
@@ -1702,78 +1852,6 @@
       {
        "label": "仓库",
        "href": "https://github.com/almide/toml"
-      }
-     ],
-     "order": {
-      "date": "2026-12-13"
-     }
-    },
-    {
-     "image": "",
-     "id": "almide/bigint",
-     "title": "bigint",
-     "titleEn": "面向Almide的任意精度无符号整数运算库",
-     "date": "2026年12月",
-     "format": "Almide",
-     "credit": "almide",
-     "url": "https://github.com/almide/bigint",
-     "tags": [
-      "Almide"
-     ],
-     "stats": [
-      {
-       "label": "提交",
-       "value": "7"
-      },
-      {
-       "label": "首次",
-       "value": "2026年5月"
-      },
-      {
-       "label": "标签",
-       "value": "v0.1.1"
-      }
-     ],
-     "links": [
-      {
-       "label": "仓库",
-       "href": "https://github.com/almide/bigint"
-      }
-     ],
-     "order": {
-      "date": "2026-12-13"
-     }
-    },
-    {
-     "image": "",
-     "id": "almide/rsa",
-     "title": "rsa",
-     "titleEn": "面向Almide的RSA PKCS1v15加密与DER密钥解析库",
-     "date": "2026年12月",
-     "format": "Almide",
-     "credit": "almide",
-     "url": "https://github.com/almide/rsa",
-     "tags": [
-      "Almide"
-     ],
-     "stats": [
-      {
-       "label": "提交",
-       "value": "7"
-      },
-      {
-       "label": "首次",
-       "value": "2026年5月"
-      },
-      {
-       "label": "标签",
-       "value": "v0.1.1"
-      }
-     ],
-     "links": [
-      {
-       "label": "仓库",
-       "href": "https://github.com/almide/rsa"
       }
      ],
      "order": {
@@ -1830,7 +1908,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "1,419",
+     "value": "1,452",
      "label": "提交"
     },
     {
@@ -1849,7 +1927,7 @@
     },
     {
      "name": "2026",
-     "count": 1403
+     "count": 1436
     }
    ],
    "works": [
@@ -1879,7 +1957,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "312"
+       "value": "316"
       },
       {
        "label": "首次",
@@ -1901,7 +1979,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-13"
+      "date": "2026-12-19"
      }
     },
     {
@@ -2007,7 +2085,7 @@
      "id": "O6lvl4/gramide",
      "title": "gramide",
      "titleEn": "面向编码智能体的Almide语法树引擎",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "Almide",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/gramide",
@@ -2019,7 +2097,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "198"
+       "value": "202"
       },
       {
        "label": "首次",
@@ -2027,7 +2105,7 @@
       },
       {
        "label": "标签",
-       "value": "v0.2.12"
+       "value": "v0.2.13"
       }
      ],
      "links": [
@@ -2037,7 +2115,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-21"
+      "date": "2026-12-19"
      }
     },
     {
@@ -2057,7 +2135,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "157"
+       "value": "160"
       },
       {
        "label": "首次",
@@ -2075,7 +2153,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-09"
+      "date": "2026-12-20"
      }
     },
     {
@@ -2141,7 +2219,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "138"
+       "value": "140"
       },
       {
        "label": "首次",
@@ -2159,7 +2237,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-09"
+      "date": "2026-12-20"
      }
     },
     {
@@ -2179,7 +2257,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "138"
+       "value": "140"
       },
       {
        "label": "首次",
@@ -2197,7 +2275,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-09"
+      "date": "2026-12-20"
      }
     },
     {
@@ -2217,7 +2295,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "140"
+       "value": "142"
       },
       {
        "label": "首次",
@@ -2235,7 +2313,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-09"
+      "date": "2026-12-20"
      }
     },
     {
@@ -2255,7 +2333,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "139"
+       "value": "141"
       },
       {
        "label": "首次",
@@ -2273,7 +2351,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-09"
+      "date": "2026-12-20"
      }
     },
     {
@@ -2301,7 +2379,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "107"
+       "value": "109"
       },
       {
        "label": "首次",
@@ -2319,7 +2397,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-09"
+      "date": "2026-12-20"
      }
     },
     {
@@ -2347,7 +2425,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "66"
+       "value": "70"
       },
       {
        "label": "首次",
@@ -2365,7 +2443,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-09"
+      "date": "2026-12-20"
      }
     },
     {
@@ -2385,7 +2463,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "40"
+       "value": "42"
       },
       {
        "label": "首次",
@@ -2403,7 +2481,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-09"
+      "date": "2026-12-20"
      }
     },
     {
@@ -2423,7 +2501,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "33"
+       "value": "35"
       },
       {
        "label": "首次",
@@ -2441,7 +2519,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-09"
+      "date": "2026-12-20"
      }
     },
     {
@@ -2449,7 +2527,7 @@
      "id": "O6lvl4/onomly",
      "title": "onomly",
      "titleEn": "检验产品名候选的Claude Code技能",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "Almide",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/onomly",
@@ -2462,7 +2540,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "19"
+       "value": "20"
       },
       {
        "label": "首次",
@@ -2480,7 +2558,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-19"
      }
     },
     {
@@ -2878,7 +2956,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "44"
+       "value": "46"
       },
       {
        "label": "首次",
@@ -2892,7 +2970,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-10"
+      "date": "2026-12-20"
      }
     },
     {
@@ -2900,7 +2978,7 @@
      "id": "O6lvl4/assay",
      "title": "assay",
      "titleEn": "保留限定条件的编码智能体基准数据及测评工具",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "Python",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/assay",
@@ -2912,7 +2990,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "19"
+       "value": "20"
       },
       {
        "label": "首次",
@@ -2926,7 +3004,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-06"
+      "date": "2026-12-19"
      }
     },
     {
@@ -4220,11 +4298,11 @@
    "intro": "在 Almide 里作画的那一层：GPU 原生 UI（ceangal）与它的动画引擎（ceangal-anime）、从 WASM 驱动 Canvas 与 WebGL（obsid）、纯数学基元（lumen）、VRM/glTF 角色层（cruth）与文件本身的工具箱（nendo）、神经网络基本部件（nn），以及带反向模式 autograd 的可微编程基础（slabhra）",
    "figures": [
     {
-     "value": "13",
+     "value": "11",
      "label": "公开仓库"
     },
     {
-     "value": "756",
+     "value": "598",
      "label": "提交"
     },
     {
@@ -4239,58 +4317,20 @@
    "years": [
     {
      "name": "2026",
-     "count": 756
+     "count": 598
     }
    ],
    "works": [
     {
-     "image": "plates/zh/almide-graphics/ceangal2.jpg",
+     "image": "plates/zh/almide-graphics/nendo.jpg",
      "readme": {
-      "lead": "让同一Almide程序跨Web与原生平台运行的UI框架",
+      "lead": "用于检查、编辑和定制3D头像的工具包",
       "points": [
-       "snaidhm像素绘制",
-       "跨平台统一宿主ABI",
-       "Almide Playground"
+       "支持VRM 0.x/1.0的命令行",
+       "浏览器3D角色编辑器",
+       "Blender联动FBX转VRM"
       ]
      },
-     "id": "almide-graphics/ceangal2",
-     "title": "ceangal2",
-     "titleEn": "让同一Almide程序跨Web与原生平台运行的UI框架",
-     "date": "2026年11月",
-     "format": "Almide",
-     "credit": "almide-graphics",
-     "url": "https://github.com/almide-graphics/ceangal2",
-     "tags": [
-      "Almide",
-      "Rust",
-      "JavaScript"
-     ],
-     "stats": [
-      {
-       "label": "提交",
-       "value": "155"
-      },
-      {
-       "label": "首次",
-       "value": "2026年10月"
-      },
-      {
-       "label": "发行版",
-       "value": "v0.2.0"
-      }
-     ],
-     "links": [
-      {
-       "label": "仓库",
-       "href": "https://github.com/almide-graphics/ceangal2"
-      }
-     ],
-     "order": {
-      "date": "2026-11-08"
-     }
-    },
-    {
-     "image": "",
      "id": "almide-graphics/nendo",
      "title": "nendo",
      "titleEn": "用于检查、编辑和定制3D头像的工具包",
@@ -4655,38 +4695,6 @@
      ],
      "order": {
       "date": "2026-11-06"
-     }
-    },
-    {
-     "image": "",
-     "id": "almide-graphics/ceangal-hello",
-     "title": "ceangal-hello",
-     "titleEn": "用单一Almide源码构建六平台ceangal计数器",
-     "date": "2026年10月",
-     "format": "Almide",
-     "credit": "almide-graphics",
-     "url": "https://github.com/almide-graphics/ceangal-hello",
-     "tags": [
-      "Almide"
-     ],
-     "stats": [
-      {
-       "label": "提交",
-       "value": "3"
-      },
-      {
-       "label": "首次",
-       "value": "2026年10月"
-      }
-     ],
-     "links": [
-      {
-       "label": "仓库",
-       "href": "https://github.com/almide-graphics/ceangal-hello"
-      }
-     ],
-     "order": {
-      "date": "2026-10-05"
      }
     },
     {
@@ -5149,7 +5157,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "277",
+     "value": "280",
      "label": "提交"
     },
     {
@@ -5164,7 +5172,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 277
+     "count": 280
     }
    ],
    "works": [
@@ -5230,7 +5238,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "133"
+       "value": "134"
       },
       {
        "label": "首次",
@@ -5248,7 +5256,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-18"
+      "date": "2026-12-19"
      }
     },
     {
@@ -5268,7 +5276,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "83"
+       "value": "85"
       },
       {
        "label": "首次",
@@ -5286,7 +5294,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-18"
+      "date": "2026-12-19"
      }
     },
     {
@@ -6835,7 +6843,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "737",
+     "value": "739",
      "label": "提交"
     },
     {
@@ -6866,7 +6874,7 @@
     },
     {
      "name": "2026",
-     "count": 588
+     "count": 590
     }
    ],
    "works": [
@@ -7009,7 +7017,7 @@
      "id": "O6lvl4/aitrium",
      "title": "aitrium",
      "titleEn": "由内核隔离编程智能体工具的运行环境",
-     "date": "2026年11月",
+     "date": "2026年12月",
      "format": "Python",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/aitrium",
@@ -7021,7 +7029,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "27"
+       "value": "28"
       },
       {
        "label": "首次",
@@ -7039,7 +7047,7 @@
       }
      ],
      "order": {
-      "date": "2026-11-18"
+      "date": "2026-12-19"
      }
     },
     {
@@ -7096,7 +7104,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "182"
+       "value": "183"
       },
       {
        "label": "首次",
@@ -7110,7 +7118,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-18"
+      "date": "2026-12-19"
      }
     },
     {

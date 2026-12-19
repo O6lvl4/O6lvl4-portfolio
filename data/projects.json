@@ -228,13 +228,13 @@
    "C"
   ],
   "stars": 0,
-  "commits": 198,
+  "commits": 202,
   "years": {
-   "2026": 198
+   "2026": 202
   },
   "first": "2026-09-08",
-  "last": "2026-11-21",
-  "tag": "v0.2.12",
+  "last": "2026-12-19",
+  "tag": "v0.2.13",
   "license": "NOASSERTION",
   "topics": [],
   "plate": "code",
@@ -374,12 +374,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 157,
+  "commits": 160,
   "years": {
-   "2026": 46
+   "2026": 49
   },
   "first": "2026-09-08",
-  "last": "2026-12-09",
+  "last": "2026-12-20",
   "tag": "v0.4.17",
   "license": "NOASSERTION",
   "topics": [],
@@ -388,7 +388,7 @@
    "lang": "",
    "code": "almide install github.com/O6lvl4/gramide-cli --name gramide      # one native binary → ~/.local/bin/gramide"
   },
-  "score": 12.1
+  "score": 12.2
  },
  {
   "full": "O6lvl4/comide",
@@ -434,12 +434,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 138,
+  "commits": 140,
   "years": {
-   "2026": 27
+   "2026": 29
   },
   "first": "2026-09-08",
-  "last": "2026-12-09",
+  "last": "2026-12-20",
   "tag": "v0.1.15",
   "license": "NOASSERTION",
   "topics": [],
@@ -464,12 +464,12 @@
    "C"
   ],
   "stars": 0,
-  "commits": 138,
+  "commits": 140,
   "years": {
-   "2026": 27
+   "2026": 29
   },
   "first": "2026-09-08",
-  "last": "2026-12-09",
+  "last": "2026-12-20",
   "tag": "v0.1.15",
   "license": "NOASSERTION",
   "topics": [],
@@ -494,12 +494,12 @@
    "C"
   ],
   "stars": 0,
-  "commits": 140,
+  "commits": 142,
   "years": {
-   "2026": 29
+   "2026": 31
   },
   "first": "2026-09-08",
-  "last": "2026-12-09",
+  "last": "2026-12-20",
   "tag": "v0.1.14",
   "license": "NOASSERTION",
   "topics": [],
@@ -524,12 +524,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 139,
+  "commits": 141,
   "years": {
-   "2026": 28
+   "2026": 30
   },
   "first": "2026-09-08",
-  "last": "2026-12-09",
+  "last": "2026-12-20",
   "tag": "v0.1.17",
   "license": "NOASSERTION",
   "topics": [],
@@ -554,12 +554,12 @@
    "Python"
   ],
   "stars": 0,
-  "commits": 107,
+  "commits": 109,
   "years": {
-   "2026": 107
+   "2026": 109
   },
   "first": "2026-09-08",
-  "last": "2026-12-09",
+  "last": "2026-12-20",
   "tag": "v0.3.0",
   "license": "NOASSERTION",
   "topics": [],
@@ -569,7 +569,7 @@
    "lang": "sh",
    "code": "almide build\n./golemide observe --root ../project"
   },
-  "score": 11.1
+  "score": 11.2
  },
  {
   "full": "O6lvl4/qusp",
@@ -633,12 +633,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 66,
+  "commits": 70,
   "years": {
-   "2026": 66
+   "2026": 70
   },
   "first": "2026-09-06",
-  "last": "2026-12-09",
+  "last": "2026-12-20",
   "tag": "v0.4.18",
   "license": "NOASSERTION",
   "topics": [],
@@ -648,7 +648,7 @@
    "lang": "",
    "code": "hew src/lower.rs --symbol lower_match       one function, found by name\nhew src/lower.rs --grep \"Expr::Match\" --around 4   matches with context, labelled by enclosing fn\nhew src/lower.rs --lines 120-160            a range, numbered\nhew outline src/lower.rs                    the table of contents\nhew grep \"unwrap()\" src                     grep that folds repeats and names the symbol\nhew tree src --depth 2                      a directory, skipping vcs / build / deps"
   },
-  "score": 10.3
+  "score": 10.4
  },
  {
   "full": "O6lvl4/almide-headset-eq",
@@ -762,12 +762,12 @@
    "C"
   ],
   "stars": 0,
-  "commits": 40,
+  "commits": 42,
   "years": {
-   "2026": 40
+   "2026": 42
   },
   "first": "2026-09-16",
-  "last": "2026-12-09",
+  "last": "2026-12-20",
   "tag": "v0.3.14",
   "license": "NOASSERTION",
   "topics": [],
@@ -792,12 +792,12 @@
    "JavaScript"
   ],
   "stars": 0,
-  "commits": 33,
+  "commits": 35,
   "years": {
-   "2026": 33
+   "2026": 35
   },
   "first": "2026-09-16",
-  "last": "2026-12-09",
+  "last": "2026-12-20",
   "tag": "v0.3.14",
   "license": "NOASSERTION",
   "topics": [],
@@ -821,12 +821,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 27,
+  "commits": 28,
   "years": {
-   "2026": 27
+   "2026": 28
   },
   "first": "2026-09-27",
-  "last": "2026-11-18",
+  "last": "2026-12-19",
   "tag": "v0.3.0",
   "release": {
    "tag": "v0.3.0",
@@ -840,7 +840,7 @@
    "lang": "sh",
    "code": "curl -fsSL https://raw.githubusercontent.com/O6lvl4/aitrium/main/install.sh | sh"
   },
-  "score": 9.5
+  "score": 9.6
  },
  {
   "full": "O6lvl4/onomly",
@@ -853,12 +853,12 @@
    "Almide"
   ],
   "stars": 0,
-  "commits": 19,
+  "commits": 20,
   "years": {
-   "2026": 19
+   "2026": 20
   },
   "first": "2026-08-30",
-  "last": "2026-11-06",
+  "last": "2026-12-19",
   "tag": "v0.4.0",
   "release": {
    "tag": "v0.4.0",
@@ -1206,6 +1206,34 @@
   "score": 9
  },
  {
+  "full": "O6lvl4/cyber-incident-chronicle",
+  "owner": "O6lvl4",
+  "name": "cyber-incident-chronicle",
+  "url": "https://github.com/O6lvl4/cyber-incident-chronicle",
+  "lead": "企業・組織の公式発表に基づくサイバーインシデントの日本語タイムライン",
+  "heading": "Cyber Incident Chronicle",
+  "language": "JavaScript",
+  "languages": [
+   "JavaScript",
+   "TypeScript",
+   "CSS"
+  ],
+  "stars": 0,
+  "commits": 183,
+  "years": {
+   "2026": 183
+  },
+  "first": "2026-10-07",
+  "last": "2026-12-19",
+  "topics": [],
+  "plate": "code",
+  "sample": {
+   "lang": "sh",
+   "code": "pnpm install --frozen-lockfile\npnpm data:prepare    # 初回は固定公開ソースを取得・再生成し、ハッシュと全件分母を検証\npnpm dev\npnpm check           # データ検証、単体テスト、型チェック、production build\npnpm quality         # codopsyによる品質検査（codopsyの導入が必要）\npnpm exec playwright install --with-deps chromium webkit\npnpm preview --host 127.0.0.1 --port 4173\npnpm test:ui         # 別ターミナルで実行\npnpm perf            # Pixel 5相当のフリック性能予算"
+  },
+  "score": 8.7
+ },
+ {
   "full": "O6lvl4/archgopher",
   "owner": "O6lvl4",
   "name": "archgopher",
@@ -1232,34 +1260,6 @@
   "sample": {
    "lang": "sh",
    "code": "go install github.com/O6lvl4/archgopher/cmd/archgopher@latest\n\narchgopher tf ./infra -o app.scouter.yaml   # Terraform → declaration (no init, no credentials)\narchgopher gaps app.scouter.yaml            # what Terraform cannot know; fill it in\narchgopher review ./infra                   # where the shape departs from known practices\narchgopher scout app.scouter.yaml           # read it (--json for machines)\narchgopher reconcile app.scouter.yaml --bill costs.json  # put the reading next to the bill, service by service\narchgopher export app.scouter.yaml -o app.png # draw it: .svg, .png or .html by extension"
-  },
-  "score": 8.6
- },
- {
-  "full": "O6lvl4/cyber-incident-chronicle",
-  "owner": "O6lvl4",
-  "name": "cyber-incident-chronicle",
-  "url": "https://github.com/O6lvl4/cyber-incident-chronicle",
-  "lead": "企業・組織の公式発表に基づくサイバーインシデントの日本語タイムライン",
-  "heading": "Cyber Incident Chronicle",
-  "language": "JavaScript",
-  "languages": [
-   "JavaScript",
-   "TypeScript",
-   "CSS"
-  ],
-  "stars": 0,
-  "commits": 182,
-  "years": {
-   "2026": 182
-  },
-  "first": "2026-10-07",
-  "last": "2026-12-18",
-  "topics": [],
-  "plate": "code",
-  "sample": {
-   "lang": "sh",
-   "code": "pnpm install --frozen-lockfile\npnpm data:prepare    # 初回は固定公開ソースを取得・再生成し、ハッシュと全件分母を検証\npnpm dev\npnpm check           # データ検証、単体テスト、型チェック、production build\npnpm quality         # codopsyによる品質検査（codopsyの導入が必要）\npnpm exec playwright install --with-deps chromium webkit\npnpm preview --host 127.0.0.1 --port 4173\npnpm test:ui         # 別ターミナルで実行\npnpm perf            # Pixel 5相当のフリック性能予算"
   },
   "score": 8.6
  },
@@ -1378,12 +1378,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 133,
+  "commits": 134,
   "years": {
-   "2026": 133
+   "2026": 134
   },
   "first": "2026-09-07",
-  "last": "2026-12-18",
+  "last": "2026-12-19",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -1772,12 +1772,12 @@
    "Python"
   ],
   "stars": 0,
-  "commits": 83,
+  "commits": 85,
   "years": {
-   "2026": 83
+   "2026": 85
   },
   "first": "2026-09-14",
-  "last": "2026-12-18",
+  "last": "2026-12-19",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -1894,12 +1894,12 @@
    "Python"
   ],
   "stars": 0,
-  "commits": 44,
+  "commits": 46,
   "years": {
-   "2026": 44
+   "2026": 46
   },
   "first": "2026-09-06",
-  "last": "2026-12-10",
+  "last": "2026-12-20",
   "license": "NOASSERTION",
   "topics": [],
   "plate": "code",
@@ -1923,12 +1923,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 19,
+  "commits": 20,
   "years": {
-   "2026": 19
+   "2026": 20
   },
   "first": "2026-09-13",
-  "last": "2026-11-06",
+  "last": "2026-12-19",
   "topics": [],
   "plate": "code",
   "sample": {
@@ -3732,13 +3732,13 @@
    "Almide",
    "Shell"
   ],
-  "stars": 39,
-  "commits": 20661,
+  "stars": 41,
+  "commits": 20682,
   "years": {
-   "2026": 20661
+   "2026": 20682
   },
   "first": "2026-03-07",
-  "last": "2026-12-18",
+  "last": "2026-12-19",
   "tag": "v0.60.0-rc3",
   "release": {
    "tag": "v0.71.3",
@@ -3761,7 +3761,7 @@
    "lang": "almd",
    "code": "type Order = { item: String, qty: Int, price: Int }\n\nfn parse(line: String) -> Order? = match line |> string.trim |> string.split(\",\") {\n  [item, qty, price] => match (int.parse(qty), int.parse(price)) {\n    (ok(q), ok(p)) => some({ item: item, qty: q, price: p }),\n    _ => none,\n  },\n  _ => none,\n}\n\nfn main() -> Unit = {\n  let csv = \"\"\"\n    apple,3,120\n    pear,oops,90\n    plum,5,80\n    \"\"\"\n  let orders = csv |> string.lines |> list.filter_map(parse)\n  let total = orders |> list.fold(0, (sum, o) => sum + o.qty * o.price)\n  println(\"${list.len(orders)} orders, total ${total}\")\n}"
   },
-  "score": 210
+  "score": 220
  },
  {
   "full": "almide/porta",
@@ -3776,12 +3776,12 @@
    "Almide"
   ],
   "stars": 3,
-  "commits": 312,
+  "commits": 316,
   "years": {
-   "2026": 312
+   "2026": 316
   },
   "first": "2026-04-07",
-  "last": "2026-12-13",
+  "last": "2026-12-19",
   "tag": "v0.6.1",
   "release": {
    "tag": "v0.6.17",
@@ -3912,6 +3912,42 @@
   "score": 15.1
  },
  {
+  "full": "almide/almide-ui",
+  "owner": "almide",
+  "name": "almide-ui",
+  "url": "https://github.com/almide/almide-ui",
+  "site": "https://almide.github.io/almide-ui/",
+  "lead": "ceangal rebuilt for every platform: one Almide program on web, iOS, macOS, Android, Windows, Linux — and the Almide Playground on top",
+  "heading": "Almide UI",
+  "language": "Almide",
+  "languages": [
+   "Almide",
+   "Rust",
+   "JavaScript"
+  ],
+  "stars": 0,
+  "commits": 183,
+  "years": {
+   "2026": 183
+  },
+  "first": "2026-10-04",
+  "last": "2026-12-20",
+  "tag": "v0.2.0",
+  "release": {
+   "tag": "v0.2.0",
+   "url": "https://github.com/almide/almide-ui/releases/tag/v0.2.0",
+   "publishedAt": "2026-10-05T12:48:49Z"
+  },
+  "license": "MIT",
+  "topics": [],
+  "plate": "site",
+  "sample": {
+   "lang": "sh",
+   "code": "curl -fsSL https://raw.githubusercontent.com/almide/almide-ui/main/install.sh | sh\n#   Windows: irm https://raw.githubusercontent.com/almide/almide-ui/main/install.ps1 | iex\nalmdui new hello && cd hello\nalmdui dev                # http://localhost:8000, rebuilt and reloaded on save\nalmdui dev macos          # the desktop app, restarted on save\nalmdui run ios            # or android, web, linux, windows\nalmdui build android      # store packages: web macos ios android linux windows\nalmdui doctor             # what each platform needs on this machine"
+  },
+  "score": 12.7
+ },
+ {
   "full": "almide/docs",
   "owner": "almide",
   "name": "docs",
@@ -3958,12 +3994,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 655,
+  "commits": 656,
   "years": {
-   "2026": 655
+   "2026": 656
   },
   "first": "2026-04-12",
-  "last": "2026-12-18",
+  "last": "2026-12-19",
   "license": "MIT",
   "topics": [
    "almide",
@@ -4151,6 +4187,36 @@
   "score": 9.5
  },
  {
+  "full": "almide/wasmhost",
+  "owner": "almide",
+  "name": "wasmhost",
+  "url": "https://github.com/almide/wasmhost",
+  "lead": "Run WebAssembly from an Almide program: wasmtime, held to the same review records and evidence as any package",
+  "heading": "wasmhost",
+  "language": "Rust",
+  "languages": [
+   "Rust",
+   "Almide",
+   "Python"
+  ],
+  "stars": 0,
+  "commits": 24,
+  "years": {
+   "2026": 24
+  },
+  "first": "2026-12-16",
+  "last": "2026-12-20",
+  "tag": "v0.1.1",
+  "license": "NOASSERTION",
+  "topics": [],
+  "plate": "code",
+  "sample": {
+   "lang": "almide",
+   "code": "import wasmhost\n\neffect fn main() -> Unit = {\n  let wasm = fs.read_bytes(\"guest.wasm\")!\n  let data = wasmhost.preopen_read(\"./data\", \"/data\")!\n  let run = wasmhost.run(wasm, wasmhost.GuestCommand { args: [\"guest\"], dirs: [data], capture: 65536, timeout_ms: 5000 })!\n  match run.ended {\n    Exited(code) => println(\"exit ${int.to_string(code)}: ${bytes.to_string(run.stdout) ?? \"\"}\"),\n    PastDeadline => println(\"stopped at its deadline\"),\n    OutOfFuel => println(\"stopped: its fuel is used up\"),\n    Trapped(why) => println(\"trapped: ${why}\"),\n  }\n}"
+  },
+  "score": 9.5
+ },
+ {
   "full": "almide/yaml",
   "owner": "almide",
   "name": "yaml",
@@ -4298,6 +4364,35 @@
   "score": 9.2
  },
  {
+  "full": "almide/almide-web",
+  "owner": "almide",
+  "name": "almide-web",
+  "url": "https://github.com/almide/almide-web",
+  "lead": "Browser API bindings for Almide WASM (DOM, fetch, storage, timer, console)",
+  "heading": "almide-web",
+  "language": "JavaScript",
+  "languages": [
+   "JavaScript",
+   "Almide",
+   "Shell"
+  ],
+  "stars": 0,
+  "commits": 8,
+  "years": {
+   "2026": 8
+  },
+  "first": "2026-05-16",
+  "last": "2026-12-19",
+  "tag": "v0.1.1",
+  "topics": [],
+  "plate": "code",
+  "sample": {
+   "lang": "almide",
+   "code": "import almide-web.dom as dom\nimport almide-web.fetch as fetch\n\nlet url = dom.str(\"https://api.example.com/data\")\nlet req_id = fetch.get(url)"
+  },
+  "score": 9.2
+ },
+ {
   "full": "almide/base64",
   "owner": "almide",
   "name": "base64",
@@ -4326,6 +4421,28 @@
    "lang": "bash",
    "code": "almide add almide/base64\n```\n\n## Usage"
   },
+  "score": 9.2
+ },
+ {
+  "full": "almide/bigint",
+  "owner": "almide",
+  "name": "bigint",
+  "url": "https://github.com/almide/bigint",
+  "lead": "Arbitrary-precision unsigned integer arithmetic for Almide",
+  "language": "Almide",
+  "languages": [
+   "Almide"
+  ],
+  "stars": 0,
+  "commits": 9,
+  "years": {
+   "2026": 9
+  },
+  "first": "2026-05-21",
+  "last": "2026-12-19",
+  "tag": "v0.1.1",
+  "topics": [],
+  "plate": "code",
   "score": 9.2
  },
  {
@@ -4412,6 +4529,28 @@
   "score": 9.2
  },
  {
+  "full": "almide/rsa",
+  "owner": "almide",
+  "name": "rsa",
+  "url": "https://github.com/almide/rsa",
+  "lead": "RSA PKCS1v15 encryption with DER key parsing for Almide",
+  "language": "Almide",
+  "languages": [
+   "Almide"
+  ],
+  "stars": 0,
+  "commits": 9,
+  "years": {
+   "2026": 9
+  },
+  "first": "2026-05-21",
+  "last": "2026-12-19",
+  "tag": "v0.1.1",
+  "topics": [],
+  "plate": "code",
+  "score": 9.2
+ },
+ {
   "full": "almide/toml",
   "owner": "almide",
   "name": "toml",
@@ -4441,79 +4580,6 @@
    "code": "almide add almide/toml\n```\n\n## Usage\n\n```almide\nimport toml\n\n// Parse TOML text\nlet config = toml.parse(\"\"\"\n[server]\nhost = \"localhost\"\nport = 8080\ndebug = false\n\"\"\")!\n\n// Stringify Value to TOML\nlet text = toml.stringify(config)"
   },
   "score": 9.2
- },
- {
-  "full": "almide/almide-web",
-  "owner": "almide",
-  "name": "almide-web",
-  "url": "https://github.com/almide/almide-web",
-  "lead": "Browser API bindings for Almide WASM (DOM, fetch, storage, timer, console)",
-  "heading": "almide-web",
-  "language": "JavaScript",
-  "languages": [
-   "JavaScript",
-   "Almide",
-   "Shell"
-  ],
-  "stars": 0,
-  "commits": 7,
-  "years": {
-   "2026": 7
-  },
-  "first": "2026-05-16",
-  "last": "2026-12-13",
-  "tag": "v0.1.1",
-  "topics": [],
-  "plate": "code",
-  "sample": {
-   "lang": "almide",
-   "code": "import almide-web.dom as dom\nimport almide-web.fetch as fetch\n\nlet url = dom.str(\"https://api.example.com/data\")\nlet req_id = fetch.get(url)"
-  },
-  "score": 9.1
- },
- {
-  "full": "almide/bigint",
-  "owner": "almide",
-  "name": "bigint",
-  "url": "https://github.com/almide/bigint",
-  "lead": "Arbitrary-precision unsigned integer arithmetic for Almide",
-  "language": "Almide",
-  "languages": [
-   "Almide"
-  ],
-  "stars": 0,
-  "commits": 7,
-  "years": {
-   "2026": 7
-  },
-  "first": "2026-05-21",
-  "last": "2026-12-13",
-  "tag": "v0.1.1",
-  "topics": [],
-  "plate": "code",
-  "score": 9.1
- },
- {
-  "full": "almide/rsa",
-  "owner": "almide",
-  "name": "rsa",
-  "url": "https://github.com/almide/rsa",
-  "lead": "RSA PKCS1v15 encryption with DER key parsing for Almide",
-  "language": "Almide",
-  "languages": [
-   "Almide"
-  ],
-  "stars": 0,
-  "commits": 7,
-  "years": {
-   "2026": 7
-  },
-  "first": "2026-05-21",
-  "last": "2026-12-13",
-  "tag": "v0.1.1",
-  "topics": [],
-  "plate": "code",
-  "score": 9.1
  },
  {
   "full": "almide/sha1",
@@ -4557,12 +4623,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 3,
+  "commits": 5,
   "years": {
-   "2026": 3
+   "2026": 5
   },
   "first": "2026-12-10",
-  "last": "2026-12-10",
+  "last": "2026-12-20",
   "tag": "v0.1.0",
   "license": "NOASSERTION",
   "topics": [],
@@ -4651,19 +4717,19 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 87,
+  "commits": 88,
   "years": {
-   "2026": 87
+   "2026": 88
   },
   "first": "2026-11-10",
-  "last": "2026-12-18",
+  "last": "2026-12-19",
   "topics": [],
   "plate": "site",
   "sample": {
    "lang": "sh",
    "code": "npm ci\nnpm test\nnpx playwright install chromium\nnpm run verify"
   },
-  "score": 6.7
+  "score": 6.8
  },
  {
   "full": "almide/cloud-examples",
@@ -4695,35 +4761,6 @@
   "score": 5.4
  },
  {
-  "full": "almide/wasmhost",
-  "owner": "almide",
-  "name": "wasmhost",
-  "url": "https://github.com/almide/wasmhost",
-  "lead": "Run WebAssembly from an Almide program: wasmtime, held to the same review records and evidence as any package",
-  "heading": "wasmhost",
-  "language": "Rust",
-  "languages": [
-   "Rust",
-   "Almide",
-   "Python"
-  ],
-  "stars": 0,
-  "commits": 13,
-  "years": {
-   "2026": 13
-  },
-  "first": "2026-12-16",
-  "last": "2026-12-16",
-  "license": "NOASSERTION",
-  "topics": [],
-  "plate": "code",
-  "sample": {
-   "lang": "almide",
-   "code": "import wasmhost\n\neffect fn main() -> Unit = {\n  let wasm = fs.read_bytes(\"guest.wasm\")!\n  let data = wasmhost.preopen_read(\"./data\", \"/data\")!\n  let run = wasmhost.run(wasm, wasmhost.GuestCommand { args: [\"guest\"], dirs: [data], capture: 65536, timeout_ms: 5000 })!\n  match run.ended {\n    Exited(code) => println(\"exit ${int.to_string(code)}: ${bytes.to_string(run.stdout) ?? \"\"}\"),\n    PastDeadline => println(\"stopped at its deadline\"),\n    OutOfFuel => println(\"stopped: its fuel is used up\"),\n    Trapped(why) => println(\"trapped: ${why}\"),\n  }\n}"
-  },
-  "score": 5.3
- },
- {
   "full": "almide/almide-agents",
   "owner": "almide",
   "name": "almide-agents",
@@ -4747,6 +4784,32 @@
    "code": "# macOS / Linux\ncurl -fsSL https://raw.githubusercontent.com/almide/almide/main/tools/install.sh | sh"
   },
   "score": 5.2
+ },
+ {
+  "full": "almide/almide-ui-hello",
+  "owner": "almide",
+  "name": "almide-ui-hello",
+  "url": "https://github.com/almide/almide-ui-hello",
+  "lead": "The ceangal starter app, built for every platform from one Almide source",
+  "heading": "Ceangal Hello",
+  "language": "Almide",
+  "languages": [
+   "Almide"
+  ],
+  "stars": 0,
+  "commits": 3,
+  "years": {
+   "2026": 3
+  },
+  "first": "2026-10-05",
+  "last": "2026-10-05",
+  "topics": [],
+  "plate": "code",
+  "sample": {
+   "lang": "sh",
+   "code": "curl -fsSL https://raw.githubusercontent.com/almide-graphics/ceangal2/main/install.sh | sh\nceangal dev            # http://localhost:8000, rebuilt and reloaded on save\nceangal dev macos      # the desktop app, restarted on save (or linux / windows)\nceangal run ios        # or android\nceangal build android  # store packages: web macos ios android linux windows"
+  },
+  "score": 5.1
  },
  {
   "full": "almide/almide-js",
@@ -4775,41 +4838,6 @@
    "code": "# Install almide (once)\ncurl -fsSL https://almide.dev/install.sh | sh\n\n# Write a matrix library in Almide\ncat > mylib.almd <<'EOF'\npub fn axpy(a: Matrix, b: Matrix, ka: Float, kb: Float) -> Matrix =\n  matrix.add(matrix.scale(a, ka), matrix.scale(b, kb))\nEOF\n\n# One command to .wasm + ESM + .d.ts + .wit + package.json, wasm-opt'd\nalmide run src/main.almd -- --target wasm --outdir dist mylib.almd  # from almide-lander"
   },
   "score": 3
- },
- {
-  "full": "almide-graphics/ceangal2",
-  "owner": "almide-graphics",
-  "name": "ceangal2",
-  "url": "https://github.com/almide-graphics/ceangal2",
-  "lead": "ceangal rebuilt for every platform: one Almide program on web, iOS, macOS, Android, Windows, Linux — and the Almide Playground on top",
-  "heading": "ceangal2",
-  "language": "Almide",
-  "languages": [
-   "Almide",
-   "Rust",
-   "JavaScript"
-  ],
-  "stars": 0,
-  "commits": 155,
-  "years": {
-   "2026": 155
-  },
-  "first": "2026-10-04",
-  "last": "2026-11-08",
-  "tag": "v0.2.0",
-  "release": {
-   "tag": "v0.2.0",
-   "url": "https://github.com/almide-graphics/ceangal2/releases/tag/v0.2.0",
-   "publishedAt": "2026-10-05T12:48:49Z"
-  },
-  "license": "MIT",
-  "topics": [],
-  "plate": "code",
-  "sample": {
-   "lang": "",
-   "code": "cli/              the ceangal CLI: new, dev, build, run, doctor (docs/adr/0006, 0007)\napps/playground   the Almide Playground (editor, runner, user GUI programs)\napps/todo         the demo app\napps/demo         the M0 demo\nceangal/          UI framework: views, flex layout, events, text, widgets\n  native/         Rust host for native builds (window, input, IME, storage…)\nsnaidhm/          renderer: instanced SDF quads, glyph atlas, images\n  native/gpu.rs   wgpu implementation of the gpu namespace\nhosts/web/        JS host (WebGPU) — the same ABI for browsers\nabi/              generated ABI manifest (tools/gen_bindings.py)\ntools/            per-platform build and packaging scripts the CLI runs\nstore/            store listings, assets, checklists\ndocs/guide        the guide; docs/api, the generated API reference"
-  },
-  "score": 12.1
  },
  {
   "full": "almide-graphics/nendo",
@@ -5128,32 +5156,6 @@
    "code": "slabhra/\n  src/\n    tape.almd     reverse-mode autograd tape (flat, in-place O(1) append, depth-ordered backward)\n    ops.almd      ops + their vjp (gradients delegate to the same forward kernels)\n    optim.almd    SGD, Adam\n    nn.almd       layers / modules            (later)\n  examples/\n    mlp/          tiny MLP, verified against PyTorch\n    dlgn/         differentiable logic-gate networks (gate-count / depth Pareto)"
   },
   "score": 5.2
- },
- {
-  "full": "almide-graphics/ceangal-hello",
-  "owner": "almide-graphics",
-  "name": "ceangal-hello",
-  "url": "https://github.com/almide-graphics/ceangal-hello",
-  "lead": "The ceangal starter app, built for every platform from one Almide source",
-  "heading": "Ceangal Hello",
-  "language": "Almide",
-  "languages": [
-   "Almide"
-  ],
-  "stars": 0,
-  "commits": 3,
-  "years": {
-   "2026": 3
-  },
-  "first": "2026-10-05",
-  "last": "2026-10-05",
-  "topics": [],
-  "plate": "code",
-  "sample": {
-   "lang": "sh",
-   "code": "curl -fsSL https://raw.githubusercontent.com/almide-graphics/ceangal2/main/install.sh | sh\nceangal dev            # http://localhost:8000, rebuilt and reloaded on save\nceangal dev macos      # the desktop app, restarted on save (or linux / windows)\nceangal run ios        # or android\nceangal build android  # store packages: web macos ios android linux windows"
-  },
-  "score": 5.1
  },
  {
   "full": "almide-graphics/ceangal-native",
