@@ -5432,5 +5432,57 @@
     "限制时间、内存和燃料"
    ]
   }
+ },
+ "almide/almide-ui": {
+  "ja": {
+   "what": "単一のAlmideソースからWebとネイティブ向けアプリを作るUIフレームワーク",
+   "points": [
+    "WebGPUとwgpuによる描画",
+    "almdui buildで配布用にパッケージ化",
+    "Almide Playgroundを同梱"
+   ]
+  },
+  "en": {
+   "what": "A UI framework for building web and native apps from one Almide source.",
+   "points": [
+    "GPU rendering with WebGPU and wgpu",
+    "Platform packaging with almdui build",
+    "Includes the Almide Playground app"
+   ]
+  },
+  "zh": {
+   "what": "用同一份Almide源码构建网页和原生应用的界面框架",
+   "points": [
+    "WebGPU和wgpu渲染",
+    "almdui build打包",
+    "Playground示例"
+   ]
+  }
+ },
+ "almide/almide-ui-hello": {
+  "ja": {
+   "what": "単一のAlmideソースで作るCeangalのカウンター入門アプリ",
+   "points": [
+    "ボタンを押すたびにカウントを加算",
+    "Webとデスクトップ・モバイル向け",
+    "ceangal.tomlの設定例"
+   ]
+  },
+  "en": {
+   "what": "A Ceangal starter app that builds a counter from one Almide source.",
+   "points": [
+    "Count button increments the displayed value",
+    "Web, desktop and mobile build targets",
+    "Example app settings in ceangal.toml"
+   ]
+  },
+  "zh": {
+   "what": "用单份Almide源码编写的Ceangal计数器示例",
+   "points": [
+    "点击按钮增加计数",
+    "面向网页、桌面和移动端",
+    "ceangal.toml配置示例"
+   ]
+  }
  }
 }
