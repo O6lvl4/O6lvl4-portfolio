@@ -1219,12 +1219,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 183,
+  "commits": 184,
   "years": {
-   "2026": 183
+   "2026": 184
   },
   "first": "2026-10-07",
-  "last": "2026-12-19",
+  "last": "2026-12-20",
   "topics": [],
   "plate": "code",
   "sample": {
@@ -1378,12 +1378,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 134,
+  "commits": 135,
   "years": {
-   "2026": 134
+   "2026": 135
   },
   "first": "2026-09-07",
-  "last": "2026-12-19",
+  "last": "2026-12-20",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -1772,12 +1772,12 @@
    "Python"
   ],
   "stars": 0,
-  "commits": 85,
+  "commits": 86,
   "years": {
-   "2026": 85
+   "2026": 86
   },
   "first": "2026-09-14",
-  "last": "2026-12-19",
+  "last": "2026-12-20",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -3733,13 +3733,13 @@
    "Shell"
   ],
   "stars": 41,
-  "commits": 20682,
+  "commits": 20917,
   "years": {
-   "2026": 20682
+   "2026": 20917
   },
   "first": "2026-03-07",
-  "last": "2026-12-19",
-  "tag": "v0.60.0-rc3",
+  "last": "2026-12-20",
+  "tag": "v0.72.0-rc4",
   "release": {
    "tag": "v0.71.3",
    "url": "https://github.com/almide/almide/releases/tag/v0.71.3",
@@ -3822,12 +3822,12 @@
    "Python"
   ],
   "stars": 1,
-  "commits": 2021,
+  "commits": 2023,
   "years": {
-   "2026": 2021
+   "2026": 2023
   },
   "first": "2026-03-07",
-  "last": "2026-12-16",
+  "last": "2026-12-20",
   "tag": "v1.0.0",
   "release": {
    "tag": "v1.0.0",
@@ -3917,7 +3917,7 @@
   "name": "almide-ui",
   "url": "https://github.com/almide/almide-ui",
   "site": "https://almide.github.io/almide-ui/",
-  "lead": "ceangal rebuilt for every platform: one Almide program on web, iOS, macOS, Android, Windows, Linux — and the Almide Playground on top",
+  "lead": "Almide UI: one Almide program on web, iOS, macOS, Android, Windows and Linux — and the Almide Playground on top",
   "heading": "Almide UI",
   "language": "Almide",
   "languages": [
@@ -3926,9 +3926,9 @@
    "JavaScript"
   ],
   "stars": 0,
-  "commits": 183,
+  "commits": 194,
   "years": {
-   "2026": 183
+   "2026": 194
   },
   "first": "2026-10-04",
   "last": "2026-12-20",
@@ -3945,7 +3945,7 @@
    "lang": "sh",
    "code": "curl -fsSL https://raw.githubusercontent.com/almide/almide-ui/main/install.sh | sh\n#   Windows: irm https://raw.githubusercontent.com/almide/almide-ui/main/install.ps1 | iex\nalmdui new hello && cd hello\nalmdui dev                # http://localhost:8000, rebuilt and reloaded on save\nalmdui dev macos          # the desktop app, restarted on save\nalmdui run ios            # or android, web, linux, windows\nalmdui build android      # store packages: web macos ios android linux windows\nalmdui doctor             # what each platform needs on this machine"
   },
-  "score": 12.7
+  "score": 12.9
  },
  {
   "full": "almide/docs",
@@ -3994,12 +3994,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 656,
+  "commits": 663,
   "years": {
-   "2026": 656
+   "2026": 663
   },
   "first": "2026-04-12",
-  "last": "2026-12-19",
+  "last": "2026-12-21",
   "license": "MIT",
   "topics": [
    "almide",
@@ -4147,6 +4147,36 @@
   "score": 9.6
  },
  {
+  "full": "almide/wasmhost",
+  "owner": "almide",
+  "name": "wasmhost",
+  "url": "https://github.com/almide/wasmhost",
+  "lead": "Run WebAssembly from an Almide program: wasmtime, held to the same review records and evidence as any package",
+  "heading": "wasmhost",
+  "language": "Rust",
+  "languages": [
+   "Rust",
+   "Almide",
+   "Python"
+  ],
+  "stars": 0,
+  "commits": 30,
+  "years": {
+   "2026": 30
+  },
+  "first": "2026-12-16",
+  "last": "2026-12-21",
+  "tag": "v0.1.1",
+  "license": "NOASSERTION",
+  "topics": [],
+  "plate": "code",
+  "sample": {
+   "lang": "almide",
+   "code": "import wasmhost\n\neffect fn main() -> Unit = {\n  let wasm = fs.read_bytes(\"guest.wasm\")!\n  let data = wasmhost.preopen_read(\"./data\", \"/data\")!\n  let run = wasmhost.run(wasm, wasmhost.GuestCommand { args: [\"guest\"], dirs: [data], capture: 65536, timeout_ms: 5000 })!\n  match run.ended {\n    Exited(code) => println(\"exit ${int.to_string(code)}: ${bytes.to_string(run.stdout) ?? \"\"}\"),\n    PastDeadline => println(\"stopped at its deadline\"),\n    OutOfFuel => println(\"stopped: its fuel is used up\"),\n    Trapped(why) => println(\"trapped: ${why}\"),\n  }\n}"
+  },
+  "score": 9.6
+ },
+ {
   "full": "almide/tree-sitter-almide",
   "owner": "almide",
   "name": "tree-sitter-almide",
@@ -4183,36 +4213,6 @@
   "sample": {
    "lang": "",
    "code": "or < and < comparison (non-assoc) < |> (asymmetric) < ranges\n   < + - < * / % < ^ (right) < >> < unary < postfix (() [] . ! ? ?. ??)"
-  },
-  "score": 9.5
- },
- {
-  "full": "almide/wasmhost",
-  "owner": "almide",
-  "name": "wasmhost",
-  "url": "https://github.com/almide/wasmhost",
-  "lead": "Run WebAssembly from an Almide program: wasmtime, held to the same review records and evidence as any package",
-  "heading": "wasmhost",
-  "language": "Rust",
-  "languages": [
-   "Rust",
-   "Almide",
-   "Python"
-  ],
-  "stars": 0,
-  "commits": 24,
-  "years": {
-   "2026": 24
-  },
-  "first": "2026-12-16",
-  "last": "2026-12-20",
-  "tag": "v0.1.1",
-  "license": "NOASSERTION",
-  "topics": [],
-  "plate": "code",
-  "sample": {
-   "lang": "almide",
-   "code": "import wasmhost\n\neffect fn main() -> Unit = {\n  let wasm = fs.read_bytes(\"guest.wasm\")!\n  let data = wasmhost.preopen_read(\"./data\", \"/data\")!\n  let run = wasmhost.run(wasm, wasmhost.GuestCommand { args: [\"guest\"], dirs: [data], capture: 65536, timeout_ms: 5000 })!\n  match run.ended {\n    Exited(code) => println(\"exit ${int.to_string(code)}: ${bytes.to_string(run.stdout) ?? \"\"}\"),\n    PastDeadline => println(\"stopped at its deadline\"),\n    OutOfFuel => println(\"stopped: its fuel is used up\"),\n    Trapped(why) => println(\"trapped: ${why}\"),\n  }\n}"
   },
   "score": 9.5
  },
@@ -4377,12 +4377,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 8,
+  "commits": 10,
   "years": {
-   "2026": 8
+   "2026": 10
   },
   "first": "2026-05-16",
-  "last": "2026-12-19",
+  "last": "2026-12-20",
   "tag": "v0.1.1",
   "topics": [],
   "plate": "code",
@@ -4717,12 +4717,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 88,
+  "commits": 89,
   "years": {
-   "2026": 88
+   "2026": 89
   },
   "first": "2026-11-10",
-  "last": "2026-12-19",
+  "last": "2026-12-21",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -4790,24 +4790,24 @@
   "owner": "almide",
   "name": "almide-ui-hello",
   "url": "https://github.com/almide/almide-ui-hello",
-  "lead": "The ceangal starter app, built for every platform from one Almide source",
-  "heading": "Ceangal Hello",
+  "lead": "The Almide UI starter app, built for every platform from one Almide source",
+  "heading": "Almide UI Hello",
   "language": "Almide",
   "languages": [
    "Almide"
   ],
   "stars": 0,
-  "commits": 3,
+  "commits": 5,
   "years": {
-   "2026": 3
+   "2026": 5
   },
   "first": "2026-10-05",
-  "last": "2026-10-05",
+  "last": "2026-12-20",
   "topics": [],
   "plate": "code",
   "sample": {
    "lang": "sh",
-   "code": "curl -fsSL https://raw.githubusercontent.com/almide-graphics/ceangal2/main/install.sh | sh\nceangal dev            # http://localhost:8000, rebuilt and reloaded on save\nceangal dev macos      # the desktop app, restarted on save (or linux / windows)\nceangal run ios        # or android\nceangal build android  # store packages: web macos ios android linux windows"
+   "code": "curl -fsSL https://raw.githubusercontent.com/almide/almide-ui/main/install.sh | sh\nalmdui dev            # http://localhost:8000, rebuilt and reloaded on save\nalmdui dev macos      # the desktop app, restarted on save (or linux / windows)\nalmdui run ios        # or android\nalmdui build android  # store packages: web macos ios android linux windows\nalmdui test           # tests/*.test on the web build and the native build"
   },
   "score": 5.1
  },
