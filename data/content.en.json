@@ -218,7 +218,7 @@
    },
    {
     "key": "Last touched",
-    "value": "almide-dojo · Dec 2026"
+    "value": "cyber-incident-chronicle · Dec 2026"
    },
    {
     "key": "Written in Almide",
@@ -237,7 +237,7 @@
     "label": "Repositories"
    },
    {
-    "value": "29,364",
+    "value": "29,399",
     "label": "Commits"
    },
    {
@@ -364,12 +364,12 @@
   "orgCommits": [
    {
     "name": "almide",
-    "count": 25049,
+    "count": 25081,
     "of": 36
    },
    {
     "name": "O6lvl4",
-    "count": 3440,
+    "count": 3443,
     "of": 127
    },
    {
@@ -407,7 +407,7 @@
    },
    {
     "name": "2026",
-    "count": 29119
+    "count": 29154
    }
   ]
  },
@@ -423,7 +423,7 @@
      "label": "Repositories"
     },
     {
-     "value": "24,729",
+     "value": "24,761",
      "label": "Commits"
     },
     {
@@ -438,7 +438,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 24729
+     "count": 24761
     }
    ],
    "works": [
@@ -468,7 +468,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "20,917"
+       "value": "20,939"
       },
       {
        "label": "Started",
@@ -494,7 +494,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-20"
+      "date": "2026-12-21"
      }
     },
     {
@@ -728,7 +728,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "663"
+       "value": "664"
       },
       {
        "label": "Started",
@@ -829,6 +829,44 @@
     },
     {
      "image": "",
+     "id": "almide/wasmhost",
+     "title": "wasmhost",
+     "titleEn": "Runs WASI guests from Almide programs using Wasmtime.",
+     "date": "Dec 2026",
+     "format": "Rust",
+     "credit": "almide",
+     "url": "https://github.com/almide/wasmhost",
+     "tags": [
+      "Rust",
+      "Almide",
+      "Python"
+     ],
+     "stats": [
+      {
+       "label": "Commits",
+       "value": "36"
+      },
+      {
+       "label": "Started",
+       "value": "Dec 2026"
+      },
+      {
+       "label": "Tag",
+       "value": "v0.2.0"
+      }
+     ],
+     "links": [
+      {
+       "label": "Repository",
+       "href": "https://github.com/almide/wasmhost"
+      }
+     ],
+     "order": {
+      "date": "2026-12-21"
+     }
+    },
+    {
+     "image": "",
      "id": "almide/almide-grammar",
      "title": "almide-grammar",
      "titleEn": "Single source of truth for Almide syntax: keywords, operators, precedence and TextMate scopes.",
@@ -902,44 +940,6 @@
      ],
      "order": {
       "date": "2026-12-13"
-     }
-    },
-    {
-     "image": "",
-     "id": "almide/wasmhost",
-     "title": "wasmhost",
-     "titleEn": "Runs WASI guests from Almide programs using Wasmtime.",
-     "date": "Dec 2026",
-     "format": "Rust",
-     "credit": "almide",
-     "url": "https://github.com/almide/wasmhost",
-     "tags": [
-      "Rust",
-      "Almide",
-      "Python"
-     ],
-     "stats": [
-      {
-       "label": "Commits",
-       "value": "30"
-      },
-      {
-       "label": "Started",
-       "value": "Dec 2026"
-      },
-      {
-       "label": "Tag",
-       "value": "v0.1.1"
-      }
-     ],
-     "links": [
-      {
-       "label": "Repository",
-       "href": "https://github.com/almide/wasmhost"
-      }
-     ],
-     "order": {
-      "date": "2026-12-21"
      }
     },
     {
@@ -1257,7 +1257,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "89"
+       "value": "92"
       },
       {
        "label": "Started",
@@ -1310,35 +1310,6 @@
      ],
      "order": {
       "date": "2026-11-06"
-     }
-    },
-    {
-     "image": "",
-     "id": "almide/almide-agents",
-     "title": "almide-agents",
-     "titleEn": "Drop-in AGENTS.md and Claude Code skill that teach coding agents to write Almide correctly",
-     "date": "Sep 2026",
-     "credit": "almide",
-     "url": "https://github.com/almide/almide-agents",
-     "tags": [],
-     "stats": [
-      {
-       "label": "Commits",
-       "value": "8"
-      },
-      {
-       "label": "Started",
-       "value": "Jul 2026"
-      }
-     ],
-     "links": [
-      {
-       "label": "Repository",
-       "href": "https://github.com/almide/almide-agents"
-      }
-     ],
-     "order": {
-      "date": "2026-09-22"
      }
     },
     {
@@ -1404,6 +1375,35 @@
      ],
      "order": {
       "date": "2026-12-20"
+     }
+    },
+    {
+     "image": "",
+     "id": "almide/almide-agents",
+     "title": "almide-agents",
+     "titleEn": "Drop-in AGENTS.md and Claude Code skill that teach coding agents to write Almide correctly",
+     "date": "Sep 2026",
+     "credit": "almide",
+     "url": "https://github.com/almide/almide-agents",
+     "tags": [],
+     "stats": [
+      {
+       "label": "Commits",
+       "value": "8"
+      },
+      {
+       "label": "Started",
+       "value": "Jul 2026"
+      }
+     ],
+     "links": [
+      {
+       "label": "Repository",
+       "href": "https://github.com/almide/almide-agents"
+      }
+     ],
+     "order": {
+      "date": "2026-09-22"
      }
     },
     {
@@ -5157,7 +5157,7 @@
      "label": "Repositories"
     },
     {
-     "value": "282",
+     "value": "284",
      "label": "Commits"
     },
     {
@@ -5172,7 +5172,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 282
+     "count": 284
     }
    ],
    "works": [
@@ -5238,7 +5238,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "135"
+       "value": "136"
       },
       {
        "label": "Started",
@@ -5256,7 +5256,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-20"
+      "date": "2026-12-21"
      }
     },
     {
@@ -5276,7 +5276,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "86"
+       "value": "87"
       },
       {
        "label": "Started",
@@ -5294,7 +5294,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-20"
+      "date": "2026-12-21"
      }
     },
     {
@@ -6843,7 +6843,7 @@
      "label": "Repositories"
     },
     {
-     "value": "740",
+     "value": "741",
      "label": "Commits"
     },
     {
@@ -6874,7 +6874,7 @@
     },
     {
      "name": "2026",
-     "count": 591
+     "count": 592
     }
    ],
    "works": [
@@ -7104,7 +7104,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "184"
+       "value": "185"
       },
       {
        "label": "Started",
@@ -7118,7 +7118,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-20"
+      "date": "2026-12-21"
      }
     },
     {

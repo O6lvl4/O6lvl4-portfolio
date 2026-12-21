@@ -1219,12 +1219,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 184,
+  "commits": 185,
   "years": {
-   "2026": 184
+   "2026": 185
   },
   "first": "2026-10-07",
-  "last": "2026-12-20",
+  "last": "2026-12-21",
   "topics": [],
   "plate": "code",
   "sample": {
@@ -1378,12 +1378,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 135,
+  "commits": 136,
   "years": {
-   "2026": 135
+   "2026": 136
   },
   "first": "2026-09-07",
-  "last": "2026-12-20",
+  "last": "2026-12-21",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -1772,12 +1772,12 @@
    "Python"
   ],
   "stars": 0,
-  "commits": 86,
+  "commits": 87,
   "years": {
-   "2026": 86
+   "2026": 87
   },
   "first": "2026-09-14",
-  "last": "2026-12-20",
+  "last": "2026-12-21",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -3733,13 +3733,13 @@
    "Shell"
   ],
   "stars": 41,
-  "commits": 20917,
+  "commits": 20939,
   "years": {
-   "2026": 20917
+   "2026": 20939
   },
   "first": "2026-03-07",
-  "last": "2026-12-20",
-  "tag": "v0.72.0-rc4",
+  "last": "2026-12-21",
+  "tag": "v0.72.0-rc5",
   "release": {
    "tag": "v0.71.3",
    "url": "https://github.com/almide/almide/releases/tag/v0.71.3",
@@ -3994,9 +3994,9 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 663,
+  "commits": 664,
   "years": {
-   "2026": 663
+   "2026": 664
   },
   "first": "2026-04-12",
   "last": "2026-12-21",
@@ -4087,6 +4087,36 @@
   "score": 9.7
  },
  {
+  "full": "almide/wasmhost",
+  "owner": "almide",
+  "name": "wasmhost",
+  "url": "https://github.com/almide/wasmhost",
+  "lead": "Run WebAssembly from an Almide program: wasmtime, held to the same review records and evidence as any package",
+  "heading": "wasmhost",
+  "language": "Rust",
+  "languages": [
+   "Rust",
+   "Almide",
+   "Python"
+  ],
+  "stars": 0,
+  "commits": 36,
+  "years": {
+   "2026": 36
+  },
+  "first": "2026-12-16",
+  "last": "2026-12-21",
+  "tag": "v0.2.0",
+  "license": "NOASSERTION",
+  "topics": [],
+  "plate": "code",
+  "sample": {
+   "lang": "almide",
+   "code": "import wasmhost\n\neffect fn main() -> Unit = {\n  let wasm = fs.read_bytes(\"guest.wasm\")!\n  let data = wasmhost.preopen_read(\"./data\", \"/data\")!\n  let run = wasmhost.run(wasm, wasmhost.GuestCommand { args: [\"guest\"], dirs: [data], capture: 65536, timeout_ms: 5000 })!\n  match run.ended {\n    Exited(code) => println(\"exit ${int.to_string(code)}: ${bytes.to_string(run.stdout) ?? \"\"}\"),\n    PastDeadline => println(\"stopped at its deadline\"),\n    OutOfFuel => println(\"stopped: its fuel is used up\"),\n    Trapped(why) => println(\"trapped: ${why}\"),\n  }\n}"
+  },
+  "score": 9.7
+ },
+ {
   "full": "almide/almide-grammar",
   "owner": "almide",
   "name": "almide-grammar",
@@ -4143,36 +4173,6 @@
   "sample": {
    "lang": "",
    "code": "almide-bindgen          Native FFI (cdylib + byte-buffer, 21 languages)\nalmide-wasm-bindgen     WASM target (linear memory + __alloc, JS/TS surface)  ← this repo\nalmide-lander           CLI that orchestrates both"
-  },
-  "score": 9.6
- },
- {
-  "full": "almide/wasmhost",
-  "owner": "almide",
-  "name": "wasmhost",
-  "url": "https://github.com/almide/wasmhost",
-  "lead": "Run WebAssembly from an Almide program: wasmtime, held to the same review records and evidence as any package",
-  "heading": "wasmhost",
-  "language": "Rust",
-  "languages": [
-   "Rust",
-   "Almide",
-   "Python"
-  ],
-  "stars": 0,
-  "commits": 30,
-  "years": {
-   "2026": 30
-  },
-  "first": "2026-12-16",
-  "last": "2026-12-21",
-  "tag": "v0.1.1",
-  "license": "NOASSERTION",
-  "topics": [],
-  "plate": "code",
-  "sample": {
-   "lang": "almide",
-   "code": "import wasmhost\n\neffect fn main() -> Unit = {\n  let wasm = fs.read_bytes(\"guest.wasm\")!\n  let data = wasmhost.preopen_read(\"./data\", \"/data\")!\n  let run = wasmhost.run(wasm, wasmhost.GuestCommand { args: [\"guest\"], dirs: [data], capture: 65536, timeout_ms: 5000 })!\n  match run.ended {\n    Exited(code) => println(\"exit ${int.to_string(code)}: ${bytes.to_string(run.stdout) ?? \"\"}\"),\n    PastDeadline => println(\"stopped at its deadline\"),\n    OutOfFuel => println(\"stopped: its fuel is used up\"),\n    Trapped(why) => println(\"trapped: ${why}\"),\n  }\n}"
   },
   "score": 9.6
  },
@@ -4717,9 +4717,9 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 89,
+  "commits": 92,
   "years": {
-   "2026": 89
+   "2026": 92
   },
   "first": "2026-11-10",
   "last": "2026-12-21",
@@ -4761,31 +4761,6 @@
   "score": 5.4
  },
  {
-  "full": "almide/almide-agents",
-  "owner": "almide",
-  "name": "almide-agents",
-  "url": "https://github.com/almide/almide-agents",
-  "lead": "Drop-in AGENTS.md + Claude Code skill teaching any coding agent to write Almide correctly",
-  "heading": "almide-agents",
-  "language": "",
-  "languages": [],
-  "stars": 0,
-  "commits": 8,
-  "years": {
-   "2026": 8
-  },
-  "first": "2026-07-24",
-  "last": "2026-09-22",
-  "license": "NOASSERTION",
-  "topics": [],
-  "plate": "code",
-  "sample": {
-   "lang": "bash",
-   "code": "# macOS / Linux\ncurl -fsSL https://raw.githubusercontent.com/almide/almide/main/tools/install.sh | sh"
-  },
-  "score": 5.2
- },
- {
   "full": "almide/almide-ui-hello",
   "owner": "almide",
   "name": "almide-ui-hello",
@@ -4810,6 +4785,31 @@
    "code": "curl -fsSL https://raw.githubusercontent.com/almide/almide-ui/main/install.sh | sh\nalmdui dev            # http://localhost:8000, rebuilt and reloaded on save\nalmdui dev macos      # the desktop app, restarted on save (or linux / windows)\nalmdui run ios        # or android\nalmdui build android  # store packages: web macos ios android linux windows\nalmdui test           # tests/*.test on the web build and the native build"
   },
   "score": 5.1
+ },
+ {
+  "full": "almide/almide-agents",
+  "owner": "almide",
+  "name": "almide-agents",
+  "url": "https://github.com/almide/almide-agents",
+  "lead": "Drop-in AGENTS.md + Claude Code skill teaching any coding agent to write Almide correctly",
+  "heading": "almide-agents",
+  "language": "",
+  "languages": [],
+  "stars": 0,
+  "commits": 8,
+  "years": {
+   "2026": 8
+  },
+  "first": "2026-07-24",
+  "last": "2026-09-22",
+  "license": "NOASSERTION",
+  "topics": [],
+  "plate": "code",
+  "sample": {
+   "lang": "bash",
+   "code": "# macOS / Linux\ncurl -fsSL https://raw.githubusercontent.com/almide/almide/main/tools/install.sh | sh"
+  },
+  "score": 3.2
  },
  {
   "full": "almide/almide-js",

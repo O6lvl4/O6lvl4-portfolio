@@ -218,7 +218,7 @@
    },
    {
     "key": "直近の更新",
-    "value": "almide-dojo · 2026年12月"
+    "value": "cyber-incident-chronicle · 2026年12月"
    },
    {
     "key": "Almide で書いた割合",
@@ -237,7 +237,7 @@
     "label": "公開リポジトリ"
    },
    {
-    "value": "29,364",
+    "value": "29,399",
     "label": "コミット"
    },
    {
@@ -364,12 +364,12 @@
   "orgCommits": [
    {
     "name": "almide",
-    "count": 25049,
+    "count": 25081,
     "of": 36
    },
    {
     "name": "O6lvl4",
-    "count": 3440,
+    "count": 3443,
     "of": 127
    },
    {
@@ -407,7 +407,7 @@
    },
    {
     "name": "2026",
-    "count": 29119
+    "count": 29154
    }
   ]
  },
@@ -423,7 +423,7 @@
      "label": "公開リポジトリ"
     },
     {
-     "value": "24,729",
+     "value": "24,761",
      "label": "コミット"
     },
     {
@@ -438,7 +438,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 24729
+     "count": 24761
     }
    ],
    "works": [
@@ -468,7 +468,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "20,917"
+       "value": "20,939"
       },
       {
        "label": "初回",
@@ -494,7 +494,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-20"
+      "date": "2026-12-21"
      }
     },
     {
@@ -728,7 +728,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "663"
+       "value": "664"
       },
       {
        "label": "初回",
@@ -829,6 +829,44 @@
     },
     {
      "image": "",
+     "id": "almide/wasmhost",
+     "title": "wasmhost",
+     "titleEn": "AlmideプログラムからWASIゲストを実行するライブラリ",
+     "date": "2026年12月",
+     "format": "Rust",
+     "credit": "almide",
+     "url": "https://github.com/almide/wasmhost",
+     "tags": [
+      "Rust",
+      "Almide",
+      "Python"
+     ],
+     "stats": [
+      {
+       "label": "コミット",
+       "value": "36"
+      },
+      {
+       "label": "初回",
+       "value": "2026年12月"
+      },
+      {
+       "label": "タグ",
+       "value": "v0.2.0"
+      }
+     ],
+     "links": [
+      {
+       "label": "リポジトリ",
+       "href": "https://github.com/almide/wasmhost"
+      }
+     ],
+     "order": {
+      "date": "2026-12-21"
+     }
+    },
+    {
+     "image": "",
      "id": "almide/almide-grammar",
      "title": "almide-grammar",
      "titleEn": "Almide構文の定義を一元管理する、キーワード・演算子・優先順位のモジュール",
@@ -902,44 +940,6 @@
      ],
      "order": {
       "date": "2026-12-13"
-     }
-    },
-    {
-     "image": "",
-     "id": "almide/wasmhost",
-     "title": "wasmhost",
-     "titleEn": "AlmideプログラムからWASIゲストを実行するライブラリ",
-     "date": "2026年12月",
-     "format": "Rust",
-     "credit": "almide",
-     "url": "https://github.com/almide/wasmhost",
-     "tags": [
-      "Rust",
-      "Almide",
-      "Python"
-     ],
-     "stats": [
-      {
-       "label": "コミット",
-       "value": "30"
-      },
-      {
-       "label": "初回",
-       "value": "2026年12月"
-      },
-      {
-       "label": "タグ",
-       "value": "v0.1.1"
-      }
-     ],
-     "links": [
-      {
-       "label": "リポジトリ",
-       "href": "https://github.com/almide/wasmhost"
-      }
-     ],
-     "order": {
-      "date": "2026-12-21"
      }
     },
     {
@@ -1257,7 +1257,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "89"
+       "value": "92"
       },
       {
        "label": "初回",
@@ -1310,35 +1310,6 @@
      ],
      "order": {
       "date": "2026-11-06"
-     }
-    },
-    {
-     "image": "",
-     "id": "almide/almide-agents",
-     "title": "almide-agents",
-     "titleEn": "AIエージェントにAlmideを正しく書かせる、AGENTS.mdとClaude Codeスキルの参照パッケージ",
-     "date": "2026年9月",
-     "credit": "almide",
-     "url": "https://github.com/almide/almide-agents",
-     "tags": [],
-     "stats": [
-      {
-       "label": "コミット",
-       "value": "8"
-      },
-      {
-       "label": "初回",
-       "value": "2026年7月"
-      }
-     ],
-     "links": [
-      {
-       "label": "リポジトリ",
-       "href": "https://github.com/almide/almide-agents"
-      }
-     ],
-     "order": {
-      "date": "2026-09-22"
      }
     },
     {
@@ -1404,6 +1375,35 @@
      ],
      "order": {
       "date": "2026-12-20"
+     }
+    },
+    {
+     "image": "",
+     "id": "almide/almide-agents",
+     "title": "almide-agents",
+     "titleEn": "AIエージェントにAlmideを正しく書かせる、AGENTS.mdとClaude Codeスキルの参照パッケージ",
+     "date": "2026年9月",
+     "credit": "almide",
+     "url": "https://github.com/almide/almide-agents",
+     "tags": [],
+     "stats": [
+      {
+       "label": "コミット",
+       "value": "8"
+      },
+      {
+       "label": "初回",
+       "value": "2026年7月"
+      }
+     ],
+     "links": [
+      {
+       "label": "リポジトリ",
+       "href": "https://github.com/almide/almide-agents"
+      }
+     ],
+     "order": {
+      "date": "2026-09-22"
      }
     },
     {
@@ -5157,7 +5157,7 @@
      "label": "公開リポジトリ"
     },
     {
-     "value": "282",
+     "value": "284",
      "label": "コミット"
     },
     {
@@ -5172,7 +5172,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 282
+     "count": 284
     }
    ],
    "works": [
@@ -5238,7 +5238,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "135"
+       "value": "136"
       },
       {
        "label": "初回",
@@ -5256,7 +5256,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-20"
+      "date": "2026-12-21"
      }
     },
     {
@@ -5276,7 +5276,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "86"
+       "value": "87"
       },
       {
        "label": "初回",
@@ -5294,7 +5294,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-20"
+      "date": "2026-12-21"
      }
     },
     {
@@ -6843,7 +6843,7 @@
      "label": "公開リポジトリ"
     },
     {
-     "value": "740",
+     "value": "741",
      "label": "コミット"
     },
     {
@@ -6874,7 +6874,7 @@
     },
     {
      "name": "2026",
-     "count": 591
+     "count": 592
     }
    ],
    "works": [
@@ -7104,7 +7104,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "184"
+       "value": "185"
       },
       {
        "label": "初回",
@@ -7118,7 +7118,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-20"
+      "date": "2026-12-21"
      }
     },
     {
