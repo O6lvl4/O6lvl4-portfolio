@@ -1219,12 +1219,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 185,
+  "commits": 186,
   "years": {
-   "2026": 185
+   "2026": 186
   },
   "first": "2026-10-07",
-  "last": "2026-12-21",
+  "last": "2026-12-22",
   "topics": [],
   "plate": "code",
   "sample": {
@@ -1378,12 +1378,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 136,
+  "commits": 137,
   "years": {
-   "2026": 136
+   "2026": 137
   },
   "first": "2026-09-07",
-  "last": "2026-12-21",
+  "last": "2026-12-22",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -1772,19 +1772,19 @@
    "Python"
   ],
   "stars": 0,
-  "commits": 87,
+  "commits": 88,
   "years": {
-   "2026": 87
+   "2026": 88
   },
   "first": "2026-09-14",
-  "last": "2026-12-21",
+  "last": "2026-12-22",
   "topics": [],
   "plate": "site",
   "sample": {
    "lang": "",
    "code": "z(表, モデル) ≒ b(表) + s(表) × a(モデル)\n```\n\n`z` は表ごとに標準化した実測値(高いほど良い向きに揃えたもの)、`a` がモデルの実力、`s` はその表が実力差をどれだけ広げて見せるか、`b` はその表の水準です。`a` と `(b, s)` を交互に最小二乗で解き、`a` を平均50・標準偏差10に直したものが「戦闘力」です。分野ごとにも同じ当てはめをします。\n\n- 実測が3モデルに満たない表と、全員が同じ値の表は、順位を語らないので使いません。\n- 実測の少ないモデルは、説明できなかった残差の大きさに応じて真ん中へ寄せます(縮約)。1回の結果だけで上位に来ない代わりに、誤差が大きく出ます。\n- 空きセルの推定値は、その分野の当てはめをその表の目盛りに戻し、そのボードが実際に見た範囲に収めたものです。\n- **これは推定であって実測ではありません。** ページでは書式を分け、データでも `fit` として実測の表とは別に置いています。`data/tables/` に推定値が混ざることはありません。\n\n## データ"
   },
-  "score": 6.7
+  "score": 6.8
  },
  {
   "full": "O6lvl4/llmine",
@@ -3733,12 +3733,12 @@
    "Shell"
   ],
   "stars": 41,
-  "commits": 20939,
+  "commits": 20972,
   "years": {
-   "2026": 20939
+   "2026": 20972
   },
   "first": "2026-03-07",
-  "last": "2026-12-21",
+  "last": "2026-12-22",
   "tag": "v0.72.0-rc5",
   "release": {
    "tag": "v0.71.3",
@@ -3822,12 +3822,12 @@
    "Python"
   ],
   "stars": 1,
-  "commits": 2023,
+  "commits": 2025,
   "years": {
-   "2026": 2023
+   "2026": 2025
   },
   "first": "2026-03-07",
-  "last": "2026-12-20",
+  "last": "2026-12-22",
   "tag": "v1.0.0",
   "release": {
    "tag": "v1.0.0",
@@ -3994,12 +3994,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 664,
+  "commits": 665,
   "years": {
-   "2026": 664
+   "2026": 665
   },
   "first": "2026-04-12",
-  "last": "2026-12-21",
+  "last": "2026-12-22",
   "license": "MIT",
   "topics": [
    "almide",
@@ -4048,6 +4048,36 @@
   "score": 10.4
  },
  {
+  "full": "almide/wasmhost",
+  "owner": "almide",
+  "name": "wasmhost",
+  "url": "https://github.com/almide/wasmhost",
+  "lead": "Run WebAssembly from an Almide program: wasmtime, held to the same review records and evidence as any package",
+  "heading": "wasmhost",
+  "language": "Rust",
+  "languages": [
+   "Rust",
+   "Almide",
+   "Python"
+  ],
+  "stars": 0,
+  "commits": 40,
+  "years": {
+   "2026": 40
+  },
+  "first": "2026-12-16",
+  "last": "2026-12-22",
+  "tag": "v0.2.0",
+  "license": "NOASSERTION",
+  "topics": [],
+  "plate": "code",
+  "sample": {
+   "lang": "almide",
+   "code": "import wasmhost\n\neffect fn main() -> Unit = {\n  let wasm = fs.read_bytes(\"guest.wasm\")!\n  let data = wasmhost.preopen_read(\"./data\", \"/data\")!\n  let run = wasmhost.run(wasm, wasmhost.GuestCommand { args: [\"guest\"], dirs: [data], capture: 65536, timeout_ms: 5000 })!\n  match run.ended {\n    Exited(code) => println(\"exit ${int.to_string(code)}: ${bytes.to_string(run.stdout) ?? \"\"}\"),\n    PastDeadline => println(\"stopped at its deadline\"),\n    OutOfFuel => println(\"stopped: its fuel is used up\"),\n    Trapped(why) => println(\"trapped: ${why}\"),\n  }\n}"
+  },
+  "score": 9.8
+ },
+ {
   "full": "almide/vscode-almide",
   "owner": "almide",
   "name": "vscode-almide",
@@ -4083,36 +4113,6 @@
   "sample": {
    "lang": "bash",
    "code": "cd vscode\nnpx vsce package\ncode --install-extension almide-lang-*.vsix"
-  },
-  "score": 9.7
- },
- {
-  "full": "almide/wasmhost",
-  "owner": "almide",
-  "name": "wasmhost",
-  "url": "https://github.com/almide/wasmhost",
-  "lead": "Run WebAssembly from an Almide program: wasmtime, held to the same review records and evidence as any package",
-  "heading": "wasmhost",
-  "language": "Rust",
-  "languages": [
-   "Rust",
-   "Almide",
-   "Python"
-  ],
-  "stars": 0,
-  "commits": 36,
-  "years": {
-   "2026": 36
-  },
-  "first": "2026-12-16",
-  "last": "2026-12-21",
-  "tag": "v0.2.0",
-  "license": "NOASSERTION",
-  "topics": [],
-  "plate": "code",
-  "sample": {
-   "lang": "almide",
-   "code": "import wasmhost\n\neffect fn main() -> Unit = {\n  let wasm = fs.read_bytes(\"guest.wasm\")!\n  let data = wasmhost.preopen_read(\"./data\", \"/data\")!\n  let run = wasmhost.run(wasm, wasmhost.GuestCommand { args: [\"guest\"], dirs: [data], capture: 65536, timeout_ms: 5000 })!\n  match run.ended {\n    Exited(code) => println(\"exit ${int.to_string(code)}: ${bytes.to_string(run.stdout) ?? \"\"}\"),\n    PastDeadline => println(\"stopped at its deadline\"),\n    OutOfFuel => println(\"stopped: its fuel is used up\"),\n    Trapped(why) => println(\"trapped: ${why}\"),\n  }\n}"
   },
   "score": 9.7
  },
@@ -4717,19 +4717,19 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 92,
+  "commits": 94,
   "years": {
-   "2026": 92
+   "2026": 94
   },
   "first": "2026-11-10",
-  "last": "2026-12-21",
+  "last": "2026-12-22",
   "topics": [],
   "plate": "site",
   "sample": {
    "lang": "sh",
    "code": "npm ci\nnpm test\nnpx playwright install chromium\nnpm run verify"
   },
-  "score": 6.8
+  "score": 6.9
  },
  {
   "full": "almide/cloud-examples",
