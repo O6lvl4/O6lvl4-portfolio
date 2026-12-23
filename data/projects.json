@@ -1219,12 +1219,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 186,
+  "commits": 187,
   "years": {
-   "2026": 186
+   "2026": 187
   },
   "first": "2026-10-07",
-  "last": "2026-12-22",
+  "last": "2026-12-23",
   "topics": [],
   "plate": "code",
   "sample": {
@@ -1378,19 +1378,19 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 137,
+  "commits": 138,
   "years": {
-   "2026": 137
+   "2026": 138
   },
   "first": "2026-09-07",
-  "last": "2026-12-22",
+  "last": "2026-12-23",
   "topics": [],
   "plate": "site",
   "sample": {
    "lang": "ts",
    "code": "// src/data/events/2024/si.ts\n{\n  id: 'si-11', threadId: 'si', date: '2024-02-24', weight: 2,\n  title: 'TSMC熊本 JASM第1工場 開所式',\n  body: '…',\n  source: 'TSMC プレスリリース',\n  sourceUrl: 'https://pr.tsmc.com/...',\n  sourceTier: 'primary',\n}"
   },
-  "score": 7.7
+  "score": 7.8
  },
  {
   "full": "O6lvl4/gv",
@@ -1772,12 +1772,12 @@
    "Python"
   ],
   "stars": 0,
-  "commits": 88,
+  "commits": 89,
   "years": {
-   "2026": 88
+   "2026": 89
   },
   "first": "2026-09-14",
-  "last": "2026-12-22",
+  "last": "2026-12-23",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -3733,13 +3733,13 @@
    "Shell"
   ],
   "stars": 41,
-  "commits": 20972,
+  "commits": 21044,
   "years": {
-   "2026": 20972
+   "2026": 21044
   },
   "first": "2026-03-07",
-  "last": "2026-12-22",
-  "tag": "v0.72.0-rc5",
+  "last": "2026-12-23",
+  "tag": "v0.72.0-rc6",
   "release": {
    "tag": "v0.71.3",
    "url": "https://github.com/almide/almide/releases/tag/v0.71.3",
@@ -3822,12 +3822,12 @@
    "Python"
   ],
   "stars": 1,
-  "commits": 2025,
+  "commits": 2026,
   "years": {
-   "2026": 2025
+   "2026": 2026
   },
   "first": "2026-03-07",
-  "last": "2026-12-22",
+  "last": "2026-12-23",
   "tag": "v1.0.0",
   "release": {
    "tag": "v1.0.0",
@@ -3994,12 +3994,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 665,
+  "commits": 666,
   "years": {
-   "2026": 665
+   "2026": 666
   },
   "first": "2026-04-12",
-  "last": "2026-12-22",
+  "last": "2026-12-23",
   "license": "MIT",
   "topics": [
    "almide",
@@ -4061,13 +4061,13 @@
    "Python"
   ],
   "stars": 0,
-  "commits": 40,
+  "commits": 42,
   "years": {
-   "2026": 40
+   "2026": 42
   },
   "first": "2026-12-16",
-  "last": "2026-12-22",
-  "tag": "v0.2.0",
+  "last": "2026-12-23",
+  "tag": "v0.3.0",
   "license": "NOASSERTION",
   "topics": [],
   "plate": "code",
@@ -4717,12 +4717,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 94,
+  "commits": 95,
   "years": {
-   "2026": 94
+   "2026": 95
   },
   "first": "2026-11-10",
-  "last": "2026-12-22",
+  "last": "2026-12-23",
   "topics": [],
   "plate": "site",
   "sample": {
