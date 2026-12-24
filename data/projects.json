@@ -84,12 +84,12 @@
    "Lean"
   ],
   "stars": 1,
-  "commits": 50,
+  "commits": 51,
   "years": {
-   "2026": 50
+   "2026": 51
   },
   "first": "2026-03-10",
-  "last": "2026-09-26",
+  "last": "2026-12-24",
   "tag": "v2.3.1",
   "release": {
    "tag": "v2.3.1",
@@ -403,12 +403,12 @@
    "Python"
   ],
   "stars": 0,
-  "commits": 146,
+  "commits": 147,
   "years": {
-   "2026": 146
+   "2026": 147
   },
   "first": "2026-09-12",
-  "last": "2026-12-10",
+  "last": "2026-12-24",
   "tag": "v0.5.0",
   "license": "NOASSERTION",
   "topics": [],
@@ -554,12 +554,12 @@
    "Python"
   ],
   "stars": 0,
-  "commits": 109,
+  "commits": 110,
   "years": {
-   "2026": 109
+   "2026": 110
   },
   "first": "2026-09-08",
-  "last": "2026-12-20",
+  "last": "2026-12-24",
   "tag": "v0.3.0",
   "license": "NOASSERTION",
   "topics": [],
@@ -1219,19 +1219,19 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 187,
+  "commits": 188,
   "years": {
-   "2026": 187
+   "2026": 188
   },
   "first": "2026-10-07",
-  "last": "2026-12-23",
+  "last": "2026-12-24",
   "topics": [],
   "plate": "code",
   "sample": {
    "lang": "sh",
    "code": "pnpm install --frozen-lockfile\npnpm data:prepare    # 初回は固定公開ソースを取得・再生成し、ハッシュと全件分母を検証\npnpm dev\npnpm check           # データ検証、単体テスト、型チェック、production build\npnpm quality         # codopsyによる品質検査（codopsyの導入が必要）\npnpm exec playwright install --with-deps chromium webkit\npnpm preview --host 127.0.0.1 --port 4173\npnpm test:ui         # 別ターミナルで実行\npnpm perf            # Pixel 5相当のフリック性能予算"
   },
-  "score": 8.7
+  "score": 8.8
  },
  {
   "full": "O6lvl4/archgopher",
@@ -1378,12 +1378,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 138,
+  "commits": 139,
   "years": {
-   "2026": 138
+   "2026": 139
   },
   "first": "2026-09-07",
-  "last": "2026-12-23",
+  "last": "2026-12-24",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -1772,12 +1772,12 @@
    "Python"
   ],
   "stars": 0,
-  "commits": 89,
+  "commits": 90,
   "years": {
-   "2026": 89
+   "2026": 90
   },
   "first": "2026-09-14",
-  "last": "2026-12-23",
+  "last": "2026-12-24",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -3775,13 +3775,13 @@
    "Python",
    "Almide"
   ],
-  "stars": 3,
-  "commits": 316,
+  "stars": 5,
+  "commits": 317,
   "years": {
-   "2026": 316
+   "2026": 317
   },
   "first": "2026-04-07",
-  "last": "2026-12-19",
+  "last": "2026-12-24",
   "tag": "v0.6.1",
   "release": {
    "tag": "v0.6.17",
@@ -3806,7 +3806,7 @@
    "lang": "text",
    "code": "$ porta run sh -v ./work --no-net -- -c 'echo ok > out.txt; cat ~/.ssh/id_ed25519; echo x > ~/elsewhere.txt; curl https://example.com'\ncat: /Users/me/.ssh/id_ed25519: Operation not permitted\nsh: /Users/me/elsewhere.txt: Operation not permitted\ncurl: (6) Could not resolve host: example.com\n[porta] the sandbox refused this run 3 times; what each would have needed:\n  file-read-data /Users/me/.ssh/id_ed25519\n    → closed by the preset or --deny-read; no mount reopens it\n  file-write-create /Users/me/elsewhere.txt\n    → -v /Users/me\n  …"
   },
-  "score": 30
+  "score": 40
  },
  {
   "full": "almide/als",
@@ -3994,12 +3994,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 666,
+  "commits": 667,
   "years": {
-   "2026": 666
+   "2026": 667
   },
   "first": "2026-04-12",
-  "last": "2026-12-23",
+  "last": "2026-12-24",
   "license": "MIT",
   "topics": [
    "almide",
@@ -4683,12 +4683,12 @@
    "HTML"
   ],
   "stars": 0,
-  "commits": 189,
+  "commits": 191,
   "years": {
-   "2026": 189
+   "2026": 191
   },
   "first": "2026-03-08",
-  "last": "2026-12-11",
+  "last": "2026-12-24",
   "topics": [
    "almide",
    "playground",
@@ -4717,12 +4717,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 95,
+  "commits": 97,
   "years": {
-   "2026": 95
+   "2026": 97
   },
   "first": "2026-11-10",
-  "last": "2026-12-23",
+  "last": "2026-12-24",
   "topics": [],
   "plate": "site",
   "sample": {
