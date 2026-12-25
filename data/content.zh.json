@@ -12,7 +12,7 @@
   "name": "O6lvl4",
   "realName": "本寺广海",
   "nameEn": "PUBLIC WORK",
-  "life": "201 repos",
+  "life": "202 repos",
   "avatar": "assets/avatar.png",
   "role": "从语言开始，构建开发工具。",
   "ogham": {
@@ -105,9 +105,9 @@
   "first": true
  },
  "home": {
-  "kicker": "公开仓库 201 个",
+  "kicker": "公开仓库 202 个",
   "lead": "我开发Almide，以及供开发者和编程智能体使用的工具。",
-  "note": "这一页并列了 201 个公开仓库。每个图版都取自项目本身：作者设置的预览图、站点的画面、命令的输出，或 README 的摘要。",
+  "note": "这一页并列了 202 个公开仓库。每个图版都取自项目本身：作者设置的预览图、站点的画面、命令的输出，或 README 的摘要。",
   "description": "需要的工具，我从语言开始造。设计静态类型语言 Almide，并在它之上构建读代码的工具、智能体的运行环境和 LLM 的底层设施。"
  },
  "landing": {
@@ -120,7 +120,7 @@
     "heading": "常写的语言",
     "items": [
      "Almide（109）",
-     "Python（42）",
+     "Python（43）",
      "Shell（37）",
      "TypeScript（34）",
      "JavaScript（34）"
@@ -142,8 +142,8 @@
   "timeline": [
    {
     "period": "2026年",
-    "title": "开始了 168 个",
-    "lead": "almide、porta、als、sprid 等 164 个",
+    "title": "开始了 169 个",
+    "lead": "almide、porta、als、sprid 等 165 个",
     "tags": [
      "Rust",
      "Almide"
@@ -218,7 +218,7 @@
    },
    {
     "key": "最近更新",
-    "value": "codopsy · 2026年12月"
+    "value": "almide · 2026年12月"
    },
    {
     "key": "用 Almide 写的比例",
@@ -233,11 +233,11 @@
   ],
   "figures": [
    {
-    "value": "201",
+    "value": "202",
     "label": "公开仓库"
    },
    {
-    "value": "29,536",
+    "value": "29,552",
     "label": "提交"
    },
    {
@@ -277,7 +277,7 @@
    },
    {
     "name": "Python",
-    "count": 8,
+    "count": 9,
     "color": "#3572a5"
    },
    {
@@ -342,7 +342,7 @@
   "orgs": [
    {
     "name": "O6lvl4",
-    "count": 127
+    "count": 128
    },
    {
     "name": "almide",
@@ -364,13 +364,13 @@
   "orgCommits": [
    {
     "name": "almide",
-    "count": 25206,
+    "count": 25218,
     "of": 36
    },
    {
     "name": "O6lvl4",
-    "count": 3455,
-    "of": 127
+    "count": 3459,
+    "of": 128
    },
    {
     "name": "almide-graphics",
@@ -407,7 +407,7 @@
    },
    {
     "name": "2026",
-    "count": 29291
+    "count": 29307
    }
   ]
  },
@@ -423,7 +423,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "24,885",
+     "value": "24,897",
      "label": "提交"
     },
     {
@@ -438,7 +438,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 24885
+     "count": 24897
     }
    ],
    "works": [
@@ -468,7 +468,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "21,044"
+       "value": "21,052"
       },
       {
        "label": "首次",
@@ -494,7 +494,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-23"
+      "date": "2026-12-26"
      }
     },
     {
@@ -728,7 +728,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "667"
+       "value": "668"
       },
       {
        "label": "首次",
@@ -746,7 +746,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-24"
+      "date": "2026-12-25"
      }
     },
     {
@@ -940,45 +940,6 @@
      ],
      "order": {
       "date": "2026-12-13"
-     }
-    },
-    {
-     "image": "",
-     "id": "almide/tree-sitter-almide",
-     "title": "tree-sitter-almide",
-     "titleEn": "Almide语言的Tree-sitter语法",
-     "date": "2026年9月",
-     "format": "C",
-     "credit": "almide",
-     "url": "https://github.com/almide/tree-sitter-almide",
-     "tags": [
-      "C",
-      "JavaScript",
-      "Rust",
-      "almide"
-     ],
-     "stats": [
-      {
-       "label": "提交",
-       "value": "25"
-      },
-      {
-       "label": "首次",
-       "value": "2026年3月"
-      },
-      {
-       "label": "发行版",
-       "value": "v0.1.0"
-      }
-     ],
-     "links": [
-      {
-       "label": "仓库",
-       "href": "https://github.com/almide/tree-sitter-almide"
-      }
-     ],
-     "order": {
-      "date": "2026-09-26"
      }
     },
     {
@@ -1208,6 +1169,45 @@
     },
     {
      "image": "",
+     "id": "almide/tree-sitter-almide",
+     "title": "tree-sitter-almide",
+     "titleEn": "Almide语言的Tree-sitter语法",
+     "date": "2026年9月",
+     "format": "C",
+     "credit": "almide",
+     "url": "https://github.com/almide/tree-sitter-almide",
+     "tags": [
+      "C",
+      "JavaScript",
+      "Rust",
+      "almide"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "25"
+      },
+      {
+       "label": "首次",
+       "value": "2026年3月"
+      },
+      {
+       "label": "发行版",
+       "value": "v0.1.0"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/almide/tree-sitter-almide"
+      }
+     ],
+     "order": {
+      "date": "2026-09-26"
+     }
+    },
+    {
+     "image": "",
      "id": "O6lvl4/arlk",
      "title": "arlk",
      "titleEn": "用Almide编写、追踪证明前提的语言",
@@ -1257,7 +1257,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "97"
+       "value": "100"
       },
       {
        "label": "首次",
@@ -1275,7 +1275,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-24"
+      "date": "2026-12-25"
      }
     },
     {
@@ -5157,7 +5157,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "290",
+     "value": "292",
      "label": "提交"
     },
     {
@@ -5172,7 +5172,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 290
+     "count": 292
     }
    ],
    "works": [
@@ -5238,7 +5238,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "139"
+       "value": "140"
       },
       {
        "label": "首次",
@@ -5256,7 +5256,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-24"
+      "date": "2026-12-25"
      }
     },
     {
@@ -5276,7 +5276,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "90"
+       "value": "91"
       },
       {
        "label": "首次",
@@ -5294,7 +5294,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-24"
+      "date": "2026-12-25"
      }
     },
     {
@@ -6839,11 +6839,11 @@
    "intro": "碰过、比过、留着的东西：用自制语言发出的声音（almide-audio-poc）与用它写的追踪（almide-otel-demo）、Go 各版本写法的对照（go1.26-vs-go1.27、go1.27-vs-almide），以及按语言、按框架留下的模板与练习。留着是因为下次撞到同一面墙时，这些记录有用",
    "figures": [
     {
-     "value": "37",
+     "value": "38",
      "label": "公开仓库"
     },
     {
-     "value": "744",
+     "value": "746",
      "label": "提交"
     },
     {
@@ -6874,7 +6874,7 @@
     },
     {
      "name": "2026",
-     "count": 595
+     "count": 597
     }
    ],
    "works": [
@@ -7104,7 +7104,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "188"
+       "value": "189"
       },
       {
        "label": "首次",
@@ -7118,7 +7118,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-24"
+      "date": "2026-12-25"
      }
     },
     {
@@ -7321,6 +7321,39 @@
      ],
      "order": {
       "date": "2026-11-18"
+     }
+    },
+    {
+     "image": "",
+     "id": "O6lvl4/wasmcert-research",
+     "title": "wasmcert-research",
+     "titleEn": "Research extensions and preserved verification records built on WasmCert-Rocq 2.2.0",
+     "date": "2026年12月",
+     "format": "Python",
+     "credit": "O6lvl4",
+     "url": "https://github.com/O6lvl4/wasmcert-research",
+     "tags": [
+      "Python",
+      "Nix"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "1"
+      },
+      {
+       "label": "首次",
+       "value": "2026年12月"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/O6lvl4/wasmcert-research"
+      }
+     ],
+     "order": {
+      "date": "2026-12-25"
      }
     },
     {

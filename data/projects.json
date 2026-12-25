@@ -1219,12 +1219,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 188,
+  "commits": 189,
   "years": {
-   "2026": 188
+   "2026": 189
   },
   "first": "2026-10-07",
-  "last": "2026-12-24",
+  "last": "2026-12-25",
   "topics": [],
   "plate": "code",
   "sample": {
@@ -1378,12 +1378,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 139,
+  "commits": 140,
   "years": {
-   "2026": 139
+   "2026": 140
   },
   "first": "2026-09-07",
-  "last": "2026-12-24",
+  "last": "2026-12-25",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -1772,12 +1772,12 @@
    "Python"
   ],
   "stars": 0,
-  "commits": 90,
+  "commits": 91,
   "years": {
-   "2026": 90
+   "2026": 91
   },
   "first": "2026-09-14",
-  "last": "2026-12-24",
+  "last": "2026-12-25",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -2175,6 +2175,33 @@
   "sample": {
    "lang": "sh",
    "code": "git clone https://github.com/O6lvl4/harnessmith\ncd harnessmith\nfor s in setup run status; do ln -s \"$PWD/skills/harnessmith-$s\" ~/.claude/skills/harnessmith-$s; done\n\n# 一度だけ: 作業エージェント用の、隔離した設定でログインする\nCLAUDE_CONFIG_DIR=~/.harnessmith/config claude   # /login して抜ける"
+  },
+  "score": 5
+ },
+ {
+  "full": "O6lvl4/wasmcert-research",
+  "owner": "O6lvl4",
+  "name": "wasmcert-research",
+  "url": "https://github.com/O6lvl4/wasmcert-research",
+  "lead": "Research extensions and preserved verification records built on WasmCert-Rocq 2.2.0",
+  "heading": "WasmCert research extensions",
+  "language": "Python",
+  "languages": [
+   "Python",
+   "Nix"
+  ],
+  "stars": 0,
+  "commits": 1,
+  "years": {
+   "2026": 1
+  },
+  "first": "2026-12-25",
+  "last": "2026-12-25",
+  "topics": [],
+  "plate": "code",
+  "sample": {
+   "lang": "sh",
+   "code": "python3 -I verify.py\n```\n\nThis checks file hashes, the six mapped upstream adaptations, and the 91-module source set and build-order coverage. It does not run Rocq or establish proof validity.\n\n## Rebuild inputs\n\nFrom `environment/`, enter `nix-shell -I nixpkgs=./nixpkgs.nix env.nix`. Rocq 9 uses `ROCQPATH`; when the shell supplies `COQPATH`, use the same value for `ROCQPATH`. Keep the load path restricted to the installed external dependencies, and disable personal Rocq startup files with `-q`.\n\nFor the 91-module layout, work in `verified-extensions/`. `_CoqProject` records the relative namespace mapping, and `build-order.txt` gives the dependency order. A single compile command has the following form:"
   },
   "score": 5
  },
@@ -3733,12 +3760,12 @@
    "Shell"
   ],
   "stars": 41,
-  "commits": 21044,
+  "commits": 21052,
   "years": {
-   "2026": 21044
+   "2026": 21052
   },
   "first": "2026-03-07",
-  "last": "2026-12-23",
+  "last": "2026-12-26",
   "tag": "v0.72.0-rc6",
   "release": {
    "tag": "v0.71.3",
@@ -3994,12 +4021,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 667,
+  "commits": 668,
   "years": {
-   "2026": 667
+   "2026": 668
   },
   "first": "2026-04-12",
-  "last": "2026-12-24",
+  "last": "2026-12-25",
   "license": "MIT",
   "topics": [
    "almide",
@@ -4175,46 +4202,6 @@
    "code": "almide-bindgen          Native FFI (cdylib + byte-buffer, 21 languages)\nalmide-wasm-bindgen     WASM target (linear memory + __alloc, JS/TS surface)  ← this repo\nalmide-lander           CLI that orchestrates both"
   },
   "score": 9.6
- },
- {
-  "full": "almide/tree-sitter-almide",
-  "owner": "almide",
-  "name": "tree-sitter-almide",
-  "url": "https://github.com/almide/tree-sitter-almide",
-  "lead": "Tree-sitter grammar for the Almide programming language",
-  "heading": "tree-sitter-almide",
-  "language": "C",
-  "languages": [
-   "C",
-   "JavaScript",
-   "Rust"
-  ],
-  "stars": 0,
-  "commits": 25,
-  "years": {
-   "2026": 25
-  },
-  "first": "2026-03-10",
-  "last": "2026-09-26",
-  "tag": "v0.3.1",
-  "release": {
-   "tag": "v0.1.0",
-   "url": "https://github.com/almide/tree-sitter-almide/releases/tag/v0.1.0",
-   "publishedAt": "2026-03-10T06:20:21Z"
-  },
-  "license": "MIT",
-  "topics": [
-   "almide",
-   "programming-language",
-   "syntax-highlighting",
-   "tree-sitter"
-  ],
-  "plate": "code",
-  "sample": {
-   "lang": "",
-   "code": "or < and < comparison (non-assoc) < |> (asymmetric) < ranges\n   < + - < * / % < ^ (right) < >> < unary < postfix (() [] . ! ? ?. ??)"
-  },
-  "score": 9.5
  },
  {
   "full": "almide/yaml",
@@ -4703,6 +4690,46 @@
   "score": 8.8
  },
  {
+  "full": "almide/tree-sitter-almide",
+  "owner": "almide",
+  "name": "tree-sitter-almide",
+  "url": "https://github.com/almide/tree-sitter-almide",
+  "lead": "Tree-sitter grammar for the Almide programming language",
+  "heading": "tree-sitter-almide",
+  "language": "C",
+  "languages": [
+   "C",
+   "JavaScript",
+   "Rust"
+  ],
+  "stars": 0,
+  "commits": 25,
+  "years": {
+   "2026": 25
+  },
+  "first": "2026-03-10",
+  "last": "2026-09-26",
+  "tag": "v0.3.1",
+  "release": {
+   "tag": "v0.1.0",
+   "url": "https://github.com/almide/tree-sitter-almide/releases/tag/v0.1.0",
+   "publishedAt": "2026-03-10T06:20:21Z"
+  },
+  "license": "MIT",
+  "topics": [
+   "almide",
+   "programming-language",
+   "syntax-highlighting",
+   "tree-sitter"
+  ],
+  "plate": "code",
+  "sample": {
+   "lang": "",
+   "code": "or < and < comparison (non-assoc) < |> (asymmetric) < ranges\n   < + - < * / % < ^ (right) < >> < unary < postfix (() [] . ! ? ?. ??)"
+  },
+  "score": 7.5
+ },
+ {
   "full": "almide/almide.github.io",
   "owner": "almide",
   "name": "almide.github.io",
@@ -4717,19 +4744,19 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 97,
+  "commits": 100,
   "years": {
-   "2026": 97
+   "2026": 100
   },
   "first": "2026-11-10",
-  "last": "2026-12-24",
+  "last": "2026-12-25",
   "topics": [],
   "plate": "site",
   "sample": {
    "lang": "sh",
    "code": "npm ci\nnpm test\nnpx playwright install chromium\nnpm run verify"
   },
-  "score": 6.9
+  "score": 7
  },
  {
   "full": "almide/cloud-examples",
