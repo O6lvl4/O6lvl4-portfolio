@@ -12,7 +12,7 @@
   "name": "O6lvl4",
   "realName": "本寺 広海",
   "nameEn": "PUBLIC WORK",
-  "life": "202 repos",
+  "life": "210 repos",
   "avatar": "assets/avatar.png",
   "role": "開発の道具を、言語からつくる。",
   "ogham": {
@@ -105,9 +105,9 @@
   "first": true
  },
  "home": {
-  "kicker": "公開リポジトリ 202 件",
+  "kicker": "公開リポジトリ 210 件",
   "lead": "Almideと、コードを書く人やエージェントのための道具を開発しています。",
-  "note": "公開リポジトリ 202 件を並べた頁です。各プロジェクトの図版は、作者が設定したプレビュー画像・そのサイトの画面・コマンドの出力・README の要約から作りました。",
+  "note": "公開リポジトリ 210 件を並べた頁です。各プロジェクトの図版は、作者が設定したプレビュー画像・そのサイトの画面・コマンドの出力・README の要約から作りました。",
   "description": "必要な道具を、言語からつくるプログラマーです。静的型付け言語 Almide を設計し、その上でコードを読む道具からエージェントの実行環境までつくっています。"
  },
  "landing": {
@@ -119,19 +119,19 @@
    {
     "heading": "よく書く言語",
     "items": [
-     "Almide（109）",
-     "Python（43）",
-     "Shell（37）",
-     "TypeScript（34）",
-     "JavaScript（34）"
+     "Almide（111）",
+     "Python（46）",
+     "JavaScript（40）",
+     "Shell（39）",
+     "TypeScript（34）"
     ]
    },
    {
     "heading": "そのほか",
     "items": [
-     "Rust",
-     "HTML",
      "CSS",
+     "HTML",
+     "Rust",
      "Go",
      "C",
      "Lean",
@@ -142,8 +142,8 @@
   "timeline": [
    {
     "period": "2026年",
-    "title": "169件を始めた",
-    "lead": "almide、porta、als、sprid ほか165件",
+    "title": "177件を始めた",
+    "lead": "almide、porta、als、sprid ほか173件",
     "tags": [
      "Rust",
      "Almide"
@@ -222,8 +222,8 @@
    },
    {
     "key": "Almide で書いた割合",
-    "value": "45%",
-    "fill": 0.45
+    "value": "44%",
+    "fill": 0.44
    },
    {
     "key": "2026年のコミット",
@@ -233,11 +233,11 @@
   ],
   "figures": [
    {
-    "value": "202",
+    "value": "210",
     "label": "公開リポジトリ"
    },
    {
-    "value": "29,552",
+    "value": "29,615",
     "label": "コミット"
    },
    {
@@ -252,7 +252,7 @@
   "langs": [
    {
     "name": "Almide",
-    "count": 90,
+    "count": 92,
     "color": "currentColor"
    },
    {
@@ -261,14 +261,14 @@
     "color": "#3178c6"
    },
    {
+    "name": "JavaScript",
+    "count": 20,
+    "color": "#f1e05a"
+   },
+   {
     "name": "Go",
     "count": 16,
     "color": "#00add8"
-   },
-   {
-    "name": "JavaScript",
-    "count": 14,
-    "color": "#f1e05a"
    },
    {
     "name": "Rust",
@@ -342,7 +342,7 @@
   "orgs": [
    {
     "name": "O6lvl4",
-    "count": 128
+    "count": 136
    },
    {
     "name": "almide",
@@ -364,13 +364,13 @@
   "orgCommits": [
    {
     "name": "almide",
-    "count": 25218,
+    "count": 25243,
     "of": 36
    },
    {
     "name": "O6lvl4",
-    "count": 3459,
-    "of": 128
+    "count": 3497,
+    "of": 136
    },
    {
     "name": "almide-graphics",
@@ -407,7 +407,7 @@
    },
    {
     "name": "2026",
-    "count": 29307
+    "count": 29370
    }
   ]
  },
@@ -423,7 +423,7 @@
      "label": "公開リポジトリ"
     },
     {
-     "value": "24,897",
+     "value": "24,922",
      "label": "コミット"
     },
     {
@@ -438,7 +438,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 24897
+     "count": 24922
     }
    ],
    "works": [
@@ -468,7 +468,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "21,052"
+       "value": "21,077"
       },
       {
        "label": "初回",
@@ -494,7 +494,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-26"
+      "date": "2026-12-27"
      }
     },
     {
@@ -5157,7 +5157,7 @@
      "label": "公開リポジトリ"
     },
     {
-     "value": "292",
+     "value": "294",
      "label": "コミット"
     },
     {
@@ -5172,7 +5172,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 292
+     "count": 294
     }
    ],
    "works": [
@@ -5238,7 +5238,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "140"
+       "value": "141"
       },
       {
        "label": "初回",
@@ -5256,7 +5256,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-25"
+      "date": "2026-12-26"
      }
     },
     {
@@ -5276,7 +5276,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "91"
+       "value": "92"
       },
       {
        "label": "初回",
@@ -5294,7 +5294,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-25"
+      "date": "2026-12-26"
      }
     },
     {
@@ -6839,11 +6839,11 @@
    "intro": "触って、比べて、置いてあるもの。自作言語で鳴らした音（almide-audio-poc）と書いたトレーシング（almide-otel-demo）、Go の版ごとの書き方くらべ（go1.26-vs-go1.27・go1.27-vs-almide）、そして言語・フレームワークごとの雛形と習作。捨てずに残してあるのは、次に同じ壁に当たったときの記録として役に立つからです。",
    "figures": [
     {
-     "value": "38",
+     "value": "46",
      "label": "公開リポジトリ"
     },
     {
-     "value": "746",
+     "value": "782",
      "label": "コミット"
     },
     {
@@ -6874,7 +6874,7 @@
     },
     {
      "name": "2026",
-     "count": 597
+     "count": 633
     }
    ],
    "works": [
@@ -7104,7 +7104,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "189"
+       "value": "190"
       },
       {
        "label": "初回",
@@ -7118,7 +7118,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-25"
+      "date": "2026-12-26"
      }
     },
     {
@@ -7225,6 +7225,74 @@
     },
     {
      "image": "",
+     "id": "O6lvl4/alawk",
+     "title": "alawk",
+     "titleEn": "awk written in Almide: one source, a native program and a WebAssembly module",
+     "date": "2026年12月",
+     "format": "Almide",
+     "credit": "O6lvl4",
+     "url": "https://github.com/O6lvl4/alawk",
+     "tags": [
+      "Almide",
+      "Python",
+      "Shell"
+     ],
+     "stats": [
+      {
+       "label": "コミット",
+       "value": "3"
+      },
+      {
+       "label": "初回",
+       "value": "2026年12月"
+      }
+     ],
+     "links": [
+      {
+       "label": "リポジトリ",
+       "href": "https://github.com/O6lvl4/alawk"
+      }
+     ],
+     "order": {
+      "date": "2026-12-26"
+     }
+    },
+    {
+     "image": "",
+     "id": "O6lvl4/aljq",
+     "title": "aljq",
+     "titleEn": "jq filters in Almide, checked against the original jq",
+     "date": "2026年12月",
+     "format": "Almide",
+     "credit": "O6lvl4",
+     "url": "https://github.com/O6lvl4/aljq",
+     "tags": [
+      "Almide",
+      "Python",
+      "Shell"
+     ],
+     "stats": [
+      {
+       "label": "コミット",
+       "value": "3"
+      },
+      {
+       "label": "初回",
+       "value": "2026年12月"
+      }
+     ],
+     "links": [
+      {
+       "label": "リポジトリ",
+       "href": "https://github.com/O6lvl4/aljq"
+      }
+     ],
+     "order": {
+      "date": "2026-12-26"
+     }
+    },
+    {
+     "image": "",
      "id": "O6lvl4/go1.27-vs-almide",
      "title": "go1.27-vs-almide",
      "titleEn": "Go 1.27の新機能を自作言語almide 0.41と並べて比べる勉強会用ノート",
@@ -7293,6 +7361,230 @@
     },
     {
      "image": "",
+     "id": "O6lvl4/ruby-kaigi-kaigi-2027-nautra",
+     "title": "ruby-kaigi-kaigi-2027-nautra",
+     "titleEn": "RubyKaigiKaigi 2027 の Rails アプリを、公式の Ruby イメージのまま Nautra でブラウザ内で動かす",
+     "date": "2026年12月",
+     "format": "JavaScript",
+     "credit": "O6lvl4",
+     "url": "https://github.com/O6lvl4/ruby-kaigi-kaigi-2027-nautra",
+     "tags": [
+      "JavaScript",
+      "CSS",
+      "Ruby"
+     ],
+     "stats": [
+      {
+       "label": "コミット",
+       "value": "4"
+      },
+      {
+       "label": "初回",
+       "value": "2026年12月"
+      }
+     ],
+     "links": [
+      {
+       "label": "リポジトリ",
+       "href": "https://github.com/O6lvl4/ruby-kaigi-kaigi-2027-nautra"
+      }
+     ],
+     "order": {
+      "date": "2026-12-26"
+     }
+    },
+    {
+     "image": "",
+     "id": "O6lvl4/sandbox-nautra",
+     "title": "sandbox-nautra",
+     "titleEn": "WordPress, Rails, Django and Next.js from their Linux images, running in a browser tab on Nautra. No server.",
+     "date": "2026年12月",
+     "format": "JavaScript",
+     "credit": "O6lvl4",
+     "url": "https://github.com/O6lvl4/sandbox-nautra",
+     "tags": [
+      "JavaScript",
+      "CSS",
+      "HTML"
+     ],
+     "stats": [
+      {
+       "label": "コミット",
+       "value": "4"
+      },
+      {
+       "label": "初回",
+       "value": "2026年12月"
+      }
+     ],
+     "links": [
+      {
+       "label": "リポジトリ",
+       "href": "https://github.com/O6lvl4/sandbox-nautra"
+      },
+      {
+       "label": "サイト",
+       "href": "https://o6lvl4.github.io/sandbox-nautra/"
+      }
+     ],
+     "order": {
+      "date": "2026-12-26"
+     }
+    },
+    {
+     "image": "",
+     "id": "O6lvl4/sandbox-nautra-django",
+     "title": "sandbox-nautra-django",
+     "titleEn": "Django + SQLite from its Linux image, running in a browser tab on Nautra. No server.",
+     "date": "2026年12月",
+     "format": "JavaScript",
+     "credit": "O6lvl4",
+     "url": "https://github.com/O6lvl4/sandbox-nautra-django",
+     "tags": [
+      "JavaScript",
+      "CSS",
+      "Python"
+     ],
+     "stats": [
+      {
+       "label": "コミット",
+       "value": "5"
+      },
+      {
+       "label": "初回",
+       "value": "2026年12月"
+      }
+     ],
+     "links": [
+      {
+       "label": "リポジトリ",
+       "href": "https://github.com/O6lvl4/sandbox-nautra-django"
+      },
+      {
+       "label": "サイト",
+       "href": "https://o6lvl4.github.io/sandbox-nautra-django/"
+      }
+     ],
+     "order": {
+      "date": "2026-12-26"
+     }
+    },
+    {
+     "image": "",
+     "id": "O6lvl4/sandbox-nautra-nextjs",
+     "title": "sandbox-nautra-nextjs",
+     "titleEn": "Next.js + SQLite from its Linux image, running in a browser tab on Nautra. No server.",
+     "date": "2026年12月",
+     "format": "JavaScript",
+     "credit": "O6lvl4",
+     "url": "https://github.com/O6lvl4/sandbox-nautra-nextjs",
+     "tags": [
+      "JavaScript",
+      "CSS",
+      "HTML"
+     ],
+     "stats": [
+      {
+       "label": "コミット",
+       "value": "5"
+      },
+      {
+       "label": "初回",
+       "value": "2026年12月"
+      }
+     ],
+     "links": [
+      {
+       "label": "リポジトリ",
+       "href": "https://github.com/O6lvl4/sandbox-nautra-nextjs"
+      },
+      {
+       "label": "サイト",
+       "href": "https://o6lvl4.github.io/sandbox-nautra-nextjs/"
+      }
+     ],
+     "order": {
+      "date": "2026-12-26"
+     }
+    },
+    {
+     "image": "",
+     "id": "O6lvl4/sandbox-nautra-rails",
+     "title": "sandbox-nautra-rails",
+     "titleEn": "Rails + SQLite from its Linux image, running in a browser tab on Nautra. No server.",
+     "date": "2026年12月",
+     "format": "JavaScript",
+     "credit": "O6lvl4",
+     "url": "https://github.com/O6lvl4/sandbox-nautra-rails",
+     "tags": [
+      "JavaScript",
+      "CSS",
+      "Ruby"
+     ],
+     "stats": [
+      {
+       "label": "コミット",
+       "value": "5"
+      },
+      {
+       "label": "初回",
+       "value": "2026年12月"
+      }
+     ],
+     "links": [
+      {
+       "label": "リポジトリ",
+       "href": "https://github.com/O6lvl4/sandbox-nautra-rails"
+      },
+      {
+       "label": "サイト",
+       "href": "https://o6lvl4.github.io/sandbox-nautra-rails/"
+      }
+     ],
+     "order": {
+      "date": "2026-12-26"
+     }
+    },
+    {
+     "image": "",
+     "id": "O6lvl4/sandbox-nautra-wordpress",
+     "title": "sandbox-nautra-wordpress",
+     "titleEn": "WordPress + SQLite from its Linux image, running in a browser tab on Nautra. No server.",
+     "date": "2026年12月",
+     "format": "JavaScript",
+     "credit": "O6lvl4",
+     "url": "https://github.com/O6lvl4/sandbox-nautra-wordpress",
+     "tags": [
+      "JavaScript",
+      "CSS",
+      "PHP"
+     ],
+     "stats": [
+      {
+       "label": "コミット",
+       "value": "6"
+      },
+      {
+       "label": "初回",
+       "value": "2026年12月"
+      }
+     ],
+     "links": [
+      {
+       "label": "リポジトリ",
+       "href": "https://github.com/O6lvl4/sandbox-nautra-wordpress"
+      },
+      {
+       "label": "サイト",
+       "href": "https://o6lvl4.github.io/sandbox-nautra-wordpress/"
+      }
+     ],
+     "order": {
+      "date": "2026-12-26"
+     }
+    },
+    {
+     "image": "",
      "id": "O6lvl4/harnessmith",
      "title": "harnessmith",
      "titleEn": "Claude Codeの指示・権限を試行と採点で改善するツール。",
@@ -7327,7 +7619,7 @@
      "image": "",
      "id": "O6lvl4/wasmcert-research",
      "title": "wasmcert-research",
-     "titleEn": "Research extensions and preserved verification records built on WasmCert-Rocq 2.2.0",
+     "titleEn": "WasmCert-Rocqの研究拡張と過去の検証記録を保存するリポジトリ",
      "date": "2026年12月",
      "format": "Python",
      "credit": "O6lvl4",

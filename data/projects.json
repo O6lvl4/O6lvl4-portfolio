@@ -1219,12 +1219,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 189,
+  "commits": 190,
   "years": {
-   "2026": 189
+   "2026": 190
   },
   "first": "2026-10-07",
-  "last": "2026-12-25",
+  "last": "2026-12-26",
   "topics": [],
   "plate": "code",
   "sample": {
@@ -1378,12 +1378,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 140,
+  "commits": 141,
   "years": {
-   "2026": 140
+   "2026": 141
   },
   "first": "2026-09-07",
-  "last": "2026-12-25",
+  "last": "2026-12-26",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -1772,12 +1772,12 @@
    "Python"
   ],
   "stars": 0,
-  "commits": 91,
+  "commits": 92,
   "years": {
-   "2026": 91
+   "2026": 92
   },
   "first": "2026-09-14",
-  "last": "2026-12-25",
+  "last": "2026-12-26",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -2040,6 +2040,62 @@
   "score": 5.3
  },
  {
+  "full": "O6lvl4/alawk",
+  "owner": "O6lvl4",
+  "name": "alawk",
+  "url": "https://github.com/O6lvl4/alawk",
+  "lead": "awk written in Almide: one source, a native program and a WebAssembly module",
+  "heading": "alawk",
+  "language": "Almide",
+  "languages": [
+   "Almide",
+   "Python",
+   "Shell"
+  ],
+  "stars": 0,
+  "commits": 3,
+  "years": {
+   "2026": 3
+  },
+  "first": "2026-12-26",
+  "last": "2026-12-26",
+  "topics": [],
+  "plate": "code",
+  "sample": {
+   "lang": "sh",
+   "code": "almide build --release src/main.almd -o alawk\nalmide build src/main.almd --target wasm -o alawk.wasm\nprintf 'a b\\nc d\\n' | ./alawk '{ print $2 }'"
+  },
+  "score": 5.1
+ },
+ {
+  "full": "O6lvl4/aljq",
+  "owner": "O6lvl4",
+  "name": "aljq",
+  "url": "https://github.com/O6lvl4/aljq",
+  "lead": "jq filters in Almide, checked against the original jq",
+  "heading": "ajq",
+  "language": "Almide",
+  "languages": [
+   "Almide",
+   "Python",
+   "Shell"
+  ],
+  "stars": 0,
+  "commits": 3,
+  "years": {
+   "2026": 3
+  },
+  "first": "2026-12-25",
+  "last": "2026-12-26",
+  "topics": [],
+  "plate": "code",
+  "sample": {
+   "lang": "sh",
+   "code": "almide build --release src/main.almd -o ajq\nalmide build src/main.almd --target wasm -o ajq.wasm\necho '{\"a\":[1,2]}' | ./ajq '.a[]'"
+  },
+  "score": 5.1
+ },
+ {
   "full": "O6lvl4/almide-examples",
   "owner": "O6lvl4",
   "name": "almide-examples",
@@ -2148,6 +2204,175 @@
   "sample": {
    "lang": "bash",
    "code": "mdv README.md            # open a file\nmdv docs                 # browse a directory\nmdv README.md --no-open  # serve without opening the browser\nmdv README.md --html     # print the rendered body and exit"
+  },
+  "score": 5.1
+ },
+ {
+  "full": "O6lvl4/ruby-kaigi-kaigi-2027-nautra",
+  "owner": "O6lvl4",
+  "name": "ruby-kaigi-kaigi-2027-nautra",
+  "url": "https://github.com/O6lvl4/ruby-kaigi-kaigi-2027-nautra",
+  "lead": "RubyKaigiKaigi 2027 の Rails アプリを、公式の Ruby イメージのまま Nautra でブラウザ内で動かす",
+  "heading": "RubyKaigiKaigi 2027 on Nautra",
+  "language": "JavaScript",
+  "languages": [
+   "JavaScript",
+   "CSS",
+   "Ruby"
+  ],
+  "stars": 0,
+  "commits": 4,
+  "years": {
+   "2026": 4
+  },
+  "first": "2026-12-26",
+  "last": "2026-12-26",
+  "topics": [],
+  "plate": "code",
+  "sample": {
+   "lang": "sh",
+   "code": "npm ci\nnpm run image   # Linux イメージを作り、public/nautra/ に置く\nnpm run dev"
+  },
+  "score": 5.1
+ },
+ {
+  "full": "O6lvl4/sandbox-nautra",
+  "owner": "O6lvl4",
+  "name": "sandbox-nautra",
+  "url": "https://github.com/O6lvl4/sandbox-nautra",
+  "site": "https://o6lvl4.github.io/sandbox-nautra/",
+  "lead": "WordPress, Rails, Django and Next.js from their Linux images, running in a browser tab on Nautra. No server.",
+  "heading": "Linux images in a browser tab, on Nautra",
+  "language": "JavaScript",
+  "languages": [
+   "JavaScript",
+   "CSS",
+   "HTML"
+  ],
+  "stars": 0,
+  "commits": 4,
+  "years": {
+   "2026": 4
+  },
+  "first": "2026-12-26",
+  "last": "2026-12-26",
+  "topics": [],
+  "plate": "site",
+  "score": 5.1
+ },
+ {
+  "full": "O6lvl4/sandbox-nautra-django",
+  "owner": "O6lvl4",
+  "name": "sandbox-nautra-django",
+  "url": "https://github.com/O6lvl4/sandbox-nautra-django",
+  "site": "https://o6lvl4.github.io/sandbox-nautra-django/",
+  "lead": "Django + SQLite from its Linux image, running in a browser tab on Nautra. No server.",
+  "heading": "Django on Nautra",
+  "language": "JavaScript",
+  "languages": [
+   "JavaScript",
+   "CSS",
+   "Python"
+  ],
+  "stars": 0,
+  "commits": 5,
+  "years": {
+   "2026": 5
+  },
+  "first": "2026-12-26",
+  "last": "2026-12-26",
+  "topics": [],
+  "plate": "site",
+  "sample": {
+   "lang": "sh",
+   "code": "npm install\nnpm run image   # builds the Linux image into public/image/\nnpm run build\nnpm run preview -- --port 4173\nnpm test        # in another terminal: uses the application in a browser"
+  },
+  "score": 5.1
+ },
+ {
+  "full": "O6lvl4/sandbox-nautra-nextjs",
+  "owner": "O6lvl4",
+  "name": "sandbox-nautra-nextjs",
+  "url": "https://github.com/O6lvl4/sandbox-nautra-nextjs",
+  "site": "https://o6lvl4.github.io/sandbox-nautra-nextjs/",
+  "lead": "Next.js + SQLite from its Linux image, running in a browser tab on Nautra. No server.",
+  "heading": "Next.js on Nautra",
+  "language": "JavaScript",
+  "languages": [
+   "JavaScript",
+   "CSS",
+   "HTML"
+  ],
+  "stars": 0,
+  "commits": 5,
+  "years": {
+   "2026": 5
+  },
+  "first": "2026-12-26",
+  "last": "2026-12-26",
+  "topics": [],
+  "plate": "site",
+  "sample": {
+   "lang": "sh",
+   "code": "npm install\nnpm run image   # builds the Linux image into public/image/\nnpm run build\nnpm run preview -- --port 4173\nnpm test        # in another terminal: uses the application in a browser"
+  },
+  "score": 5.1
+ },
+ {
+  "full": "O6lvl4/sandbox-nautra-rails",
+  "owner": "O6lvl4",
+  "name": "sandbox-nautra-rails",
+  "url": "https://github.com/O6lvl4/sandbox-nautra-rails",
+  "site": "https://o6lvl4.github.io/sandbox-nautra-rails/",
+  "lead": "Rails + SQLite from its Linux image, running in a browser tab on Nautra. No server.",
+  "heading": "Rails on Nautra",
+  "language": "JavaScript",
+  "languages": [
+   "JavaScript",
+   "CSS",
+   "Ruby"
+  ],
+  "stars": 0,
+  "commits": 5,
+  "years": {
+   "2026": 5
+  },
+  "first": "2026-12-26",
+  "last": "2026-12-26",
+  "topics": [],
+  "plate": "site",
+  "sample": {
+   "lang": "sh",
+   "code": "npm install\nnpm run image   # builds the Linux image into public/image/\nnpm run build\nnpm run preview -- --port 4173\nnpm test        # in another terminal: uses the application in a browser"
+  },
+  "score": 5.1
+ },
+ {
+  "full": "O6lvl4/sandbox-nautra-wordpress",
+  "owner": "O6lvl4",
+  "name": "sandbox-nautra-wordpress",
+  "url": "https://github.com/O6lvl4/sandbox-nautra-wordpress",
+  "site": "https://o6lvl4.github.io/sandbox-nautra-wordpress/",
+  "lead": "WordPress + SQLite from its Linux image, running in a browser tab on Nautra. No server.",
+  "heading": "WordPress on Nautra",
+  "language": "JavaScript",
+  "languages": [
+   "JavaScript",
+   "CSS",
+   "PHP"
+  ],
+  "stars": 0,
+  "commits": 6,
+  "years": {
+   "2026": 6
+  },
+  "first": "2026-12-26",
+  "last": "2026-12-26",
+  "topics": [],
+  "plate": "site",
+  "sample": {
+   "lang": "sh",
+   "code": "npm install\nnpm run image   # builds the Linux image into public/image/\nnpm run build\nnpm run preview -- --port 4173\nnpm test        # in another terminal: uses the application in a browser"
   },
   "score": 5.1
  },
@@ -3760,12 +3985,12 @@
    "Shell"
   ],
   "stars": 41,
-  "commits": 21052,
+  "commits": 21077,
   "years": {
-   "2026": 21052
+   "2026": 21077
   },
   "first": "2026-03-07",
-  "last": "2026-12-26",
+  "last": "2026-12-27",
   "tag": "v0.72.0-rc6",
   "release": {
    "tag": "v0.71.3",
