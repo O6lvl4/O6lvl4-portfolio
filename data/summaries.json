@@ -5484,5 +5484,31 @@
     "ceangal.toml配置示例"
    ]
   }
+ },
+ "O6lvl4/wasmcert-research": {
+  "ja": {
+   "what": "WasmCert-Rocqの研究拡張と過去の検証記録を保存するリポジトリ",
+   "points": [
+    "実行可能なハンドラと対応証明",
+    "メモリ表現と呼び出し深さ証明",
+    "ソースハッシュと検証記録の保存"
+   ]
+  },
+  "en": {
+   "what": "Research extensions and preserved verification records for WasmCert-Rocq.",
+   "points": [
+    "Executable handlers and correspondence proofs",
+    "Memory representations and call-depth certificates",
+    "Source hashes and historical verification records"
+   ]
+  },
+  "zh": {
+   "what": "保存WasmCert-Rocq研究扩展和验证记录",
+   "points": [
+    "可执行处理器及对应证明",
+    "内存表示与调用深度证书",
+    "源码哈希与历史验证记录"
+   ]
+  }
  }
 }
