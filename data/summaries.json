@@ -5510,5 +5510,213 @@
     "源码哈希与历史验证记录"
    ]
   }
+ },
+ "O6lvl4/alawk": {
+  "ja": {
+   "what": "AlmideでPOSIX awkを実装する処理系",
+   "points": [
+    "ネイティブとWasmへのビルド",
+    "左端最長一致の正規表現",
+    "非UTF-8入力のバイト保持"
+   ]
+  },
+  "en": {
+   "what": "An Almide implementation of POSIX awk for native and WebAssembly targets.",
+   "points": [
+    "Patterns, actions and associative arrays",
+    "Leftmost-longest regular expression matching",
+    "Byte-preserving non-UTF-8 input"
+   ]
+  },
+  "zh": {
+   "what": "用Almide实现POSIX awk的处理器",
+   "points": [
+    "原生及Wasm构建",
+    "最左最长正则匹配",
+    "保留非UTF-8字节"
+   ]
+  }
+ },
+ "O6lvl4/aljq": {
+  "ja": {
+   "what": "jqのフィルター処理でAlmideを検証する実装",
+   "points": [
+    "jq言語の一部に対応",
+    "ネイティブ・Wasmの生成",
+    "本家jqとの比較テスト"
+   ]
+  },
+  "en": {
+   "what": "A partial jq filter implementation in Almide for testing the compiler.",
+   "points": [
+    "Native and WebAssembly build targets",
+    "Subset of the jq filter language",
+    "Comparison tests against original jq"
+   ]
+  },
+  "zh": {
+   "what": "用于验证Almide编译器的部分jq实现",
+   "points": [
+    "原生及Wasm目标",
+    "部分jq过滤器语法",
+    "与原版jq对照测试"
+   ]
+  }
+ },
+ "O6lvl4/ruby-kaigi-kaigi-2027-nautra": {
+  "ja": {
+   "what": "非公式RubyKaigiKaigiガイドをNautraで動かすRails試作",
+   "points": [
+    "公式Ruby Linuxイメージ利用",
+    "Web Workerでarm64命令変換",
+    "Puma経由でページを生成"
+   ]
+  },
+  "en": {
+   "what": "An unofficial RubyKaigiKaigi Rails guide packaged to run in the browser with Nautra.",
+   "points": [
+    "Official Ruby Linux image",
+    "arm64 translation in a Web Worker",
+    "Page rendering through Puma HTTP"
+   ]
+  },
+  "zh": {
+   "what": "用Nautra在浏览器运行非官方Rails会议指南",
+   "points": [
+    "使用官方Ruby镜像",
+    "Worker内转换arm64",
+    "通过Puma生成页面"
+   ]
+  }
+ },
+ "O6lvl4/sandbox-nautra": {
+  "ja": {
+   "what": "NautraでLinuxアプリをブラウザ実行する4つのデモへの入口",
+   "points": [
+    "WordPress・Railsデモ",
+    "Django・Next.jsデモ",
+    "日本語・英語・簡体字中国語"
+   ]
+  },
+  "en": {
+   "what": "A trilingual landing page for four Nautra browser demos built from Linux images.",
+   "points": [
+    "WordPress and Rails demos",
+    "Django and Next.js demos",
+    "Static HTML in three languages"
+   ]
+  },
+  "zh": {
+   "what": "四个Nautra浏览器Linux应用演示的入口",
+   "points": [
+    "WordPress与Rails",
+    "Django与Next.js",
+    "中日英静态网页"
+   ]
+  }
+ },
+ "O6lvl4/sandbox-nautra-django": {
+  "ja": {
+   "what": "NautraでDjangoの図書管理をブラウザ実行するデモ",
+   "points": [
+    "Django 5.2・gunicorn・SQLite",
+    "本の追加・編集・検索",
+    "再読み込みでデータ初期化"
+   ]
+  },
+  "en": {
+   "what": "A Django library admin demo running from a Linux image in a browser via Nautra.",
+   "points": [
+    "Django 5.2, gunicorn and SQLite",
+    "Add, edit and search books",
+    "Tab-local data reset on reload"
+   ]
+  },
+  "zh": {
+   "what": "通过Nautra在浏览器运行Django图书管理演示",
+   "points": [
+    "Django与SQLite",
+    "新增、编辑及搜索图书",
+    "刷新页面时重置数据"
+   ]
+  }
+ },
+ "O6lvl4/sandbox-nautra-nextjs": {
+  "ja": {
+   "what": "NautraでNext.jsのToDoアプリをブラウザ実行するデモ",
+   "points": [
+    "Next.js 16とNode.js SQLite",
+    "Server Actionsで保存",
+    "タブ内で追加・完了・削除"
+   ]
+  },
+  "en": {
+   "what": "A Next.js to-do demo running from a Linux image in a browser via Nautra.",
+   "points": [
+    "Next.js 16 and Node.js SQLite",
+    "Server Actions for data changes",
+    "Add, finish and delete to-do items"
+   ]
+  },
+  "zh": {
+   "what": "通过Nautra在浏览器运行Next.js待办演示",
+   "points": [
+    "Next.js 16与SQLite",
+    "Server Actions保存",
+    "新增、完成及删除待办"
+   ]
+  }
+ },
+ "O6lvl4/sandbox-nautra-rails": {
+  "ja": {
+   "what": "NautraでRailsの講演一覧をブラウザ実行するデモ",
+   "points": [
+    "Rails 8.1・Puma・SQLite",
+    "講演の追加・編集・削除",
+    "再読み込みでデータ初期化"
+   ]
+  },
+  "en": {
+   "what": "A Rails talk-list demo running from a Linux image in a browser via Nautra.",
+   "points": [
+    "Rails 8.1, Puma and SQLite",
+    "Add, edit and delete talks",
+    "Tab-local data reset on reload"
+   ]
+  },
+  "zh": {
+   "what": "通过Nautra在浏览器运行Rails演讲列表演示",
+   "points": [
+    "Rails、Puma与SQLite",
+    "新增、编辑及删除演讲",
+    "刷新页面时重置数据"
+   ]
+  }
+ },
+ "O6lvl4/sandbox-nautra-wordpress": {
+  "ja": {
+   "what": "NautraでWordPressをLinuxイメージからブラウザ実行するデモ",
+   "points": [
+    "公式WordPressイメージ利用",
+    "MySQLの代わりにSQLite",
+    "投稿の執筆・公開"
+   ]
+  },
+  "en": {
+   "what": "A WordPress demo running from a Linux image in a browser via Nautra.",
+   "points": [
+    "Official WordPress image",
+    "SQLite in place of MySQL",
+    "Write and publish posts in the tab"
+   ]
+  },
+  "zh": {
+   "what": "通过Nautra在浏览器运行WordPress演示",
+   "points": [
+    "使用官方WordPress镜像",
+    "SQLite替代MySQL",
+    "在标签页撰写并发布文章"
+   ]
+  }
  }
 }
