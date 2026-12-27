@@ -12,7 +12,7 @@
   "name": "O6lvl4",
   "realName": "本寺 広海",
   "nameEn": "PUBLIC WORK",
-  "life": "210 repos",
+  "life": "206 repos",
   "avatar": "assets/avatar.png",
   "role": "開発の道具を、言語からつくる。",
   "ogham": {
@@ -105,9 +105,9 @@
   "first": true
  },
  "home": {
-  "kicker": "公開リポジトリ 210 件",
+  "kicker": "公開リポジトリ 206 件",
   "lead": "Almideと、コードを書く人やエージェントのための道具を開発しています。",
-  "note": "公開リポジトリ 210 件を並べた頁です。各プロジェクトの図版は、作者が設定したプレビュー画像・そのサイトの画面・コマンドの出力・README の要約から作りました。",
+  "note": "公開リポジトリ 206 件を並べた頁です。各プロジェクトの図版は、作者が設定したプレビュー画像・そのサイトの画面・コマンドの出力・README の要約から作りました。",
   "description": "必要な道具を、言語からつくるプログラマーです。静的型付け言語 Almide を設計し、その上でコードを読む道具からエージェントの実行環境までつくっています。"
  },
  "landing": {
@@ -119,19 +119,19 @@
    {
     "heading": "よく書く言語",
     "items": [
-     "Almide（111）",
-     "Python（46）",
-     "JavaScript（40）",
-     "Shell（39）",
+     "Almide（112）",
+     "Python（45）",
+     "Shell（40）",
+     "JavaScript（36）",
      "TypeScript（34）"
     ]
    },
    {
     "heading": "そのほか",
     "items": [
-     "CSS",
-     "HTML",
      "Rust",
+     "HTML",
+     "CSS",
      "Go",
      "C",
      "Lean",
@@ -142,8 +142,8 @@
   "timeline": [
    {
     "period": "2026年",
-    "title": "177件を始めた",
-    "lead": "almide、porta、als、sprid ほか173件",
+    "title": "173件を始めた",
+    "lead": "almide、porta、als、sprid ほか169件",
     "tags": [
      "Rust",
      "Almide"
@@ -218,12 +218,12 @@
    },
    {
     "key": "直近の更新",
-    "value": "almide · 2026年12月"
+    "value": "wasm-atlas · 2026年12月"
    },
    {
     "key": "Almide で書いた割合",
-    "value": "44%",
-    "fill": 0.44
+    "value": "45%",
+    "fill": 0.45
    },
    {
     "key": "2026年のコミット",
@@ -233,11 +233,11 @@
   ],
   "figures": [
    {
-    "value": "210",
+    "value": "206",
     "label": "公開リポジトリ"
    },
    {
-    "value": "29,615",
+    "value": "29,802",
     "label": "コミット"
    },
    {
@@ -261,14 +261,14 @@
     "color": "#3178c6"
    },
    {
-    "name": "JavaScript",
-    "count": 20,
-    "color": "#f1e05a"
-   },
-   {
     "name": "Go",
     "count": 16,
     "color": "#00add8"
+   },
+   {
+    "name": "JavaScript",
+    "count": 16,
+    "color": "#f1e05a"
    },
    {
     "name": "Rust",
@@ -342,7 +342,7 @@
   "orgs": [
    {
     "name": "O6lvl4",
-    "count": 136
+    "count": 132
    },
    {
     "name": "almide",
@@ -364,13 +364,13 @@
   "orgCommits": [
    {
     "name": "almide",
-    "count": 25243,
+    "count": 25436,
     "of": 36
    },
    {
     "name": "O6lvl4",
-    "count": 3497,
-    "of": 136
+    "count": 3491,
+    "of": 132
    },
    {
     "name": "almide-graphics",
@@ -407,7 +407,7 @@
    },
    {
     "name": "2026",
-    "count": 29370
+    "count": 29557
    }
   ]
  },
@@ -423,7 +423,7 @@
      "label": "公開リポジトリ"
     },
     {
-     "value": "24,922",
+     "value": "25,115",
      "label": "コミット"
     },
     {
@@ -438,7 +438,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 24922
+     "count": 25115
     }
    ],
    "works": [
@@ -468,7 +468,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "21,077"
+       "value": "21,266"
       },
       {
        "label": "初回",
@@ -476,7 +476,7 @@
       },
       {
        "label": "リリース",
-       "value": "v0.71.3"
+       "value": "v0.71.4"
       },
       {
        "label": "星",
@@ -494,7 +494,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-27"
+      "date": "2026-12-28"
      }
     },
     {
@@ -515,7 +515,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "2,026"
+       "value": "2,030"
       },
       {
        "label": "初回",
@@ -537,7 +537,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-23"
+      "date": "2026-12-28"
      }
     },
     {
@@ -5157,7 +5157,7 @@
      "label": "公開リポジトリ"
     },
     {
-     "value": "294",
+     "value": "296",
      "label": "コミット"
     },
     {
@@ -5172,7 +5172,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 294
+     "count": 296
     }
    ],
    "works": [
@@ -5238,7 +5238,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "141"
+       "value": "142"
       },
       {
        "label": "初回",
@@ -5256,7 +5256,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-26"
+      "date": "2026-12-27"
      }
     },
     {
@@ -5276,7 +5276,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "92"
+       "value": "93"
       },
       {
        "label": "初回",
@@ -5294,7 +5294,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-26"
+      "date": "2026-12-27"
      }
     },
     {
@@ -6839,11 +6839,11 @@
    "intro": "触って、比べて、置いてあるもの。自作言語で鳴らした音（almide-audio-poc）と書いたトレーシング（almide-otel-demo）、Go の版ごとの書き方くらべ（go1.26-vs-go1.27・go1.27-vs-almide）、そして言語・フレームワークごとの雛形と習作。捨てずに残してあるのは、次に同じ壁に当たったときの記録として役に立つからです。",
    "figures": [
     {
-     "value": "46",
+     "value": "42",
      "label": "公開リポジトリ"
     },
     {
-     "value": "782",
+     "value": "774",
      "label": "コミット"
     },
     {
@@ -6874,7 +6874,7 @@
     },
     {
      "name": "2026",
-     "count": 633
+     "count": 625
     }
    ],
    "works": [
@@ -7104,7 +7104,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "190"
+       "value": "191"
       },
       {
        "label": "初回",
@@ -7118,7 +7118,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-26"
+      "date": "2026-12-27"
      }
     },
     {
@@ -7225,9 +7225,43 @@
     },
     {
      "image": "",
+     "id": "O6lvl4/wasm-atlas",
+     "title": "wasm-atlas",
+     "titleEn": "The 110 items of the Wasm Platform Atlas, implemented and checked one by one, with Almide and Nautra",
+     "date": "2026年12月",
+     "format": "JavaScript",
+     "credit": "O6lvl4",
+     "url": "https://github.com/O6lvl4/wasm-atlas",
+     "tags": [
+      "JavaScript",
+      "Almide",
+      "Shell"
+     ],
+     "stats": [
+      {
+       "label": "コミット",
+       "value": "15"
+      },
+      {
+       "label": "初回",
+       "value": "2026年12月"
+      }
+     ],
+     "links": [
+      {
+       "label": "リポジトリ",
+       "href": "https://github.com/O6lvl4/wasm-atlas"
+      }
+     ],
+     "order": {
+      "date": "2026-12-28"
+     }
+    },
+    {
+     "image": "",
      "id": "O6lvl4/alawk",
      "title": "alawk",
-     "titleEn": "awk written in Almide: one source, a native program and a WebAssembly module",
+     "titleEn": "AlmideでPOSIX awkを実装する処理系",
      "date": "2026年12月",
      "format": "Almide",
      "credit": "O6lvl4",
@@ -7261,7 +7295,7 @@
      "image": "",
      "id": "O6lvl4/aljq",
      "title": "aljq",
-     "titleEn": "jq filters in Almide, checked against the original jq",
+     "titleEn": "jqのフィルター処理でAlmideを検証する実装",
      "date": "2026年12月",
      "format": "Almide",
      "credit": "O6lvl4",
@@ -7363,7 +7397,7 @@
      "image": "",
      "id": "O6lvl4/ruby-kaigi-kaigi-2027-nautra",
      "title": "ruby-kaigi-kaigi-2027-nautra",
-     "titleEn": "RubyKaigiKaigi 2027 の Rails アプリを、公式の Ruby イメージのまま Nautra でブラウザ内で動かす",
+     "titleEn": "非公式RubyKaigiKaigiガイドをNautraで動かすRails試作",
      "date": "2026年12月",
      "format": "JavaScript",
      "credit": "O6lvl4",
@@ -7376,7 +7410,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "4"
+       "value": "5"
       },
       {
        "label": "初回",
@@ -7390,197 +7424,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-26"
-     }
-    },
-    {
-     "image": "",
-     "id": "O6lvl4/sandbox-nautra",
-     "title": "sandbox-nautra",
-     "titleEn": "WordPress, Rails, Django and Next.js from their Linux images, running in a browser tab on Nautra. No server.",
-     "date": "2026年12月",
-     "format": "JavaScript",
-     "credit": "O6lvl4",
-     "url": "https://github.com/O6lvl4/sandbox-nautra",
-     "tags": [
-      "JavaScript",
-      "CSS",
-      "HTML"
-     ],
-     "stats": [
-      {
-       "label": "コミット",
-       "value": "4"
-      },
-      {
-       "label": "初回",
-       "value": "2026年12月"
-      }
-     ],
-     "links": [
-      {
-       "label": "リポジトリ",
-       "href": "https://github.com/O6lvl4/sandbox-nautra"
-      },
-      {
-       "label": "サイト",
-       "href": "https://o6lvl4.github.io/sandbox-nautra/"
-      }
-     ],
-     "order": {
-      "date": "2026-12-26"
-     }
-    },
-    {
-     "image": "",
-     "id": "O6lvl4/sandbox-nautra-django",
-     "title": "sandbox-nautra-django",
-     "titleEn": "Django + SQLite from its Linux image, running in a browser tab on Nautra. No server.",
-     "date": "2026年12月",
-     "format": "JavaScript",
-     "credit": "O6lvl4",
-     "url": "https://github.com/O6lvl4/sandbox-nautra-django",
-     "tags": [
-      "JavaScript",
-      "CSS",
-      "Python"
-     ],
-     "stats": [
-      {
-       "label": "コミット",
-       "value": "5"
-      },
-      {
-       "label": "初回",
-       "value": "2026年12月"
-      }
-     ],
-     "links": [
-      {
-       "label": "リポジトリ",
-       "href": "https://github.com/O6lvl4/sandbox-nautra-django"
-      },
-      {
-       "label": "サイト",
-       "href": "https://o6lvl4.github.io/sandbox-nautra-django/"
-      }
-     ],
-     "order": {
-      "date": "2026-12-26"
-     }
-    },
-    {
-     "image": "",
-     "id": "O6lvl4/sandbox-nautra-nextjs",
-     "title": "sandbox-nautra-nextjs",
-     "titleEn": "Next.js + SQLite from its Linux image, running in a browser tab on Nautra. No server.",
-     "date": "2026年12月",
-     "format": "JavaScript",
-     "credit": "O6lvl4",
-     "url": "https://github.com/O6lvl4/sandbox-nautra-nextjs",
-     "tags": [
-      "JavaScript",
-      "CSS",
-      "HTML"
-     ],
-     "stats": [
-      {
-       "label": "コミット",
-       "value": "5"
-      },
-      {
-       "label": "初回",
-       "value": "2026年12月"
-      }
-     ],
-     "links": [
-      {
-       "label": "リポジトリ",
-       "href": "https://github.com/O6lvl4/sandbox-nautra-nextjs"
-      },
-      {
-       "label": "サイト",
-       "href": "https://o6lvl4.github.io/sandbox-nautra-nextjs/"
-      }
-     ],
-     "order": {
-      "date": "2026-12-26"
-     }
-    },
-    {
-     "image": "",
-     "id": "O6lvl4/sandbox-nautra-rails",
-     "title": "sandbox-nautra-rails",
-     "titleEn": "Rails + SQLite from its Linux image, running in a browser tab on Nautra. No server.",
-     "date": "2026年12月",
-     "format": "JavaScript",
-     "credit": "O6lvl4",
-     "url": "https://github.com/O6lvl4/sandbox-nautra-rails",
-     "tags": [
-      "JavaScript",
-      "CSS",
-      "Ruby"
-     ],
-     "stats": [
-      {
-       "label": "コミット",
-       "value": "5"
-      },
-      {
-       "label": "初回",
-       "value": "2026年12月"
-      }
-     ],
-     "links": [
-      {
-       "label": "リポジトリ",
-       "href": "https://github.com/O6lvl4/sandbox-nautra-rails"
-      },
-      {
-       "label": "サイト",
-       "href": "https://o6lvl4.github.io/sandbox-nautra-rails/"
-      }
-     ],
-     "order": {
-      "date": "2026-12-26"
-     }
-    },
-    {
-     "image": "",
-     "id": "O6lvl4/sandbox-nautra-wordpress",
-     "title": "sandbox-nautra-wordpress",
-     "titleEn": "WordPress + SQLite from its Linux image, running in a browser tab on Nautra. No server.",
-     "date": "2026年12月",
-     "format": "JavaScript",
-     "credit": "O6lvl4",
-     "url": "https://github.com/O6lvl4/sandbox-nautra-wordpress",
-     "tags": [
-      "JavaScript",
-      "CSS",
-      "PHP"
-     ],
-     "stats": [
-      {
-       "label": "コミット",
-       "value": "6"
-      },
-      {
-       "label": "初回",
-       "value": "2026年12月"
-      }
-     ],
-     "links": [
-      {
-       "label": "リポジトリ",
-       "href": "https://github.com/O6lvl4/sandbox-nautra-wordpress"
-      },
-      {
-       "label": "サイト",
-       "href": "https://o6lvl4.github.io/sandbox-nautra-wordpress/"
-      }
-     ],
-     "order": {
-      "date": "2026-12-26"
+      "date": "2026-12-27"
      }
     },
     {
