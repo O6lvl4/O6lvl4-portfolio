@@ -5718,5 +5718,31 @@
     "在标签页撰写并发布文章"
    ]
   }
+ },
+ "O6lvl4/wasm-atlas": {
+  "ja": {
+   "what": "Wasm Platform Atlasの110項目を実装・検証する実験集",
+   "points": [
+    "Almideで計算核をWasmに変換",
+    "Nautraによる配布と実行",
+    "項目別の達成条件と検査記録"
+   ]
+  },
+  "en": {
+   "what": "An experiment suite for implementing and checking the 110 Wasm Platform Atlas items.",
+   "points": [
+    "Almide kernels compiled to Wasm",
+    "Distribution and execution with Nautra",
+    "Per-item criteria and recorded evidence"
+   ]
+  },
+  "zh": {
+   "what": "Wasm技术图谱110项的实现与验证实验集",
+   "points": [
+    "Almide生成Wasm计算核",
+    "Nautra分发与执行",
+    "逐项验收条件与证据记录"
+   ]
+  }
  }
 }
