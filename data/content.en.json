@@ -12,7 +12,7 @@
   "name": "O6lvl4",
   "realName": "Hiromi Motodera",
   "nameEn": "PUBLIC WORK",
-  "life": "206 repos",
+  "life": "205 repos",
   "avatar": "assets/avatar.png",
   "role": "Building developer tools, from the language up.",
   "ogham": {
@@ -105,9 +105,9 @@
   "first": true
  },
  "home": {
-  "kicker": "206 public repositories",
+  "kicker": "205 public repositories",
   "lead": "I build Almide and tools for the people and agents writing code.",
-  "note": "206 public repositories, side by side. Each plate is drawn from the project itself: the preview its author set for it, its site as it renders, its command as it answers, or what its README says it does.",
+  "note": "205 public repositories, side by side. Each plate is drawn from the project itself: the preview its author set for it, its site as it renders, its command as it answers, or what its README says it does.",
   "description": "I build the tools I work with, starting with the language itself — Almide, and the code readers, agent runtimes and LLM groundwork that run on it."
  },
  "landing": {
@@ -142,8 +142,8 @@
   "timeline": [
    {
     "period": "2026",
-    "title": "173 started",
-    "lead": "almide, porta, als, sprid and 169 more",
+    "title": "172 started",
+    "lead": "almide, porta, als, sprid and 168 more",
     "tags": [
      "Rust",
      "Almide"
@@ -218,7 +218,7 @@
    },
    {
     "key": "Last touched",
-    "value": "wasm-atlas · Dec 2026"
+    "value": "cyber-incident-chronicle · Dec 2026"
    },
    {
     "key": "Written in Almide",
@@ -233,15 +233,15 @@
   ],
   "figures": [
    {
-    "value": "206",
+    "value": "205",
     "label": "Repositories"
    },
    {
-    "value": "29,802",
+    "value": "29,751",
     "label": "Commits"
    },
    {
-    "value": "18",
+    "value": "17",
     "label": "Languages"
    },
    {
@@ -311,11 +311,6 @@
     "color": "#000080"
    },
    {
-    "name": "Racket",
-    "count": 1,
-    "color": "#3c5caa"
-   },
-   {
     "name": "Zig",
     "count": 1,
     "color": "#ec915c"
@@ -342,7 +337,7 @@
   "orgs": [
    {
     "name": "O6lvl4",
-    "count": 132
+    "count": 131
    },
    {
     "name": "almide",
@@ -364,13 +359,13 @@
   "orgCommits": [
    {
     "name": "almide",
-    "count": 25436,
+    "count": 25490,
     "of": 36
    },
    {
     "name": "O6lvl4",
-    "count": 3491,
-    "of": 132
+    "count": 3386,
+    "of": 131
    },
    {
     "name": "almide-graphics",
@@ -407,7 +402,7 @@
    },
    {
     "name": "2026",
-    "count": 29557
+    "count": 29506
    }
   ]
  },
@@ -419,15 +414,15 @@
    "intro": "Almide itself — a statically-typed language — and everything around it: the normative semantics with its conformance corpus (als), one source of truth for the grammar (almide-grammar) and the parsers built from it (parsegen, tree-sitter-almide), editor support (vscode-almide), exports to other languages and to WASM (almide-bindgen, almide-wasm-bindgen, almide-lander), the documentation and the playground, and a ground that measures every day how much generated code survives being modified (almide-dojo). Arlk is a proof language written in Almide that tracks a theorem's assumptions. wyve, written in Racket, puts static semantics above LLVM IR and asks the optimizer to record its contracts.",
    "figures": [
     {
-     "value": "26",
+     "value": "25",
      "label": "Repositories"
     },
     {
-     "value": "25,115",
+     "value": "25,060",
      "label": "Commits"
     },
     {
-     "value": "7",
+     "value": "6",
      "label": "Languages"
     },
     {
@@ -438,7 +433,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 25115
+     "count": 25060
     }
    ],
    "works": [
@@ -468,7 +463,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "21,266"
+       "value": "21,315"
       },
       {
        "label": "Started",
@@ -515,7 +510,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "2,030"
+       "value": "2,034"
       },
       {
        "label": "Started",
@@ -581,48 +576,6 @@
      ],
      "order": {
       "date": "2026-12-13"
-     }
-    },
-    {
-     "image": "",
-     "id": "O6lvl4/wyve",
-     "title": "wyve",
-     "titleEn": "A static semantics language above LLVM IR for writing verified contracts for the optimizer.",
-     "date": "Jun 2026",
-     "format": "Racket",
-     "credit": "O6lvl4",
-     "url": "https://github.com/O6lvl4/wyve",
-     "tags": [
-      "Racket",
-      "C",
-      "Lean"
-     ],
-     "stats": [
-      {
-       "label": "Commits",
-       "value": "109"
-      },
-      {
-       "label": "Started",
-       "value": "Jun 2026"
-      },
-      {
-       "label": "Release",
-       "value": "v0.0.7"
-      },
-      {
-       "label": "Stars",
-       "value": "1"
-      }
-     ],
-     "links": [
-      {
-       "label": "Repository",
-       "href": "https://github.com/O6lvl4/wyve"
-      }
-     ],
-     "order": {
-      "date": "2026-06-09"
      }
     },
     {
@@ -728,7 +681,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "668"
+       "value": "669"
       },
       {
        "label": "Started",
@@ -746,7 +699,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-25"
+      "date": "2026-12-28"
      }
     },
     {
@@ -1983,6 +1936,56 @@
      }
     },
     {
+     "image": "plates/shared/O6lvl4/comide.jpg",
+     "readme": {
+      "lead": "A coding agent in the terminal, in the line of Claude Code, Codex and Aider",
+      "points": [
+       "Decides what to look at and what to change; golemide makes the edit and runs the tests",
+       "Its tools are programs that already exist: hew, gramide, golemide, ctxgate",
+       "Runs on Cloudflare, any OpenAI-compatible service, Anthropic, Gemini, a local server or your Claude login"
+      ]
+     },
+     "id": "O6lvl4/comide",
+     "title": "comide",
+     "titleEn": "A coding agent in the terminal, in the line of Claude Code, Codex and Aider",
+     "date": "Dec 2026",
+     "format": "Almide",
+     "credit": "O6lvl4",
+     "url": "https://github.com/O6lvl4/comide",
+     "tags": [
+      "Almide",
+      "Shell",
+      "Python"
+     ],
+     "stats": [
+      {
+       "label": "Commits",
+       "value": "147"
+      },
+      {
+       "label": "Started",
+       "value": "Sep 2026"
+      },
+      {
+       "label": "Tag",
+       "value": "v0.5.0"
+      },
+      {
+       "label": "Stars",
+       "value": "1"
+      }
+     ],
+     "links": [
+      {
+       "label": "Repository",
+       "href": "https://github.com/O6lvl4/comide"
+      }
+     ],
+     "order": {
+      "date": "2026-12-24"
+     }
+    },
+    {
      "image": "plates/shared/O6lvl4/codopsy.jpg",
      "readme": {
       "lead": "Static analysis that scores 35 languages on one scale",
@@ -2154,52 +2157,6 @@
      ],
      "order": {
       "date": "2026-12-20"
-     }
-    },
-    {
-     "image": "plates/shared/O6lvl4/comide.jpg",
-     "readme": {
-      "lead": "A coding agent in the terminal, in the line of Claude Code, Codex and Aider",
-      "points": [
-       "Decides what to look at and what to change; golemide makes the edit and runs the tests",
-       "Its tools are programs that already exist: hew, gramide, golemide, ctxgate",
-       "Runs on Cloudflare, any OpenAI-compatible service, Anthropic, Gemini, a local server or your Claude login"
-      ]
-     },
-     "id": "O6lvl4/comide",
-     "title": "comide",
-     "titleEn": "A coding agent in the terminal, in the line of Claude Code, Codex and Aider",
-     "date": "Dec 2026",
-     "format": "Almide",
-     "credit": "O6lvl4",
-     "url": "https://github.com/O6lvl4/comide",
-     "tags": [
-      "Almide",
-      "Shell",
-      "Python"
-     ],
-     "stats": [
-      {
-       "label": "Commits",
-       "value": "147"
-      },
-      {
-       "label": "Started",
-       "value": "Sep 2026"
-      },
-      {
-       "label": "Tag",
-       "value": "v0.5.0"
-      }
-     ],
-     "links": [
-      {
-       "label": "Repository",
-       "href": "https://github.com/O6lvl4/comide"
-      }
-     ],
-     "order": {
-      "date": "2026-12-24"
      }
     },
     {
@@ -4742,7 +4699,7 @@
      "label": "Repositories"
     },
     {
-     "value": "193",
+     "value": "194",
      "label": "Commits"
     },
     {
@@ -4757,7 +4714,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 193
+     "count": 194
     }
    ],
    "works": [
@@ -4928,7 +4885,7 @@
      "id": "O6lvl4/homebrew-tap",
      "title": "homebrew-tap",
      "titleEn": "Homebrew tap distributing @O6lvl4's formulae, including gv and codopsy.",
-     "date": "Oct 2026",
+     "date": "Dec 2026",
      "format": "Python",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/homebrew-tap",
@@ -4941,7 +4898,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "58"
+       "value": "59"
       },
       {
        "label": "Started",
@@ -4955,7 +4912,7 @@
       }
      ],
      "order": {
-      "date": "2026-10-08"
+      "date": "2026-12-28"
      }
     }
    ]
@@ -5157,7 +5114,7 @@
      "label": "Repositories"
     },
     {
-     "value": "296",
+     "value": "298",
      "label": "Commits"
     },
     {
@@ -5172,7 +5129,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 296
+     "count": 298
     }
    ],
    "works": [
@@ -5238,7 +5195,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "142"
+       "value": "143"
       },
       {
        "label": "Started",
@@ -5256,7 +5213,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-27"
+      "date": "2026-12-28"
      }
     },
     {
@@ -5276,7 +5233,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "93"
+       "value": "94"
       },
       {
        "label": "Started",
@@ -5294,7 +5251,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-27"
+      "date": "2026-12-28"
      }
     },
     {
@@ -6843,7 +6800,7 @@
      "label": "Repositories"
     },
     {
-     "value": "774",
+     "value": "775",
      "label": "Commits"
     },
     {
@@ -6874,7 +6831,7 @@
     },
     {
      "name": "2026",
-     "count": 625
+     "count": 626
     }
    ],
    "works": [
@@ -7104,7 +7061,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "191"
+       "value": "192"
       },
       {
        "label": "Started",
@@ -7118,7 +7075,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-27"
+      "date": "2026-12-28"
      }
     },
     {
@@ -7227,7 +7184,7 @@
      "image": "",
      "id": "O6lvl4/wasm-atlas",
      "title": "wasm-atlas",
-     "titleEn": "The 110 items of the Wasm Platform Atlas, implemented and checked one by one, with Almide and Nautra",
+     "titleEn": "An experiment suite for implementing and checking the 110 Wasm Platform Atlas items.",
      "date": "Dec 2026",
      "format": "JavaScript",
      "credit": "O6lvl4",

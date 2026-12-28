@@ -71,6 +71,36 @@
   "score": 18.5
  },
  {
+  "full": "O6lvl4/comide",
+  "owner": "O6lvl4",
+  "name": "comide",
+  "url": "https://github.com/O6lvl4/comide",
+  "lead": "A coding agent in the terminal, in the line of Claude Code, Codex and Aider, that hands its code changes to golemide. Written in Almide.",
+  "language": "Almide",
+  "languages": [
+   "Almide",
+   "Shell",
+   "Python"
+  ],
+  "stars": 1,
+  "commits": 147,
+  "years": {
+   "2026": 147
+  },
+  "first": "2026-09-12",
+  "last": "2026-12-24",
+  "tag": "v0.5.0",
+  "license": "NOASSERTION",
+  "topics": [],
+  "og": "https://repository-images.githubusercontent.com/1367251930/f2ab7a00-0410-481a-b1f4-015143856385",
+  "plate": "og",
+  "sample": {
+   "lang": "sh",
+   "code": "comide                                # a conversation in this directory; /exit to leave\ncomide run \"fix the flaky tests\"      # one request, answered, then exit\ncomide --yes --root ../project        # run shell and verify commands without asking\ncomide errand \"make the build pass\"   # one task worked to the end in a terminal, unattended"
+  },
+  "score": 16.9
+ },
+ {
   "full": "O6lvl4/codopsy",
   "owner": "O6lvl4",
   "name": "codopsy",
@@ -152,40 +182,6 @@
    "code": "# Clone the repository\ngit clone https://github.com/yourusername/ccgrid.git\ncd ccgrid\n\n# Install dependencies\nnpm install\n\n# Start development servers (server + web in parallel)\nnpm run dev"
   },
   "score": 14.4
- },
- {
-  "full": "O6lvl4/wyve",
-  "owner": "O6lvl4",
-  "name": "wyve",
-  "url": "https://github.com/O6lvl4/wyve",
-  "lead": "Contracts for the optimizer — a static semantics language one layer above LLVM IR",
-  "language": "Racket",
-  "languages": [
-   "Racket",
-   "C",
-   "Lean"
-  ],
-  "stars": 1,
-  "commits": 109,
-  "years": {
-   "2026": 109
-  },
-  "first": "2026-06-07",
-  "last": "2026-06-09",
-  "tag": "v0.0.7",
-  "release": {
-   "tag": "v0.0.7",
-   "url": "https://github.com/O6lvl4/wyve/releases/tag/v0.0.7",
-   "publishedAt": "2026-06-08T10:16:59Z"
-  },
-  "topics": [],
-  "og": "https://repository-images.githubusercontent.com/1261968749/4f895126-7610-437b-b8db-04d412b40ccd",
-  "plate": "og",
-  "sample": {
-   "lang": "objc",
-   "code": "@effect(reads(x, y), writes(y))\n@vectorize(require, width: 8)\n+ (void)saxpy:(float)a\n            x:(@noalias const float *)x\n            y:(@noalias float *)y\n        count:(usize)n;"
-  },
-  "score": 14.2
  },
  {
   "full": "O6lvl4/gformiac",
@@ -389,36 +385,6 @@
    "code": "almide install github.com/O6lvl4/gramide-cli --name gramide      # one native binary → ~/.local/bin/gramide"
   },
   "score": 12.2
- },
- {
-  "full": "O6lvl4/comide",
-  "owner": "O6lvl4",
-  "name": "comide",
-  "url": "https://github.com/O6lvl4/comide",
-  "lead": "A coding agent in the terminal, in the line of Claude Code, Codex and Aider, that hands its code changes to golemide. Written in Almide.",
-  "language": "Almide",
-  "languages": [
-   "Almide",
-   "Shell",
-   "Python"
-  ],
-  "stars": 0,
-  "commits": 147,
-  "years": {
-   "2026": 147
-  },
-  "first": "2026-09-12",
-  "last": "2026-12-24",
-  "tag": "v0.5.0",
-  "license": "NOASSERTION",
-  "topics": [],
-  "og": "https://repository-images.githubusercontent.com/1367251930/f2ab7a00-0410-481a-b1f4-015143856385",
-  "plate": "og",
-  "sample": {
-   "lang": "sh",
-   "code": "comide                                # a conversation in this directory; /exit to leave\ncomide run \"fix the flaky tests\"      # one request, answered, then exit\ncomide --yes --root ../project        # run shell and verify commands without asking\ncomide errand \"make the build pass\"   # one task worked to the end in a terminal, unattended"
-  },
-  "score": 11.9
  },
  {
   "full": "O6lvl4/gramide-almide",
@@ -1219,12 +1185,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 191,
+  "commits": 192,
   "years": {
-   "2026": 191
+   "2026": 192
   },
   "first": "2026-10-07",
-  "last": "2026-12-27",
+  "last": "2026-12-28",
   "topics": [],
   "plate": "code",
   "sample": {
@@ -1378,19 +1344,19 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 142,
+  "commits": 143,
   "years": {
-   "2026": 142
+   "2026": 143
   },
   "first": "2026-09-07",
-  "last": "2026-12-27",
+  "last": "2026-12-28",
   "topics": [],
   "plate": "site",
   "sample": {
    "lang": "ts",
    "code": "// src/data/events/2024/si.ts\n{\n  id: 'si-11', threadId: 'si', date: '2024-02-24', weight: 2,\n  title: 'TSMC熊本 JASM第1工場 開所式',\n  body: '…',\n  source: 'TSMC プレスリリース',\n  sourceUrl: 'https://pr.tsmc.com/...',\n  sourceTier: 'primary',\n}"
   },
-  "score": 7.8
+  "score": 7.9
  },
  {
   "full": "O6lvl4/gv",
@@ -1772,12 +1738,12 @@
    "Python"
   ],
   "stars": 0,
-  "commits": 93,
+  "commits": 94,
   "years": {
-   "2026": 93
+   "2026": 94
   },
   "first": "2026-09-14",
-  "last": "2026-12-27",
+  "last": "2026-12-28",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -1832,12 +1798,12 @@
    "Ruby"
   ],
   "stars": 0,
-  "commits": 58,
+  "commits": 59,
   "years": {
-   "2026": 58
+   "2026": 59
   },
   "first": "2026-04-27",
-  "last": "2026-10-08",
+  "last": "2026-12-28",
   "topics": [
    "developer-tools",
    "golang",
@@ -3872,9 +3838,9 @@
    "Shell"
   ],
   "stars": 41,
-  "commits": 21266,
+  "commits": 21315,
   "years": {
-   "2026": 21266
+   "2026": 21315
   },
   "first": "2026-03-07",
   "last": "2026-12-28",
@@ -3961,9 +3927,9 @@
    "Python"
   ],
   "stars": 1,
-  "commits": 2030,
+  "commits": 2034,
   "years": {
-   "2026": 2030
+   "2026": 2034
   },
   "first": "2026-03-07",
   "last": "2026-12-28",
@@ -4133,12 +4099,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 668,
+  "commits": 669,
   "years": {
-   "2026": 668
+   "2026": 669
   },
   "first": "2026-04-12",
-  "last": "2026-12-25",
+  "last": "2026-12-28",
   "license": "MIT",
   "topics": [
    "almide",

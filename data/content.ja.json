@@ -12,7 +12,7 @@
   "name": "O6lvl4",
   "realName": "本寺 広海",
   "nameEn": "PUBLIC WORK",
-  "life": "206 repos",
+  "life": "205 repos",
   "avatar": "assets/avatar.png",
   "role": "開発の道具を、言語からつくる。",
   "ogham": {
@@ -105,9 +105,9 @@
   "first": true
  },
  "home": {
-  "kicker": "公開リポジトリ 206 件",
+  "kicker": "公開リポジトリ 205 件",
   "lead": "Almideと、コードを書く人やエージェントのための道具を開発しています。",
-  "note": "公開リポジトリ 206 件を並べた頁です。各プロジェクトの図版は、作者が設定したプレビュー画像・そのサイトの画面・コマンドの出力・README の要約から作りました。",
+  "note": "公開リポジトリ 205 件を並べた頁です。各プロジェクトの図版は、作者が設定したプレビュー画像・そのサイトの画面・コマンドの出力・README の要約から作りました。",
   "description": "必要な道具を、言語からつくるプログラマーです。静的型付け言語 Almide を設計し、その上でコードを読む道具からエージェントの実行環境までつくっています。"
  },
  "landing": {
@@ -142,8 +142,8 @@
   "timeline": [
    {
     "period": "2026年",
-    "title": "173件を始めた",
-    "lead": "almide、porta、als、sprid ほか169件",
+    "title": "172件を始めた",
+    "lead": "almide、porta、als、sprid ほか168件",
     "tags": [
      "Rust",
      "Almide"
@@ -218,7 +218,7 @@
    },
    {
     "key": "直近の更新",
-    "value": "wasm-atlas · 2026年12月"
+    "value": "cyber-incident-chronicle · 2026年12月"
    },
    {
     "key": "Almide で書いた割合",
@@ -233,15 +233,15 @@
   ],
   "figures": [
    {
-    "value": "206",
+    "value": "205",
     "label": "公開リポジトリ"
    },
    {
-    "value": "29,802",
+    "value": "29,751",
     "label": "コミット"
    },
    {
-    "value": "18",
+    "value": "17",
     "label": "言語"
    },
    {
@@ -311,11 +311,6 @@
     "color": "#000080"
    },
    {
-    "name": "Racket",
-    "count": 1,
-    "color": "#3c5caa"
-   },
-   {
     "name": "Zig",
     "count": 1,
     "color": "#ec915c"
@@ -342,7 +337,7 @@
   "orgs": [
    {
     "name": "O6lvl4",
-    "count": 132
+    "count": 131
    },
    {
     "name": "almide",
@@ -364,13 +359,13 @@
   "orgCommits": [
    {
     "name": "almide",
-    "count": 25436,
+    "count": 25490,
     "of": 36
    },
    {
     "name": "O6lvl4",
-    "count": 3491,
-    "of": 132
+    "count": 3386,
+    "of": 131
    },
    {
     "name": "almide-graphics",
@@ -407,7 +402,7 @@
    },
    {
     "name": "2026",
-    "count": 29557
+    "count": 29506
    }
   ]
  },
@@ -419,15 +414,15 @@
    "intro": "静的型付けの言語 Almide 本体と、その周り。規範的な意味論と適合性コーパス（als）、文法の一元管理（almide-grammar）とそこから作るパーサ（parsegen・tree-sitter-almide）、エディタ支援（vscode-almide）、他言語と WASM への書き出し（almide-bindgen・almide-wasm-bindgen・almide-lander）、ドキュメントと playground、そして生成コードが直されても壊れない率を毎日測る場（almide-dojo）。Almideで書いた証明言語Arlkもここに含みます。wyveは、LLVM IRの一層上に静的な意味論を置き、最適化器に契約を書かせるRacket製の言語です。",
    "figures": [
     {
-     "value": "26",
+     "value": "25",
      "label": "公開リポジトリ"
     },
     {
-     "value": "25,115",
+     "value": "25,060",
      "label": "コミット"
     },
     {
-     "value": "7",
+     "value": "6",
      "label": "言語"
     },
     {
@@ -438,7 +433,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 25115
+     "count": 25060
     }
    ],
    "works": [
@@ -468,7 +463,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "21,266"
+       "value": "21,315"
       },
       {
        "label": "初回",
@@ -515,7 +510,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "2,030"
+       "value": "2,034"
       },
       {
        "label": "初回",
@@ -581,48 +576,6 @@
      ],
      "order": {
       "date": "2026-12-13"
-     }
-    },
-    {
-     "image": "",
-     "id": "O6lvl4/wyve",
-     "title": "wyve",
-     "titleEn": "LLVM IRの一層上でオプティマイザ向け契約を書く静的意味論言語",
-     "date": "2026年6月",
-     "format": "Racket",
-     "credit": "O6lvl4",
-     "url": "https://github.com/O6lvl4/wyve",
-     "tags": [
-      "Racket",
-      "C",
-      "Lean"
-     ],
-     "stats": [
-      {
-       "label": "コミット",
-       "value": "109"
-      },
-      {
-       "label": "初回",
-       "value": "2026年6月"
-      },
-      {
-       "label": "リリース",
-       "value": "v0.0.7"
-      },
-      {
-       "label": "星",
-       "value": "1"
-      }
-     ],
-     "links": [
-      {
-       "label": "リポジトリ",
-       "href": "https://github.com/O6lvl4/wyve"
-      }
-     ],
-     "order": {
-      "date": "2026-06-09"
      }
     },
     {
@@ -728,7 +681,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "668"
+       "value": "669"
       },
       {
        "label": "初回",
@@ -746,7 +699,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-25"
+      "date": "2026-12-28"
      }
     },
     {
@@ -1983,6 +1936,56 @@
      }
     },
     {
+     "image": "plates/shared/O6lvl4/comide.jpg",
+     "readme": {
+      "lead": "ターミナルで対話するコーディングエージェント。Claude Code、Codex、Aider の系譜",
+      "points": [
+       "何を見て何を変えるかを決め、編集とテストは golemide に任せる",
+       "道具はすでにあるプログラム：hew・gramide・golemide・ctxgate",
+       "Cloudflare・OpenAI 互換・Anthropic・Gemini・ローカル、どのモデルでも動く"
+      ]
+     },
+     "id": "O6lvl4/comide",
+     "title": "comide",
+     "titleEn": "ターミナルで対話するコーディングエージェント。Claude Code、Codex、Aider の系譜",
+     "date": "2026年12月",
+     "format": "Almide",
+     "credit": "O6lvl4",
+     "url": "https://github.com/O6lvl4/comide",
+     "tags": [
+      "Almide",
+      "Shell",
+      "Python"
+     ],
+     "stats": [
+      {
+       "label": "コミット",
+       "value": "147"
+      },
+      {
+       "label": "初回",
+       "value": "2026年9月"
+      },
+      {
+       "label": "タグ",
+       "value": "v0.5.0"
+      },
+      {
+       "label": "星",
+       "value": "1"
+      }
+     ],
+     "links": [
+      {
+       "label": "リポジトリ",
+       "href": "https://github.com/O6lvl4/comide"
+      }
+     ],
+     "order": {
+      "date": "2026-12-24"
+     }
+    },
+    {
      "image": "plates/shared/O6lvl4/codopsy.jpg",
      "readme": {
       "lead": "35言語のコードを、ひとつの物差しで採点する",
@@ -2154,52 +2157,6 @@
      ],
      "order": {
       "date": "2026-12-20"
-     }
-    },
-    {
-     "image": "plates/shared/O6lvl4/comide.jpg",
-     "readme": {
-      "lead": "ターミナルで対話するコーディングエージェント。Claude Code、Codex、Aider の系譜",
-      "points": [
-       "何を見て何を変えるかを決め、編集とテストは golemide に任せる",
-       "道具はすでにあるプログラム：hew・gramide・golemide・ctxgate",
-       "Cloudflare・OpenAI 互換・Anthropic・Gemini・ローカル、どのモデルでも動く"
-      ]
-     },
-     "id": "O6lvl4/comide",
-     "title": "comide",
-     "titleEn": "ターミナルで対話するコーディングエージェント。Claude Code、Codex、Aider の系譜",
-     "date": "2026年12月",
-     "format": "Almide",
-     "credit": "O6lvl4",
-     "url": "https://github.com/O6lvl4/comide",
-     "tags": [
-      "Almide",
-      "Shell",
-      "Python"
-     ],
-     "stats": [
-      {
-       "label": "コミット",
-       "value": "147"
-      },
-      {
-       "label": "初回",
-       "value": "2026年9月"
-      },
-      {
-       "label": "タグ",
-       "value": "v0.5.0"
-      }
-     ],
-     "links": [
-      {
-       "label": "リポジトリ",
-       "href": "https://github.com/O6lvl4/comide"
-      }
-     ],
-     "order": {
-      "date": "2026-12-24"
      }
     },
     {
@@ -4742,7 +4699,7 @@
      "label": "公開リポジトリ"
     },
     {
-     "value": "193",
+     "value": "194",
      "label": "コミット"
     },
     {
@@ -4757,7 +4714,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 193
+     "count": 194
     }
    ],
    "works": [
@@ -4928,7 +4885,7 @@
      "id": "O6lvl4/homebrew-tap",
      "title": "homebrew-tap",
      "titleEn": "@O6lvl4のHomebrewフォーミュラを配布するtap",
-     "date": "2026年10月",
+     "date": "2026年12月",
      "format": "Python",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/homebrew-tap",
@@ -4941,7 +4898,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "58"
+       "value": "59"
       },
       {
        "label": "初回",
@@ -4955,7 +4912,7 @@
       }
      ],
      "order": {
-      "date": "2026-10-08"
+      "date": "2026-12-28"
      }
     }
    ]
@@ -5157,7 +5114,7 @@
      "label": "公開リポジトリ"
     },
     {
-     "value": "296",
+     "value": "298",
      "label": "コミット"
     },
     {
@@ -5172,7 +5129,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 296
+     "count": 298
     }
    ],
    "works": [
@@ -5238,7 +5195,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "142"
+       "value": "143"
       },
       {
        "label": "初回",
@@ -5256,7 +5213,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-27"
+      "date": "2026-12-28"
      }
     },
     {
@@ -5276,7 +5233,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "93"
+       "value": "94"
       },
       {
        "label": "初回",
@@ -5294,7 +5251,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-27"
+      "date": "2026-12-28"
      }
     },
     {
@@ -6843,7 +6800,7 @@
      "label": "公開リポジトリ"
     },
     {
-     "value": "774",
+     "value": "775",
      "label": "コミット"
     },
     {
@@ -6874,7 +6831,7 @@
     },
     {
      "name": "2026",
-     "count": 625
+     "count": 626
     }
    ],
    "works": [
@@ -7104,7 +7061,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "191"
+       "value": "192"
       },
       {
        "label": "初回",
@@ -7118,7 +7075,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-27"
+      "date": "2026-12-28"
      }
     },
     {
@@ -7227,7 +7184,7 @@
      "image": "",
      "id": "O6lvl4/wasm-atlas",
      "title": "wasm-atlas",
-     "titleEn": "The 110 items of the Wasm Platform Atlas, implemented and checked one by one, with Almide and Nautra",
+     "titleEn": "Wasm Platform Atlasの110項目を実装・検証する実験集",
      "date": "2026年12月",
      "format": "JavaScript",
      "credit": "O6lvl4",

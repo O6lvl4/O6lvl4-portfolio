@@ -12,7 +12,7 @@
   "name": "O6lvl4",
   "realName": "本寺广海",
   "nameEn": "PUBLIC WORK",
-  "life": "206 repos",
+  "life": "205 repos",
   "avatar": "assets/avatar.png",
   "role": "从语言开始，构建开发工具。",
   "ogham": {
@@ -105,9 +105,9 @@
   "first": true
  },
  "home": {
-  "kicker": "公开仓库 206 个",
+  "kicker": "公开仓库 205 个",
   "lead": "我开发Almide，以及供开发者和编程智能体使用的工具。",
-  "note": "这一页并列了 206 个公开仓库。每个图版都取自项目本身：作者设置的预览图、站点的画面、命令的输出，或 README 的摘要。",
+  "note": "这一页并列了 205 个公开仓库。每个图版都取自项目本身：作者设置的预览图、站点的画面、命令的输出，或 README 的摘要。",
   "description": "需要的工具，我从语言开始造。设计静态类型语言 Almide，并在它之上构建读代码的工具、智能体的运行环境和 LLM 的底层设施。"
  },
  "landing": {
@@ -142,8 +142,8 @@
   "timeline": [
    {
     "period": "2026年",
-    "title": "开始了 173 个",
-    "lead": "almide、porta、als、sprid 等 169 个",
+    "title": "开始了 172 个",
+    "lead": "almide、porta、als、sprid 等 168 个",
     "tags": [
      "Rust",
      "Almide"
@@ -218,7 +218,7 @@
    },
    {
     "key": "最近更新",
-    "value": "wasm-atlas · 2026年12月"
+    "value": "cyber-incident-chronicle · 2026年12月"
    },
    {
     "key": "用 Almide 写的比例",
@@ -233,15 +233,15 @@
   ],
   "figures": [
    {
-    "value": "206",
+    "value": "205",
     "label": "公开仓库"
    },
    {
-    "value": "29,802",
+    "value": "29,751",
     "label": "提交"
    },
    {
-    "value": "18",
+    "value": "17",
     "label": "语言"
    },
    {
@@ -311,11 +311,6 @@
     "color": "#000080"
    },
    {
-    "name": "Racket",
-    "count": 1,
-    "color": "#3c5caa"
-   },
-   {
     "name": "Zig",
     "count": 1,
     "color": "#ec915c"
@@ -342,7 +337,7 @@
   "orgs": [
    {
     "name": "O6lvl4",
-    "count": 132
+    "count": 131
    },
    {
     "name": "almide",
@@ -364,13 +359,13 @@
   "orgCommits": [
    {
     "name": "almide",
-    "count": 25436,
+    "count": 25490,
     "of": 36
    },
    {
     "name": "O6lvl4",
-    "count": 3491,
-    "of": 132
+    "count": 3386,
+    "of": 131
    },
    {
     "name": "almide-graphics",
@@ -407,7 +402,7 @@
    },
    {
     "name": "2026",
-    "count": 29557
+    "count": 29506
    }
   ]
  },
@@ -419,15 +414,15 @@
    "intro": "静态类型语言 Almide 本体及其周边：规范语义与一致性语料（als）、统一管理的文法（almide-grammar）与由它生成的解析器（parsegen、tree-sitter-almide）、编辑器支持（vscode-almide）、导出到其他语言与 WASM（almide-bindgen、almide-wasm-bindgen、almide-lander）、文档与 playground，以及每天测量生成代码被改动后存活率的场地（almide-dojo）。Arlk是用Almide编写、追踪定理前提的证明语言。用Racket编写的wyve在LLVM IR之上放置静态语义，让优化器记录契约。",
    "figures": [
     {
-     "value": "26",
+     "value": "25",
      "label": "公开仓库"
     },
     {
-     "value": "25,115",
+     "value": "25,060",
      "label": "提交"
     },
     {
-     "value": "7",
+     "value": "6",
      "label": "语言"
     },
     {
@@ -438,7 +433,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 25115
+     "count": 25060
     }
    ],
    "works": [
@@ -468,7 +463,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "21,266"
+       "value": "21,315"
       },
       {
        "label": "首次",
@@ -515,7 +510,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "2,030"
+       "value": "2,034"
       },
       {
        "label": "首次",
@@ -581,48 +576,6 @@
      ],
      "order": {
       "date": "2026-12-13"
-     }
-    },
-    {
-     "image": "",
-     "id": "O6lvl4/wyve",
-     "title": "wyve",
-     "titleEn": "LLVM IR之上、为优化器编写契约的静态语义语言",
-     "date": "2026年6月",
-     "format": "Racket",
-     "credit": "O6lvl4",
-     "url": "https://github.com/O6lvl4/wyve",
-     "tags": [
-      "Racket",
-      "C",
-      "Lean"
-     ],
-     "stats": [
-      {
-       "label": "提交",
-       "value": "109"
-      },
-      {
-       "label": "首次",
-       "value": "2026年6月"
-      },
-      {
-       "label": "发行版",
-       "value": "v0.0.7"
-      },
-      {
-       "label": "星标",
-       "value": "1"
-      }
-     ],
-     "links": [
-      {
-       "label": "仓库",
-       "href": "https://github.com/O6lvl4/wyve"
-      }
-     ],
-     "order": {
-      "date": "2026-06-09"
      }
     },
     {
@@ -728,7 +681,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "668"
+       "value": "669"
       },
       {
        "label": "首次",
@@ -746,7 +699,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-25"
+      "date": "2026-12-28"
      }
     },
     {
@@ -1983,6 +1936,56 @@
      }
     },
     {
+     "image": "plates/shared/O6lvl4/comide.jpg",
+     "readme": {
+      "lead": "终端里的编码智能体，与 Claude Code、Codex、Aider 一脉相承",
+      "points": [
+       "决定看什么、改什么；编辑与测试交给 golemide",
+       "工具都是现成的程序：hew、gramide、golemide、ctxgate",
+       "可跑在 Cloudflare、OpenAI 兼容服务、Anthropic、Gemini、本地服务器或你的 Claude 登录上"
+      ]
+     },
+     "id": "O6lvl4/comide",
+     "title": "comide",
+     "titleEn": "终端里的编码智能体，与 Claude Code、Codex、Aider 一脉相承",
+     "date": "2026年12月",
+     "format": "Almide",
+     "credit": "O6lvl4",
+     "url": "https://github.com/O6lvl4/comide",
+     "tags": [
+      "Almide",
+      "Shell",
+      "Python"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "147"
+      },
+      {
+       "label": "首次",
+       "value": "2026年9月"
+      },
+      {
+       "label": "标签",
+       "value": "v0.5.0"
+      },
+      {
+       "label": "星标",
+       "value": "1"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/O6lvl4/comide"
+      }
+     ],
+     "order": {
+      "date": "2026-12-24"
+     }
+    },
+    {
      "image": "plates/shared/O6lvl4/codopsy.jpg",
      "readme": {
       "lead": "用同一把尺子，为35种语言的代码打分",
@@ -2154,52 +2157,6 @@
      ],
      "order": {
       "date": "2026-12-20"
-     }
-    },
-    {
-     "image": "plates/shared/O6lvl4/comide.jpg",
-     "readme": {
-      "lead": "终端里的编码智能体，与 Claude Code、Codex、Aider 一脉相承",
-      "points": [
-       "决定看什么、改什么；编辑与测试交给 golemide",
-       "工具都是现成的程序：hew、gramide、golemide、ctxgate",
-       "可跑在 Cloudflare、OpenAI 兼容服务、Anthropic、Gemini、本地服务器或你的 Claude 登录上"
-      ]
-     },
-     "id": "O6lvl4/comide",
-     "title": "comide",
-     "titleEn": "终端里的编码智能体，与 Claude Code、Codex、Aider 一脉相承",
-     "date": "2026年12月",
-     "format": "Almide",
-     "credit": "O6lvl4",
-     "url": "https://github.com/O6lvl4/comide",
-     "tags": [
-      "Almide",
-      "Shell",
-      "Python"
-     ],
-     "stats": [
-      {
-       "label": "提交",
-       "value": "147"
-      },
-      {
-       "label": "首次",
-       "value": "2026年9月"
-      },
-      {
-       "label": "标签",
-       "value": "v0.5.0"
-      }
-     ],
-     "links": [
-      {
-       "label": "仓库",
-       "href": "https://github.com/O6lvl4/comide"
-      }
-     ],
-     "order": {
-      "date": "2026-12-24"
      }
     },
     {
@@ -4742,7 +4699,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "193",
+     "value": "194",
      "label": "提交"
     },
     {
@@ -4757,7 +4714,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 193
+     "count": 194
     }
    ],
    "works": [
@@ -4928,7 +4885,7 @@
      "id": "O6lvl4/homebrew-tap",
      "title": "homebrew-tap",
      "titleEn": "@O6lvl4 的 Homebrew formula 仓库",
-     "date": "2026年10月",
+     "date": "2026年12月",
      "format": "Python",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/homebrew-tap",
@@ -4941,7 +4898,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "58"
+       "value": "59"
       },
       {
        "label": "首次",
@@ -4955,7 +4912,7 @@
       }
      ],
      "order": {
-      "date": "2026-10-08"
+      "date": "2026-12-28"
      }
     }
    ]
@@ -5157,7 +5114,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "296",
+     "value": "298",
      "label": "提交"
     },
     {
@@ -5172,7 +5129,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 296
+     "count": 298
     }
    ],
    "works": [
@@ -5238,7 +5195,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "142"
+       "value": "143"
       },
       {
        "label": "首次",
@@ -5256,7 +5213,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-27"
+      "date": "2026-12-28"
      }
     },
     {
@@ -5276,7 +5233,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "93"
+       "value": "94"
       },
       {
        "label": "首次",
@@ -5294,7 +5251,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-27"
+      "date": "2026-12-28"
      }
     },
     {
@@ -6843,7 +6800,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "774",
+     "value": "775",
      "label": "提交"
     },
     {
@@ -6874,7 +6831,7 @@
     },
     {
      "name": "2026",
-     "count": 625
+     "count": 626
     }
    ],
    "works": [
@@ -7104,7 +7061,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "191"
+       "value": "192"
       },
       {
        "label": "首次",
@@ -7118,7 +7075,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-27"
+      "date": "2026-12-28"
      }
     },
     {
@@ -7227,7 +7184,7 @@
      "image": "",
      "id": "O6lvl4/wasm-atlas",
      "title": "wasm-atlas",
-     "titleEn": "The 110 items of the Wasm Platform Atlas, implemented and checked one by one, with Almide and Nautra",
+     "titleEn": "Wasm技术图谱110项的实现与验证实验集",
      "date": "2026年12月",
      "format": "JavaScript",
      "credit": "O6lvl4",
