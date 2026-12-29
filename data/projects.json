@@ -1185,19 +1185,19 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 192,
+  "commits": 193,
   "years": {
-   "2026": 192
+   "2026": 193
   },
   "first": "2026-10-07",
-  "last": "2026-12-28",
+  "last": "2026-12-29",
   "topics": [],
   "plate": "code",
   "sample": {
    "lang": "sh",
    "code": "pnpm install --frozen-lockfile\npnpm data:prepare    # 初回は固定公開ソースを取得・再生成し、ハッシュと全件分母を検証\npnpm dev\npnpm check           # データ検証、単体テスト、型チェック、production build\npnpm quality         # codopsyによる品質検査（codopsyの導入が必要）\npnpm exec playwright install --with-deps chromium webkit\npnpm preview --host 127.0.0.1 --port 4173\npnpm test:ui         # 別ターミナルで実行\npnpm perf            # Pixel 5相当のフリック性能予算"
   },
-  "score": 8.8
+  "score": 8.9
  },
  {
   "full": "O6lvl4/archgopher",
@@ -1344,12 +1344,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 143,
+  "commits": 144,
   "years": {
-   "2026": 143
+   "2026": 144
   },
   "first": "2026-09-07",
-  "last": "2026-12-28",
+  "last": "2026-12-29",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -1738,12 +1738,12 @@
    "Python"
   ],
   "stars": 0,
-  "commits": 94,
+  "commits": 95,
   "years": {
-   "2026": 94
+   "2026": 95
   },
   "first": "2026-09-14",
-  "last": "2026-12-28",
+  "last": "2026-12-29",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -1798,12 +1798,12 @@
    "Ruby"
   ],
   "stars": 0,
-  "commits": 59,
+  "commits": 60,
   "years": {
-   "2026": 59
+   "2026": 60
   },
   "first": "2026-04-27",
-  "last": "2026-12-28",
+  "last": "2026-12-29",
   "topics": [
    "developer-tools",
    "golang",
@@ -3838,12 +3838,12 @@
    "Shell"
   ],
   "stars": 41,
-  "commits": 21315,
+  "commits": 21349,
   "years": {
-   "2026": 21315
+   "2026": 21349
   },
   "first": "2026-03-07",
-  "last": "2026-12-28",
+  "last": "2026-12-30",
   "tag": "v0.72.0-rc6",
   "release": {
    "tag": "v0.71.4",
@@ -4099,12 +4099,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 669,
+  "commits": 670,
   "years": {
-   "2026": 669
+   "2026": 670
   },
   "first": "2026-04-12",
-  "last": "2026-12-28",
+  "last": "2026-12-29",
   "license": "MIT",
   "topics": [
    "almide",
