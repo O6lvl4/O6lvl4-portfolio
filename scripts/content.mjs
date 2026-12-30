@@ -7,18 +7,13 @@
 import { existsSync, readFileSync } from "node:fs";
 import { FAMILIES, familyOf } from "./families.mjs";
 import { TEXT } from "./text.mjs";
+import { OWNERS } from "./owners.mjs";
 
 const lang = process.argv[2] ?? "en";
 const projects = JSON.parse(readFileSync("data/projects.json", "utf8"));
 const summaries = existsSync("data/summaries.json") ? JSON.parse(readFileSync("data/summaries.json", "utf8")) : {};
 
-const ORGS = [
-  { id: "o6lvl4", owner: "O6lvl4" },
-  { id: "almide", owner: "almide" },
-  { id: "almide-graphics", owner: "almide-graphics" },
-  { id: "almide-ai", owner: "almide-ai" },
-  { id: "almd-mc", owner: "almd-mc" },
-];
+const ORGS = OWNERS.map((owner) => ({ id: owner.toLowerCase(), owner }));
 
 /** The work put forward: opened in full wherever it appears, and named on the share card. */
 const FEATURED = [

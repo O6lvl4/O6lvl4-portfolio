@@ -5744,5 +5744,161 @@
     "逐项验收条件与证据记录"
    ]
   }
+ },
+ "wyve-lang/wyve": {
+  "ja": {
+   "what": "LLVM向けの最適化契約を検査するコンパイル言語",
+   "points": [
+    "Objective-C風の構文",
+    "メモリ範囲・副作用を検査",
+    "ベクトル化の要求と失敗理由"
+   ]
+  },
+  "en": {
+   "what": "A compiled language that checks optimization contracts for LLVM.",
+   "points": [
+    "Objective-C syntax without its runtime",
+    "Bounds, aliasing and effect contracts",
+    "Required vectorization checked at build time"
+   ]
+  },
+  "zh": {
+   "what": "面向LLVM检查优化契约的编译语言",
+   "points": [
+    "Objective-C语法",
+    "检查边界、别名与副作用",
+    "编译时检查向量化要求"
+   ]
+  }
+ },
+ "wyve-lang/homebrew-tap": {
+  "ja": {
+   "what": "WyveコンパイラのHomebrew配布リポジトリ",
+   "points": [
+    "brewでwyvecを導入",
+    "Apple silicon・macOS 15",
+    "新リリースを毎日確認"
+   ]
+  },
+  "en": {
+   "what": "A Homebrew tap for installing the Wyve compiler.",
+   "points": [
+    "brew install wyve-lang/tap/wyvec",
+    "Apple silicon and macOS 15",
+    "Daily release checks"
+   ]
+  },
+  "zh": {
+   "what": "Wyve编译器的Homebrew分发仓库",
+   "points": [
+    "通过brew安装wyvec",
+    "Apple芯片与macOS 15",
+    "每日检查新发行版"
+   ]
+  }
+ },
+ "wyve-lang/objc-spec": {
+  "ja": {
+   "what": "clangの構文解釈に基づくObjective-C仕様集",
+   "points": [
+    "構文とコンパイラの規則を整理",
+    "正例と負例をclangで検査",
+    "実行時の挙動は検査対象外"
+   ]
+  },
+  "en": {
+   "what": "A reference for Objective-C syntax and rules as clang interprets them.",
+   "points": [
+    "Grammar and compiler-checked rules",
+    "Positive and negative examples checked by clang",
+    "Runtime behavior described, not tested"
+   ]
+  },
+  "zh": {
+   "what": "基于clang解析规则的Objective-C参考规范",
+   "points": [
+    "整理语法与编译规则",
+    "用clang检查正反例",
+    "运行时行为不在测试范围"
+   ]
+  }
+ },
+ "wyve-lang/wls": {
+  "ja": {
+   "what": "Wyveの規範的な言語仕様と適合性テスト集",
+   "points": [
+    "規則番号付きの仕様",
+    "Lean版とRattle版を同じ例で検査",
+    "成功・拒否・実行停止の例"
+   ]
+  },
+  "en": {
+   "what": "The normative Wyve language specification and executable conformance examples.",
+   "points": [
+    "Numbered language rules",
+    "Shared examples for Lean and Rattle compilers",
+    "Compile, reject and runtime-stop cases"
+   ]
+  },
+  "zh": {
+   "what": "Wyve语言规范与可执行一致性测试",
+   "points": [
+    "编号化语言规则",
+    "Lean与Rattle共用测试",
+    "成功、拒绝与运行停止案例"
+   ]
+  }
+ },
+ "wyve-lang/wjq": {
+  "ja": {
+   "what": "Wyveで実装したjqのJSONフィルター処理系",
+   "points": [
+    "フィルターを構文木で評価",
+    "jq本家のテストと比較",
+    "モジュール機能は未対応"
+   ]
+  },
+  "en": {
+   "what": "An implementation of the jq JSON filter language in Wyve.",
+   "points": [
+    "AST-based filter evaluation",
+    "Compared with upstream jq tests",
+    "Modules not yet supported"
+   ]
+  },
+  "zh": {
+   "what": "用Wyve实现的jq JSON筛选语言",
+   "points": [
+    "基于语法树求值",
+    "与jq上游测试对照",
+    "尚不支持模块"
+   ]
+  }
+ },
+ "wyve-lang/llvm-irlink": {
+  "ja": {
+   "what": "Rust付属LLVMツールでIRをリンクするライブラリ",
+   "points": [
+    "opt・llc・rust-lldを利用",
+    "Wasm・静的Linuxなどの出力",
+    "Rust APIとCLIを提供"
+   ]
+  },
+  "en": {
+   "what": "A library and CLI linking LLVM IR with the LLVM tools shipped by Rust.",
+   "points": [
+    "Uses opt, llc and rust-lld",
+    "Wasm and static Linux among the targets",
+    "Rust API and command-line interface"
+   ]
+  },
+  "zh": {
+   "what": "用Rust随附LLVM工具链接IR的库与CLI",
+   "points": [
+    "调用opt、llc和rust-lld",
+    "支持Wasm及静态Linux",
+    "Rust API与命令行接口"
+   ]
+  }
  }
 }

@@ -47,6 +47,7 @@ export const TEXT = {
       "almide-graphics": "Almide で絵を描くための層。数学、描画時、UI、VRM/glTF、微分可能プログラミング。",
       "almide-ai": "Almide で書いたエージェント。CLI 実行環境、LLM クライアント、Mac を操作する手。",
       "almd-mc": "Almide で Minecraft のプロトコルを実装した一式。認証、チャンク、NBT、ボット。",
+      "wyve-lang": "Wyve — LLVM向けの最適化契約を検査する言語と、その仕様・配布・関連ツール。",
     },
     about: () => [
       "静的型付け言語 Almide を設計・開発しています。Rustによる言語本体の実装から、標準ライブラリ、エディタ支援、実行環境まで。言語を使える形にするところまで取り組んでいます。",
@@ -144,6 +145,7 @@ export const TEXT = {
       "almide-graphics": "The layer for drawing in Almide: maths, a graphics runtime, UI, VRM/glTF, and differentiable programming.",
       "almide-ai": "Agents written in Almide: a CLI runtime, an LLM client, and a hand that works a Mac.",
       "almd-mc": "Minecraft's protocol implemented in Almide: authentication, chunks, NBT, and a bot.",
+      "wyve-lang": "Wyve — a language that checks optimization contracts for LLVM, with its specification, distribution and tooling.",
     },
     about: () => [
       "I design and develop Almide, a statically typed language. My work spans the implementation in Rust, the standard library, editor support and runtimes: the pieces that make a language usable.",
@@ -241,6 +243,7 @@ export const TEXT = {
       "almide-graphics": "用 Almide 作画的一层：数学、绘图运行时、UI、VRM/glTF、可微编程。",
       "almide-ai": "用 Almide 写的智能体：CLI 运行时、LLM 客户端，以及操作 Mac 的手。",
       "almd-mc": "用 Almide 实现的 Minecraft 协议：认证、区块、NBT 与机器人。",
+      "wyve-lang": "Wyve — 面向LLVM检查优化契约的语言，以及其规范、分发和相关工具。",
     },
     about: () => [
       "我设计并开发静态类型语言Almide。从用Rust实现语言本体，到标准库、编辑器支持与运行时，构建让语言真正可用的各个部分。",
