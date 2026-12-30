@@ -2,7 +2,7 @@
   "name": "o6lvl4-portfolio",
   "private": true,
   "type": "module",
-  "description": "A portfolio of the public work under O6lvl4, Aid-On, almide and the almide-* orgs.",
+  "description": "A portfolio of the public work under O6lvl4, almide, almide-graphics, almide-ai, almd-mc and wyve-lang.",
   "scripts": {
     "refresh": "node scripts/refresh.mjs",
     "test": "node --test test/*.test.mjs",

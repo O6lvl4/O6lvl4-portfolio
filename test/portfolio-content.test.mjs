@@ -6,12 +6,18 @@ import { join, resolve } from "node:path";
 import test from "node:test";
 import { familyOf } from "../scripts/families.mjs";
 import { TEXT } from "../scripts/text.mjs";
+import { OWNERS } from "../scripts/owners.mjs";
 
 test("Arlk is a language; its and nn's editorial copy retains all three languages", () => {
   assert.equal(familyOf({ full: "O6lvl4/arlk", owner: "O6lvl4", name: "arlk" }).id, "almide");
   const summaries = JSON.parse(readFileSync("data/summaries.json", "utf8"));
+  assert(OWNERS.includes("wyve-lang"));
+  for (const lang of ["ja", "en", "zh"]) assert(TEXT[lang].orgs["wyve-lang"]);
+  for (const name of ["wyve", "homebrew-tap", "objc-spec", "wls", "wjq", "llvm-irlink"]) {
+    assert.equal(familyOf({ full: `wyve-lang/${name}`, owner: "wyve-lang", name }).id, "almide");
+  }
   const limits = { ja: [42, 26], en: [90, 54], zh: [30, 18] };
-  for (const id of ["O6lvl4/arlk", "almide-graphics/nn"]) {
+  for (const id of ["O6lvl4/arlk", "almide-graphics/nn", "wyve-lang/wyve", "wyve-lang/homebrew-tap", "wyve-lang/objc-spec", "wyve-lang/wls", "wyve-lang/wjq", "wyve-lang/llvm-irlink"]) {
     for (const [lang, [lead, point]] of Object.entries(limits)) {
       const copy = summaries[id][lang];
       assert(copy.what.length <= lead);
@@ -30,6 +36,7 @@ test("all languages prefer published releases, label fallback tags honestly, and
     project("arlk", { tag: "v0.60.0-rc3", release: { tag: "v0.66.0" } }),
     project("tagged", { tag: "v0.67.0-rc1" }),
     project("unversioned", {}),
+    { ...project("wyve", {}), full: "wyve-lang/wyve", owner: "wyve-lang", url: "https://github.com/wyve-lang/wyve", language: "Wyve" },
   ];
   writeFileSync(join(root, "data/projects.json"), JSON.stringify(projects));
   try {
@@ -37,6 +44,9 @@ test("all languages prefer published releases, label fallback tags honestly, and
       const result = JSON.parse(execFileSync(process.execPath, [resolve("scripts/content.mjs"), lang], { cwd: root, encoding: "utf8" }));
       const works = new Map(result.series.flatMap((s) => s.works.map((w) => [w.id, w])));
       const labels = TEXT[lang].stats;
+      assert.deepEqual(result.landing.orgs.find((o) => o.name === "wyve-lang"), { name: "wyve-lang", count: 1 });
+      assert.equal(result.landing.orgCommits.find((o) => o.name === "wyve-lang").of, 1);
+      assert(works.has("wyve-lang/wyve"));
       assert(works.get("O6lvl4/arlk").stats.some((s) => s.label === labels.release && s.value === "v0.66.0"));
       assert(!JSON.stringify(works.get("O6lvl4/arlk")).includes("v0.60.0-rc3"));
       assert(works.get("O6lvl4/tagged").stats.some((s) => s.label === labels.tag && s.value === "v0.67.0-rc1"));

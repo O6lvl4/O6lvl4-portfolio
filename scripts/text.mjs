@@ -2,6 +2,8 @@
 // written, what each org is, and the paragraphs of the entry and the notes. Everything else in
 // the content is measured from the repositories themselves.
 
+import { ORG_COPY } from "./owners.mjs";
+
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
 export const TEXT = {
@@ -41,13 +43,7 @@ export const TEXT = {
     started: (n) => `${n}件を始めた`,
     andMore: (n) => ` ほか${n}件`,
     date: (iso) => `${iso.slice(0, 4)}年${Number(iso.slice(5, 7))}月`,
-    orgs: {
-      "O6lvl4": "手元の道具。コードを読む・測る・直すための小さな実行ファイルと、言語まわりの部品。",
-      "almide": "Almide — 静的型付けの言語本体（Rust）と、仕様・文法・エディタ支援・実行環境。",
-      "almide-graphics": "Almide で絵を描くための層。数学、描画時、UI、VRM/glTF、微分可能プログラミング。",
-      "almide-ai": "Almide で書いたエージェント。CLI 実行環境、LLM クライアント、Mac を操作する手。",
-      "almd-mc": "Almide で Minecraft のプロトコルを実装した一式。認証、チャンク、NBT、ボット。",
-    },
+    orgs: ORG_COPY.ja,
     about: () => [
       "静的型付け言語 Almide を設計・開発しています。Rustによる言語本体の実装から、標準ライブラリ、エディタ支援、実行環境まで。言語を使える形にするところまで取り組んでいます。",
       "つくった言語を、自分の開発にも使います。構文木を扱うgramide、コードを構造で読むhew、エージェントを隔離して動かすporta。実際に使う道具をつくりながら、言語とツールの両方を磨いています。",
@@ -138,13 +134,7 @@ export const TEXT = {
     started: (n) => `${n} started`,
     andMore: (n) => ` and ${n} more`,
     date: (iso) => `${MONTHS[Number(iso.slice(5, 7)) - 1]} ${iso.slice(0, 4)}`,
-    orgs: {
-      "O6lvl4": "The tools at hand: small binaries for reading, measuring and fixing code, and the parts of a language toolchain.",
-      "almide": "Almide — the statically-typed language itself (in Rust), with its specification, grammar, editor support and runtimes.",
-      "almide-graphics": "The layer for drawing in Almide: maths, a graphics runtime, UI, VRM/glTF, and differentiable programming.",
-      "almide-ai": "Agents written in Almide: a CLI runtime, an LLM client, and a hand that works a Mac.",
-      "almd-mc": "Minecraft's protocol implemented in Almide: authentication, chunks, NBT, and a bot.",
-    },
+    orgs: ORG_COPY.en,
     about: () => [
       "I design and develop Almide, a statically typed language. My work spans the implementation in Rust, the standard library, editor support and runtimes: the pieces that make a language usable.",
       "I use that language in my own development: gramide for syntax trees, hew for reading code by structure, and porta for running agents in isolation. Building tools I use helps me refine both the language and its tools.",
@@ -235,13 +225,7 @@ export const TEXT = {
     started: (n) => `开始了 ${n} 个`,
     andMore: (n) => ` 等 ${n} 个`,
     date: (iso) => `${iso.slice(0, 4)}年${Number(iso.slice(5, 7))}月`,
-    orgs: {
-      "O6lvl4": "手边的工具：读代码、量代码、改代码的小程序，以及语言工具链的零件。",
-      "almide": "Almide — 静态类型语言本体（Rust），及其规范、语法、编辑器支持与运行时。",
-      "almide-graphics": "用 Almide 作画的一层：数学、绘图运行时、UI、VRM/glTF、可微编程。",
-      "almide-ai": "用 Almide 写的智能体：CLI 运行时、LLM 客户端，以及操作 Mac 的手。",
-      "almd-mc": "用 Almide 实现的 Minecraft 协议：认证、区块、NBT 与机器人。",
-    },
+    orgs: ORG_COPY.zh,
     about: () => [
       "我设计并开发静态类型语言Almide。从用Rust实现语言本体，到标准库、编辑器支持与运行时，构建让语言真正可用的各个部分。",
       "也把这门语言用于自己的开发：处理语法树的gramide、按结构读取代码的hew，以及隔离运行智能体的porta。在构建实际使用的工具时，持续打磨语言与工具。",

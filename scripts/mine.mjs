@@ -9,7 +9,7 @@ import { homedir } from "node:os";
 import { join } from "node:path";
 
 const ROOT = process.env.PORTFOLIO_CLONES ?? join(homedir(), "workspace", "github.com");
-const OWNERS = ["O6lvl4", "almide", "almide-graphics", "almide-ai", "almd-mc"];
+import { OWNERS } from "./owners.mjs";
 
 const git = (dir, args, emptyHead = false) => {
   try {
@@ -21,7 +21,7 @@ const git = (dir, args, emptyHead = false) => {
 };
 
 const EXT_LANG = {
-  ".almd": "Almide", ".rs": "Rust", ".go": "Go", ".ts": "TypeScript", ".tsx": "TypeScript",
+  ".almd": "Almide", ".wyv": "Wyve", ".rs": "Rust", ".go": "Go", ".ts": "TypeScript", ".tsx": "TypeScript",
   ".js": "JavaScript", ".mjs": "JavaScript", ".jsx": "JavaScript", ".py": "Python", ".rb": "Ruby",
   ".zig": "Zig", ".swift": "Swift", ".java": "Java", ".kt": "Kotlin", ".c": "C", ".h": "C",
   ".cpp": "C++", ".cs": "C#", ".php": "PHP", ".ex": "Elixir", ".erl": "Erlang", ".hs": "Haskell",

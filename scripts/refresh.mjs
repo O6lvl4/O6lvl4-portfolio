@@ -7,7 +7,7 @@ import { join } from "node:path";
 import { shown } from "./shown.mjs";
 import { repositoryMetadata } from "./repository-metadata.mjs";
 
-const owners = ["O6lvl4", "almide", "almide-graphics", "almide-ai", "almd-mc"];
+import { OWNERS } from "./owners.mjs";
 const root = mkdtempSync(join(tmpdir(), "portfolio-refresh-"));
 const env = { ...process.env, PORTFOLIO_CLONES: root, PORTFOLIO_AUTOMATED: "1", GIT_TERMINAL_PROMPT: "0", GIT_LFS_SKIP_SMUDGE: "1" };
 
@@ -24,7 +24,7 @@ function clone(repo) {
 }
 
 const repos = [];
-for (const owner of owners) {
+for (const owner of OWNERS) {
   const account = json([`users/${owner}`]);
   const endpoint = account.type === "Organization" ? `orgs/${owner}/repos?type=public` : `users/${owner}/repos?type=owner`;
   const pages = json([`${endpoint}&per_page=100`, "--paginate", "--slurp"]);
