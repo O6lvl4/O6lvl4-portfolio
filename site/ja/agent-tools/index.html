@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script>document.documentElement.classList.add("js")</script>
 <title>エージェントの道具 | O6lvl4</title>
-<meta name="description" content="モデルがコードを読み、直し、測るための道具。構造で読む hew、構文木をつくる gramide と各言語のパッケージ、質を採点する codopsy、文脈を守る ctxgate、エージェントを閉じ込める porta、証拠に基づいて編集する golemide とそれに編集を任せる対話エージェント comide、その道具呼び出しを一つずつ閉じ込める onogoro、主張を出典と照合する emet、複数のエージェントを束ねる ccgrid。どれも自分の作業で毎日使うものから始まっています。">
+<meta name="description" content="モデルがコードを読み、直し、測るための道具。構造で読む hew、構文木をつくる gramide と各言語のパッケージ、質を採点する codopsy、文脈を守る ctxgate、エージェントを閉じ込める porta、渡した権限だけで Wasm を動かす nautra、証拠に基づいて編集する golemide とそれに編集を任せる対話エージェント comide、その道具呼び出しを一つずつ閉じ込める onogoro、主張を出典と照合する emet、複数のエージェントを束ねる ccgrid。どれも自分の作業で毎日使うものから始まっています。">
 <meta name="theme-color" content="light-dark(oklch(0.985 0.002 250), oklch(0.09 0.004 260))">
 <meta property="og:site_name" content="O6lvl4">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://o6lvl4.github.io/O6lvl4-portfolio/ja/agent-tools/"><link rel="canonical" href="https://o6lvl4.github.io/O6lvl4-portfolio/ja/agent-tools/">
 <meta property="og:title" content="エージェントの道具 | O6lvl4">
-<meta property="og:description" content="モデルがコードを読み、直し、測るための道具。構造で読む hew、構文木をつくる gramide と各言語のパッケージ、質を採点する codopsy、文脈を守る ctxgate、エージェントを閉じ込める porta、証拠に基づいて編集する golemide とそれに編集を任せる対話エージェント comide、その道具呼び出しを一つずつ閉じ込める onogoro、主張を出典と照合する emet、複数のエージェントを束ねる ccgrid。どれも自分の作業で毎日使うものから始まっています。">
+<meta property="og:description" content="モデルがコードを読み、直し、測るための道具。構造で読む hew、構文木をつくる gramide と各言語のパッケージ、質を採点する codopsy、文脈を守る ctxgate、エージェントを閉じ込める porta、渡した権限だけで Wasm を動かす nautra、証拠に基づいて編集する golemide とそれに編集を任せる対話エージェント comide、その道具呼び出しを一つずつ閉じ込める onogoro、主張を出典と照合する emet、複数のエージェントを束ねる ccgrid。どれも自分の作業で毎日使うものから始まっています。">
 <meta property="og:image" content="https://o6lvl4.github.io/O6lvl4-portfolio/ja/share/og.jpg">
 <meta property="og:image:alt" content="O6lvl4 — 開発の道具を、言語からつくる。">
 <meta name="twitter:card" content="summary_large_image">
@@ -137,14 +137,14 @@ html:is([lang='ja'], [lang='zh']) :is(
 html:is([lang='ja'], [lang='zh']) :is(
   .panel-key, .org-btn, .tl-count, .locale-btn, .entry-social-link, .om-link,
   .repo-lang-tag, .repo-date, .show-more-btn, .show-more-count, .section-count,
-  .entry-handle-at, .lbr-name, .lbr-count, .note-key, .fam-link-count, .lbr-sub
+  .entry-handle-at, .lbr-name, .lbr-count, .note-key, .lbr-sub
 ) { font-size: 0.6875rem; }
 html:is([lang='ja'], [lang='zh']) h4.readme-h2,
 html:is([lang='ja'], [lang='zh']) .hdr-nav a { font-size: 0.6875rem; }
 /* Reading text, not a label: one notch up for CJK as well. */
 html:is([lang='ja'], [lang='zh']) :is(.readme-p, .entry-bio) { font-size: 0.9375rem; }
 html:is([lang='ja'], [lang='zh']) :is(
-  .note-foot, .fam-link, .fam-back, .om-path, .entry-handle, .panel-val,
+  .note-foot, .fam-back, .om-path, .entry-handle, .panel-val,
   .repo-go, .om-updated-val, .repo-stars, .repo-meta-unit
 ) { font-size: 0.75rem; }
 /* Japanese breaks where a phrase ends, not between any two characters, so a line never
@@ -1405,20 +1405,22 @@ h4.readme-h2 {
 
 /* ─── the families, and the page each one has ───────────────────────────── */
 
-/* One line of links, not fourteen cards: the front page says which families there are and lets a
-   reader open one; the family's own page is where its introduction belongs. */
-.fam-links { display: flex; flex-wrap: wrap; gap: 0.375rem; margin-bottom: 1.5rem; }
-.fam-link {
-  display: inline-flex; align-items: center; gap: 0.4rem;
-  padding: 0.3125rem 0.625rem;
-  font-family: var(--font-mono); font-size: 0.625rem; letter-spacing: 0.04em;
-  color: var(--fg-muted); border: 1px solid var(--border); border-radius: var(--radius-sm);
-  transition: color 0.12s, border-color 0.12s;
+/* A card per family: what it is called, how much is in it, and a few works by name. */
+.fam-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 1rem; list-style: none; }
+.fam-card { min-width: 0; padding: 1.5rem 1.5rem 1rem; }
+.fam-card-title { font-size: 1rem; font-weight: 600; line-height: 1.5; }
+.fam-card-title a { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; color: var(--fg); text-decoration: none; }
+.fam-card-title a:hover { color: var(--red); }
+.fam-card-count { font-family: var(--font-mono); font-size: 0.8125rem; font-weight: 400; color: var(--fg-muted); font-variant-numeric: tabular-nums; }
+.fam-works { list-style: none; margin-top: 0.875rem; }
+.fam-works li { border-top: 1px solid var(--border); }
+.fam-work { display: block; padding: 0.75rem 0; color: inherit; text-decoration: none; }
+.fam-work-name { display: block; font-family: var(--font-mono); font-size: 0.875rem; font-weight: 500; color: var(--fg); overflow-wrap: anywhere; }
+.fam-work:hover .fam-work-name { text-decoration: underline; text-underline-offset: 3px; }
+.fam-work-desc {
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden;
+  margin-top: 0.25rem; font-size: 0.75rem; line-height: 1.6; color: var(--fg-muted);
 }
-.fam-link:hover { color: var(--fg); border-color: var(--border-mid); }
-.fam-link-mark { font-family: var(--font-ogham); font-size: 0.8125rem; color: var(--fg-faint); }
-.fam-link:hover .fam-link-mark { color: var(--red); }
-.fam-link-count { font-size: 0.5625rem; color: var(--fg-faint); font-variant-numeric: tabular-nums; }
 
 /* a family's own page */
 .fam-hero { display: flex; align-items: flex-start; justify-content: space-between; gap: 2rem; margin-bottom: var(--item-gap); }
@@ -1545,46 +1547,13 @@ a.show-more-btn { display: inline-flex; align-items: baseline; gap: 0.25rem; tex
   .repo-row { padding-inline: 0.5rem; margin-inline: -0.5rem; }
 }
 
-/* fit: oghma surfaces — the panels sit as solid instruments on a lit ground. There is no blur
-   anywhere: a translucent pane costs a backdrop snapshot per frame, and the page is a list of
-   hundreds of lines that has to scroll. What is left is what the light was for — the field behind
-   the page, the hairline grid it is set out on, and the red that marks what is chosen. */
+/* fit: oghma surfaces — solid panels on a plain ground, told apart by a hairline and nothing else.
+   No blur, glow or pattern: the page is a list of hundreds of lines that has to be read and
+   scrolled. The one colour is the red that marks what is chosen. */
 
 :root {
   --radius: 14px;
   --radius-sm: 10px;
-}
-
-/* ── the lit ground ─────────────────────────────────────────────────────── */
-/* The field is painted by the body's own layers, so the body itself must not paint over them:
-   the ground colour stays on `html`, where the canvas takes it from. */
-body { background: transparent; }
-
-body::before {
-  content: '';
-  position: fixed;
-  inset: 0;
-  z-index: -2;
-  background:
-    radial-gradient(38rem 30rem at 16% 22%, var(--bloom-1), transparent 70%),
-    radial-gradient(34rem 26rem at 90% 30%, var(--bloom-2), transparent 72%),
-    radial-gradient(44rem 32rem at 74% 84%, var(--bloom-1), transparent 70%),
-    radial-gradient(40rem 30rem at 32% 68%, var(--bloom-3), transparent 72%),
-    var(--bg);
-}
-
-/* the grid a panel is set out on: hairlines, only just visible */
-body::after {
-  content: '';
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  background-image:
-    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
-    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
-  background-size: 3.5rem 3.5rem;
-  mask-image: radial-gradient(150% 120% at 50% -10%, black, transparent 90%);
 }
 
 /* ── the panels ─────────────────────────────────────────────────────────── */
@@ -1594,6 +1563,7 @@ body::after {
 .kpi-card,
 .object-meta-panel,
 .readme-panel,
+.fam-card,
 .repo-list,
 .theme-toggle,
 .locale-switcher,
@@ -1603,13 +1573,13 @@ body::after {
 .org-rail .org-btn {
   background: var(--bg-raised);
   border: 1px solid var(--border);
-  box-shadow: 0 1px 2px var(--panel-shadow);
 }
 
 .instrument-panel,
 .kpi-card,
 .object-meta-panel,
 .readme-panel,
+.fam-card,
 .repo-list,
 .stat-panel { border-radius: var(--radius); }
 .theme-toggle,
@@ -1642,30 +1612,15 @@ body::after {
 .repo-item { border-radius: var(--radius-sm); }
 .repo-item:hover { background: var(--bg-subtle); }
 
-/* ── where the light catches ─────────────────────────────────────────────── */
+/* ── under the pointer ─────────────────────────────────────────────── */
 
 .kpi-card:hover,
-.fam-link:hover,
 .show-more-btn:hover,
 .lang-chip:hover {
   border-color: var(--border-mid);
-  box-shadow: 0 2px 6px var(--panel-shadow);
 }
 
-/* the red index mark carries a little light of its own */
-.hdr-callsign::before { box-shadow: 0 0 10px 1px color-mix(in oklch, var(--red) 50%, transparent); }
-.tl-bar.current { box-shadow: 0 0 20px -6px color-mix(in oklch, var(--red) 60%, transparent); }
-
-/* the hairline that says a bar is live, the way an instrument's own edge is lit */
 .site-header { position: sticky; }
-.site-header::after {
-  content: '';
-  position: absolute;
-  inset: auto 0 -1px;
-  height: 1px;
-  pointer-events: none;
-  background: linear-gradient(90deg, transparent, color-mix(in oklch, var(--red) 70%, transparent) 30%, color-mix(in oklch, var(--red) 70%, transparent) 70%, transparent);
-}
 /* the plate of a work opened in full keeps the panel's rounded corner */
 .readme-shot { border-radius: var(--radius) var(--radius) 0 0; overflow: hidden; }
 
@@ -1677,10 +1632,10 @@ body::after {
   <div class="main-wrap">
     <header class="site-header">
     <a class="hdr-callsign" href="../">O6lvl4</a>
-    <nav class="hdr-nav" aria-label="この頁の節"><a href="../#entry">これまで</a><a href="../works/">つくったもの</a><a href="../#object">代表作</a><a href="../#breakdown">何を書いてきたか</a></nav>
+    <nav class="hdr-nav" aria-label="この頁の節"><a href="../#entry">これまで</a><a href="../#object">代表作</a><a href="../works/">つくったもの</a><a href="../#breakdown">何を書いてきたか</a></nav>
     <div class="hdr-right">
-      <div class="hdr-readout"><span class="hdr-readout-val">205</span><span class="hdr-readout-lbl">リポジトリ</span></div>
-      <div class="hdr-readout"><span class="hdr-readout-val">17</span><span class="hdr-readout-lbl">言語</span></div>
+      <div class="hdr-readout"><span class="hdr-readout-val">214</span><span class="hdr-readout-lbl">リポジトリ</span></div>
+      <div class="hdr-readout"><span class="hdr-readout-val">18</span><span class="hdr-readout-lbl">言語</span></div>
       <div class="locale-switcher" role="group" aria-label="言語"><a class="locale-btn" href="../../en/">EN</a><span class="locale-btn active" aria-current="true" lang="ja">日本</span><a class="locale-btn" href="../../zh/">中文</a></div>
       <div class="theme-toggle" role="group" aria-label="配色">
         <button type="button" class="theme-icon-btn" data-theme-set="light" aria-pressed="false" aria-label="明るく"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" width="13" height="13"><circle cx="8" cy="8" r="3"/><line x1="8" y1="1" x2="8" y2="2.5"/><line x1="8" y1="13.5" x2="8" y2="15"/><line x1="1" y1="8" x2="2.5" y2="8"/><line x1="13.5" y1="8" x2="15" y2="8"/><line x1="3.05" y1="3.05" x2="4.1" y2="4.1"/><line x1="11.9" y1="11.9" x2="12.95" y2="12.95"/><line x1="12.95" y1="3.05" x2="11.9" y2="4.1"/><line x1="4.1" y1="11.9" x2="3.05" y2="12.95"/></svg></button>
@@ -1699,20 +1654,20 @@ body::after {
     <div class="fam-hero">
       <div>
         <h1 class="entry-name">エージェントの道具</h1>
-        <p class="fam-intro">モデルがコードを読み、直し、測るための道具。構造で読む hew、構文木をつくる gramide と各言語のパッケージ、質を採点する codopsy、文脈を守る ctxgate、エージェントを閉じ込める porta、証拠に基づいて編集する golemide とそれに編集を任せる対話エージェント comide、その道具呼び出しを一つずつ閉じ込める onogoro、主張を出典と照合する emet、複数のエージェントを束ねる ccgrid。どれも自分の作業で毎日使うものから始まっています。</p>
+        <p class="fam-intro">モデルがコードを読み、直し、測るための道具。構造で読む hew、構文木をつくる gramide と各言語のパッケージ、質を採点する codopsy、文脈を守る ctxgate、エージェントを閉じ込める porta、渡した権限だけで Wasm を動かす nautra、証拠に基づいて編集する golemide とそれに編集を任せる対話エージェント comide、その道具呼び出しを一つずつ閉じ込める onogoro、主張を出典と照合する emet、複数のエージェントを束ねる ccgrid。どれも自分の作業で毎日使うものから始まっています。</p>
         <a class="fam-back" href="../#families">系統の一覧へ</a>
       </div>
       <span class="fam-hero-mark" aria-hidden="true">ᚃ</span>
     </div>
-    <div class="overview-kpis" role="list"><div class="kpi-card" role="listitem"><div class="kpi-val">33</div><div class="kpi-label">公開リポジトリ</div></div><div class="kpi-card" role="listitem"><div class="kpi-val">1,456</div><div class="kpi-label">コミット</div></div><div class="kpi-card" role="listitem"><div class="kpi-val">6</div><div class="kpi-label">言語</div></div><div class="kpi-card" role="listitem"><div class="kpi-val">2025–2026</div><div class="kpi-label">期間</div></div></div>
+    <div class="overview-kpis" role="list"><div class="kpi-card" role="listitem"><div class="kpi-val">34</div><div class="kpi-label">公開リポジトリ</div></div><div class="kpi-card" role="listitem"><div class="kpi-val">2,496</div><div class="kpi-label">コミット</div></div><div class="kpi-card" role="listitem"><div class="kpi-val">6</div><div class="kpi-label">言語</div></div><div class="kpi-card" role="listitem"><div class="kpi-val">2025–2026</div><div class="kpi-label">期間</div></div></div>
     <div>
       <div class="timeline-sub">年ごとのコミット</div>
-      <div class="timeline-chart few" role="img" aria-label="年表: 2025 16, 2026 1440"><div class="tl-bar-wrap">
+      <div class="timeline-chart few" role="img" aria-label="年表: 2025 16, 2026 2480"><div class="tl-bar-wrap">
         <span class="tl-count">16</span>
-        <div class="tl-bar" style="height:1.1%" title="2025: 16"></div>
+        <div class="tl-bar" style="height:0.6%" title="2025: 16"></div>
       </div><div class="tl-bar-wrap">
-        <span class="tl-count">1,440</span>
-        <div class="tl-bar current" style="height:100.0%" title="2026: 1440"></div>
+        <span class="tl-count">2,480</span>
+        <div class="tl-bar current" style="height:100.0%" title="2026: 2480"></div>
       </div></div>
       <div class="timeline-labels few" aria-hidden="true"><span class="tl-yr">2025</span><span class="tl-yr">2026</span></div>
     </div>
@@ -1749,7 +1704,7 @@ body::after {
     <div class="section-head">
       <span class="ogham-mark" aria-hidden="true">ᚂ</span>
       <h2 class="section-title" id="heading-works">つくったもの</h2>
-      <span class="section-count">33 / 33</span>
+      <span class="section-count">34 / 34</span>
     </div>
     
     <div class="works-toolbar">
@@ -1775,7 +1730,26 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="comide" data-date="2026-12-24" data-commits="147" data-rank="1">
+    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="nautra" data-date="2026-12-28" data-commits="1034" data-rank="1">
+      <a class="repo-row" href="https://github.com/nautrahq/nautra" target="_blank" rel="noopener noreferrer">
+        <div>
+          <div class="repo-top-line">
+            <span class="repo-name">nautra</span>
+            <span class="repo-org-tag">nautrahq</span>
+          </div>
+          <p class="repo-desc">渡した権限だけで動かす、WebAssemblyのコンテナエンジン</p>
+          <ul class="repo-topics"><li class="repo-topic">Python</li><li class="repo-topic">Rust</li><li class="repo-topic">component-model</li></ul>
+        </div>
+        <div class="repo-meta">
+          <span class="repo-stars">1,034<span class="repo-meta-unit"> コミット</span></span>
+          <time class="repo-date" datetime="2026-12-28">2026年12月</time>
+          <div class="repo-foot">
+            <span class="repo-lang-tag"><span class="lang-dot" style="background:currentColor;width:5px;height:5px" aria-hidden="true"></span>Almide</span>
+
+          </div>
+        </div>
+      </a>
+    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="comide" data-date="2026-12-24" data-commits="147" data-rank="2">
       <a class="repo-row" href="https://github.com/O6lvl4/comide" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -1794,7 +1768,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="agent-tools" data-lang="Rust" data-name="codopsy" data-date="2026-12-24" data-commits="51" data-rank="2">
+    </li><li class="repo-item" data-org="agent-tools" data-lang="Rust" data-name="codopsy" data-date="2026-12-31" data-commits="57" data-rank="3">
       <a class="repo-row" href="https://github.com/O6lvl4/codopsy" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -1805,15 +1779,15 @@ body::after {
           <ul class="repo-topics"><li class="repo-topic">Almide</li><li class="repo-topic">Lean</li><li class="repo-topic">cli</li></ul>
         </div>
         <div class="repo-meta">
-          <span class="repo-stars">51<span class="repo-meta-unit"> コミット</span></span>
-          <time class="repo-date" datetime="2026-12-24">2026年12月</time>
+          <span class="repo-stars">57<span class="repo-meta-unit"> コミット</span></span>
+          <time class="repo-date" datetime="2026-12-31">2026年12月</time>
           <div class="repo-foot">
             <span class="repo-lang-tag"><span class="lang-dot" style="background:#dea584;width:5px;height:5px" aria-hidden="true"></span>Rust</span>
 
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="agent-tools" data-lang="TypeScript" data-name="ccgrid" data-date="2026-02-17" data-commits="69" data-rank="3">
+    </li><li class="repo-item" data-org="agent-tools" data-lang="TypeScript" data-name="ccgrid" data-date="2026-02-17" data-commits="69" data-rank="4">
       <a class="repo-row" href="https://github.com/O6lvl4/ccgrid" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -1832,7 +1806,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="gramide" data-date="2026-12-19" data-commits="202" data-rank="4">
+    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="gramide" data-date="2026-12-19" data-commits="202" data-rank="5">
       <a class="repo-row" href="https://github.com/O6lvl4/gramide" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -1851,7 +1825,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="agent-tools" data-lang="Python" data-name="gramide-cli" data-date="2026-12-20" data-commits="160" data-rank="5">
+    </li><li class="repo-item" data-org="agent-tools" data-lang="Python" data-name="gramide-cli" data-date="2026-12-20" data-commits="160" data-rank="6">
       <a class="repo-row" href="https://github.com/O6lvl4/gramide-cli" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -1870,7 +1844,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="gramide-almide" data-date="2026-12-20" data-commits="140" data-rank="6">
+    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="gramide-almide" data-date="2026-12-20" data-commits="140" data-rank="7">
       <a class="repo-row" href="https://github.com/O6lvl4/gramide-almide" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -1889,7 +1863,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="gramide-go" data-date="2026-12-20" data-commits="140" data-rank="7">
+    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="gramide-go" data-date="2026-12-20" data-commits="140" data-rank="8">
       <a class="repo-row" href="https://github.com/O6lvl4/gramide-go" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -1908,7 +1882,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="gramide-python" data-date="2026-12-20" data-commits="142" data-rank="8">
+    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="gramide-python" data-date="2026-12-20" data-commits="142" data-rank="9">
       <a class="repo-row" href="https://github.com/O6lvl4/gramide-python" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -1927,7 +1901,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="gramide-rust" data-date="2026-12-20" data-commits="141" data-rank="9">
+    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="gramide-rust" data-date="2026-12-20" data-commits="141" data-rank="10">
       <a class="repo-row" href="https://github.com/O6lvl4/gramide-rust" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -1946,7 +1920,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="golemide" data-date="2026-12-24" data-commits="110" data-rank="10">
+    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="golemide" data-date="2026-12-24" data-commits="110" data-rank="11">
       <a class="repo-row" href="https://github.com/O6lvl4/golemide" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -1965,7 +1939,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="hew" data-date="2026-12-20" data-commits="70" data-rank="11">
+    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="hew" data-date="2026-12-20" data-commits="70" data-rank="12">
       <a class="repo-row" href="https://github.com/O6lvl4/hew" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -1984,7 +1958,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="gramide-javascript" data-date="2026-12-20" data-commits="42" data-rank="12">
+    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="gramide-javascript" data-date="2026-12-20" data-commits="42" data-rank="13">
       <a class="repo-row" href="https://github.com/O6lvl4/gramide-javascript" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -2003,7 +1977,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="gramide-typescript" data-date="2026-12-20" data-commits="35" data-rank="13">
+    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="gramide-typescript" data-date="2026-12-20" data-commits="35" data-rank="14">
       <a class="repo-row" href="https://github.com/O6lvl4/gramide-typescript" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -2022,7 +1996,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="onomly" data-date="2026-12-19" data-commits="20" data-rank="14">
+    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="onomly" data-date="2026-12-19" data-commits="20" data-rank="15">
       <a class="repo-row" href="https://github.com/O6lvl4/onomly" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -2041,7 +2015,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="gramide-json" data-date="2026-11-06" data-commits="16" data-rank="15">
+    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="gramide-json" data-date="2026-11-06" data-commits="16" data-rank="16">
       <a class="repo-row" href="https://github.com/O6lvl4/gramide-json" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -2060,7 +2034,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="treesrc" data-date="2026-11-06" data-commits="17" data-rank="16">
+    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="treesrc" data-date="2026-11-06" data-commits="17" data-rank="17">
       <a class="repo-row" href="https://github.com/O6lvl4/treesrc" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -2079,7 +2053,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="gramide-c" data-date="2026-11-06" data-commits="9" data-rank="17">
+    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="gramide-c" data-date="2026-11-06" data-commits="9" data-rank="18">
       <a class="repo-row" href="https://github.com/O6lvl4/gramide-c" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -2098,7 +2072,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="gramide-csharp" data-date="2026-11-06" data-commits="9" data-rank="18">
+    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="gramide-csharp" data-date="2026-11-06" data-commits="9" data-rank="19">
       <a class="repo-row" href="https://github.com/O6lvl4/gramide-csharp" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -2117,7 +2091,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="gramide-css" data-date="2026-11-06" data-commits="9" data-rank="19">
+    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="gramide-css" data-date="2026-11-06" data-commits="9" data-rank="20">
       <a class="repo-row" href="https://github.com/O6lvl4/gramide-css" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -2136,7 +2110,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="gramide-java" data-date="2026-11-06" data-commits="11" data-rank="20">
+    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="gramide-java" data-date="2026-11-06" data-commits="11" data-rank="21">
       <a class="repo-row" href="https://github.com/O6lvl4/gramide-java" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -2155,7 +2129,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="gramide-lua" data-date="2026-11-06" data-commits="9" data-rank="21">
+    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="gramide-lua" data-date="2026-11-06" data-commits="9" data-rank="22">
       <a class="repo-row" href="https://github.com/O6lvl4/gramide-lua" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -2174,7 +2148,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="gramide-sql" data-date="2026-11-06" data-commits="9" data-rank="22">
+    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="gramide-sql" data-date="2026-11-06" data-commits="9" data-rank="23">
       <a class="repo-row" href="https://github.com/O6lvl4/gramide-sql" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -2193,7 +2167,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="gramide-toml" data-date="2026-11-06" data-commits="9" data-rank="23">
+    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="gramide-toml" data-date="2026-11-06" data-commits="9" data-rank="24">
       <a class="repo-row" href="https://github.com/O6lvl4/gramide-toml" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -2212,7 +2186,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="agent-tools" data-lang="Go" data-name="ccp" data-date="2026-05-28" data-commits="5" data-rank="24">
+    </li><li class="repo-item" data-org="agent-tools" data-lang="Go" data-name="ccp" data-date="2026-05-28" data-commits="5" data-rank="25">
       <a class="repo-row" href="https://github.com/O6lvl4/ccp" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -2231,7 +2205,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="ctxgate" data-date="2026-12-20" data-commits="46" data-rank="25">
+    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="ctxgate" data-date="2026-12-20" data-commits="46" data-rank="26">
       <a class="repo-row" href="https://github.com/O6lvl4/ctxgate" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -2250,7 +2224,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="agent-tools" data-lang="Python" data-name="assay" data-date="2026-12-19" data-commits="20" data-rank="26">
+    </li><li class="repo-item" data-org="agent-tools" data-lang="Python" data-name="assay" data-date="2026-12-19" data-commits="20" data-rank="27">
       <a class="repo-row" href="https://github.com/O6lvl4/assay" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -2269,7 +2243,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="codopsy-almd" data-date="2026-11-06" data-commits="6" data-rank="27">
+    </li><li class="repo-item" data-org="agent-tools" data-lang="Almide" data-name="codopsy-almd" data-date="2026-11-06" data-commits="6" data-rank="28">
       <a class="repo-row" href="https://github.com/O6lvl4/codopsy-almd" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -2288,7 +2262,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="agent-tools" data-lang="TypeScript" data-name="codopsy-ts" data-date="2026-02-24" data-commits="16" data-rank="28">
+    </li><li class="repo-item" data-org="agent-tools" data-lang="TypeScript" data-name="codopsy-ts" data-date="2026-02-24" data-commits="16" data-rank="29">
       <a class="repo-row" href="https://github.com/O6lvl4/codopsy-ts" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -2307,7 +2281,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="agent-tools" data-lang="" data-name="codopsy-ts-skill" data-date="2026-02-18" data-commits="9" data-rank="29">
+    </li><li class="repo-item" data-org="agent-tools" data-lang="" data-name="codopsy-ts-skill" data-date="2026-02-18" data-commits="9" data-rank="30">
       <a class="repo-row" href="https://github.com/O6lvl4/codopsy-ts-skill" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -2326,7 +2300,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="agent-tools" data-lang="Rust" data-name="imoduru" data-date="2026-05-09" data-commits="12" data-rank="30">
+    </li><li class="repo-item" data-org="agent-tools" data-lang="Rust" data-name="imoduru" data-date="2026-05-09" data-commits="12" data-rank="31">
       <a class="repo-row" href="https://github.com/O6lvl4/imoduru" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -2345,7 +2319,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="agent-tools" data-lang="TypeScript" data-name="onetool" data-date="2026-09-03" data-commits="11" data-rank="31">
+    </li><li class="repo-item" data-org="agent-tools" data-lang="TypeScript" data-name="onetool" data-date="2026-09-03" data-commits="11" data-rank="32">
       <a class="repo-row" href="https://github.com/O6lvl4/onetool" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -2364,7 +2338,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="agent-tools" data-lang="Shell" data-name="cdev" data-date="2025-08-25" data-commits="2" data-rank="32">
+    </li><li class="repo-item" data-org="agent-tools" data-lang="Shell" data-name="cdev" data-date="2025-08-25" data-commits="2" data-rank="33">
       <a class="repo-row" href="https://github.com/O6lvl4/cdev" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">

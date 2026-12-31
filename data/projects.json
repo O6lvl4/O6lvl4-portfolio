@@ -114,17 +114,17 @@
    "Lean"
   ],
   "stars": 1,
-  "commits": 51,
+  "commits": 57,
   "years": {
-   "2026": 51
+   "2026": 57
   },
   "first": "2026-03-10",
-  "last": "2026-12-24",
-  "tag": "v2.3.1",
+  "last": "2026-12-31",
+  "tag": "v2.4.1",
   "release": {
-   "tag": "v2.3.1",
-   "url": "https://github.com/O6lvl4/codopsy/releases/tag/v2.3.1",
-   "publishedAt": "2026-09-26T00:52:31Z"
+   "tag": "v2.4.1",
+   "url": "https://github.com/O6lvl4/codopsy/releases/tag/v2.4.1",
+   "publishedAt": "2026-12-31T07:01:53Z"
   },
   "license": "MIT",
   "topics": [
@@ -145,7 +145,7 @@
    "lang": "console",
    "code": "$ codopsy analyze ./src -v\nAnalyzing ./src ...\nFound 2 source file(s).\n  ✗ ./src/Proof.lean (complexity: 1, cognitive: 0, issues: 1 error)\n      score A (91/100) — complexity 35/35, issues 31/40, structure 25/25\n  ✗ ./src/parser.ts (complexity: 6, cognitive: 11, issues: 1 error, 3 warnings)\n      score B (80/100) — complexity 35/35, issues 20/40, structure 25/25\n\n=== Analysis Summary ===\n  Quality Score:  B (84/100)\n  Files analyzed: 2\n  Total issues:   6\n    Error:   2\n    Warning: 3\n    Info:    1\n  Avg complexity: 2.7\n  Max complexity: 6 (parse in ./src/parser.ts)\n  Scoring thresholds: cyclomatic >10, cognitive >15"
   },
-  "score": 15
+  "score": 15.1
  },
  {
   "full": "O6lvl4/ccgrid",
@@ -1185,12 +1185,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 194,
+  "commits": 195,
   "years": {
-   "2026": 194
+   "2026": 195
   },
   "first": "2026-10-07",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "topics": [],
   "plate": "code",
   "sample": {
@@ -1344,12 +1344,12 @@
    "CSS"
   ],
   "stars": 0,
-  "commits": 145,
+  "commits": 146,
   "years": {
-   "2026": 145
+   "2026": 146
   },
   "first": "2026-09-07",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -1738,12 +1738,12 @@
    "Python"
   ],
   "stars": 0,
-  "commits": 96,
+  "commits": 97,
   "years": {
-   "2026": 96
+   "2026": 97
   },
   "first": "2026-09-14",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "topics": [],
   "plate": "site",
   "sample": {
@@ -1798,12 +1798,12 @@
    "Ruby"
   ],
   "stars": 0,
-  "commits": 60,
+  "commits": 62,
   "years": {
-   "2026": 60
+   "2026": 62
   },
   "first": "2026-04-27",
-  "last": "2026-12-29",
+  "last": "2026-12-31",
   "topics": [
    "developer-tools",
    "golang",
@@ -3838,12 +3838,12 @@
    "Shell"
   ],
   "stars": 41,
-  "commits": 21392,
+  "commits": 21439,
   "years": {
-   "2026": 21392
+   "2026": 21439
   },
   "first": "2026-03-07",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "tag": "v0.72.0-rc6",
   "release": {
    "tag": "v0.71.4",
@@ -4099,12 +4099,12 @@
    "Shell"
   ],
   "stars": 0,
-  "commits": 671,
+  "commits": 672,
   "years": {
-   "2026": 671
+   "2026": 672
   },
   "first": "2026-04-12",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "license": "MIT",
   "topics": [
    "almide",
@@ -5948,5 +5948,281 @@
   "topics": [],
   "plate": "code",
   "score": 3
+ },
+ {
+  "full": "wyve-lang/wyve",
+  "owner": "wyve-lang",
+  "name": "wyve",
+  "url": "https://github.com/wyve-lang/wyve",
+  "site": "https://wyve-lang.github.io/",
+  "lead": "A small compiled language with Objective-C's syntax and no runtime. State what the optimizer needs to know; the compiler, written in Rattle, checks it and passes it on to LLVM.",
+  "language": "Wyve",
+  "languages": [
+   "Wyve",
+   "C",
+   "Rust"
+  ],
+  "stars": 1,
+  "commits": 2715,
+  "years": {
+   "2026": 2600,
+   "2027": 115
+  },
+  "first": "2026-06-07",
+  "last": "2027-01-01",
+  "tag": "v0.8.1",
+  "release": {
+   "tag": "v0.8.1",
+   "url": "https://github.com/wyve-lang/wyve/releases/tag/v0.8.1",
+   "publishedAt": "2026-12-31T16:20:45Z"
+  },
+  "license": "Apache-2.0",
+  "topics": [
+   "compiler",
+   "formal-verification",
+   "llvm",
+   "objective-c",
+   "programming-language",
+   "rattle",
+   "simd",
+   "vectorization"
+  ],
+  "og": "https://repository-images.githubusercontent.com/1261968749/68650631-11d5-4819-a5e2-4a9e335b9bb5",
+  "plate": "og",
+  "sample": {
+   "lang": "objc",
+   "code": "@interface Mix\n@effect(reads(input, output), writes(output))\n@bounds(input: n, output: n)\n@vectorize(require, width: 8)\n+ (void)add:(const float *restrict)input\n   scaledBy:(float)gain\n         to:(float *restrict)output\n      count:(UInteger)n;\n@end\n\n@implementation Mix\n+ (void)add:(const float *restrict)input\n   scaledBy:(float)gain\n         to:(float *restrict)output\n      count:(UInteger)n\n{\n    for (UInteger i = 0; i < n; i++) {\n        output[i] = gain * input[i] + output[i];\n    }\n}\n@end\n\nint main(void)\n{\n    float voice[4];\n    float master[4];\n    for (UInteger i = 0; i < 4; i++) { voice[i] = 1.0f; }\n\n    [Mix add:voice scaledBy:0.5f to:master count:4];\n    Log(@\"master[3] = %.2f\", master[3]);\n    return 0;\n}"
+  },
+  "score": 20
+ },
+ {
+  "full": "wyve-lang/wls",
+  "owner": "wyve-lang",
+  "name": "wls",
+  "url": "https://github.com/wyve-lang/wls",
+  "lead": "The Wyve language specification, with every example run by the compiler",
+  "heading": "wls: the Wyve language specification",
+  "language": "Python",
+  "languages": [
+   "Python"
+  ],
+  "stars": 1,
+  "commits": 19,
+  "years": {
+   "2026": 19
+  },
+  "first": "2026-12-29",
+  "last": "2026-12-30",
+  "license": "Apache-2.0",
+  "topics": [],
+  "plate": "code",
+  "score": 10.4
+ },
+ {
+  "full": "wyve-lang/llvm-irlink",
+  "owner": "wyve-lang",
+  "name": "llvm-irlink",
+  "url": "https://github.com/wyve-lang/llvm-irlink",
+  "lead": "From LLVM IR to a linked program, with the opt, llc and rust-lld that Rust ships",
+  "heading": "llvm-irlink",
+  "language": "Rust",
+  "languages": [
+   "Rust"
+  ],
+  "stars": 1,
+  "commits": 4,
+  "years": {
+   "2026": 4
+  },
+  "first": "2026-12-30",
+  "last": "2026-12-30",
+  "license": "Apache-2.0",
+  "topics": [
+   "compiler",
+   "linker",
+   "llvm",
+   "rust",
+   "wasm"
+  ],
+  "plate": "code",
+  "sample": {
+   "lang": "",
+   "code": "LLVM IR ──> opt ──> llc ──> rust-lld ──> program, .wasm"
+  },
+  "score": 10.1
+ },
+ {
+  "full": "wyve-lang/wjq",
+  "owner": "wyve-lang",
+  "name": "wjq",
+  "url": "https://github.com/wyve-lang/wjq",
+  "lead": "The jq language, written in Wyve",
+  "heading": "wjq",
+  "language": "Wyve",
+  "languages": [
+   "Wyve",
+   "Python",
+   "Shell"
+  ],
+  "stars": 0,
+  "commits": 69,
+  "years": {
+   "2026": 69
+  },
+  "first": "2026-12-30",
+  "last": "2026-12-31",
+  "license": "Apache-2.0",
+  "topics": [
+   "command-line",
+   "jq",
+   "json",
+   "objective-c",
+   "wyve"
+  ],
+  "plate": "code",
+  "sample": {
+   "lang": "",
+   "code": "echo '{\"a\":[1,2,3]}' | ./wjq -c '.a | map(. * 2)'\n[2,4,6]"
+  },
+  "score": 6.4
+ },
+ {
+  "full": "wyve-lang/xv6-wyve",
+  "owner": "wyve-lang",
+  "name": "xv6-wyve",
+  "url": "https://github.com/wyve-lang/xv6-wyve",
+  "lead": "xv6, with its kernel going from C to Wyve one file at a time",
+  "heading": "xv6 in Wyve",
+  "language": "Wyve",
+  "languages": [
+   "Wyve",
+   "C",
+   "Python"
+  ],
+  "stars": 0,
+  "commits": 41,
+  "years": {
+   "2026": 41
+  },
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "license": "NOASSERTION",
+  "topics": [],
+  "plate": "code",
+  "sample": {
+   "lang": "console",
+   "code": "$ make qemu\n$ ./test-xv6.py -q usertests\n$ wyvec run tests/disk.wyv -- fs.img"
+  },
+  "score": 5.8
+ },
+ {
+  "full": "wyve-lang/homebrew-tap",
+  "owner": "wyve-lang",
+  "name": "homebrew-tap",
+  "url": "https://github.com/wyve-lang/homebrew-tap",
+  "lead": "Homebrew tap for Wyve",
+  "heading": "Homebrew tap for Wyve",
+  "language": "Python",
+  "languages": [
+   "Python",
+   "Ruby"
+  ],
+  "stars": 0,
+  "commits": 14,
+  "years": {
+   "2026": 14
+  },
+  "first": "2026-12-28",
+  "last": "2026-12-31",
+  "topics": [],
+  "plate": "code",
+  "score": 5.3
+ },
+ {
+  "full": "wyve-lang/objc-spec",
+  "owner": "wyve-lang",
+  "name": "objc-spec",
+  "url": "https://github.com/wyve-lang/objc-spec",
+  "lead": "Objective-C as clang reads it: the syntax and the rules, with every example checked by clang",
+  "heading": "Objective-C, as clang reads it",
+  "language": "Python",
+  "languages": [
+   "Python",
+   "C"
+  ],
+  "stars": 0,
+  "commits": 1,
+  "years": {
+   "2026": 1
+  },
+  "first": "2026-12-29",
+  "last": "2026-12-29",
+  "license": "Apache-2.0",
+  "topics": [],
+  "plate": "code",
+  "score": 5
+ },
+ {
+  "full": "wyve-lang/wyve-lang.github.io",
+  "owner": "wyve-lang",
+  "name": "wyve-lang.github.io",
+  "url": "https://github.com/wyve-lang/wyve-lang.github.io",
+  "site": "https://wyve-lang.github.io/",
+  "lead": "The website of Wyve",
+  "heading": "wyve-lang.github.io",
+  "language": "HTML",
+  "languages": [
+   "HTML"
+  ],
+  "stars": 0,
+  "commits": 1,
+  "years": {
+   "2026": 1
+  },
+  "first": "2026-12-31",
+  "last": "2026-12-31",
+  "topics": [],
+  "plate": "site",
+  "score": 5
+ },
+ {
+  "full": "nautrahq/nautra",
+  "owner": "nautrahq",
+  "name": "nautra",
+  "url": "https://github.com/nautrahq/nautra",
+  "site": "https://nautra.dev/",
+  "lead": "Build, ship and run WebAssembly workloads — a container engine for Wasm components, with exactly what you grant them.",
+  "heading": "nautra.toml",
+  "language": "Almide",
+  "languages": [
+   "Almide",
+   "Python",
+   "Rust"
+  ],
+  "stars": 5,
+  "commits": 1034,
+  "years": {
+   "2026": 1034
+  },
+  "first": "2026-11-15",
+  "last": "2026-12-28",
+  "tag": "v0.9.1",
+  "license": "Apache-2.0",
+  "topics": [
+   "component-model",
+   "container",
+   "oci",
+   "runtime",
+   "wasi",
+   "wasm",
+   "webassembly"
+  ],
+  "og": "https://repository-images.githubusercontent.com/1458369931/37805b6d-724d-4fe5-ae1c-0063d20ee702",
+  "plate": "og",
+  "sample": {
+   "lang": "text",
+   "code": "$ nautra build -t upper:v1 .\nupper:v1  sha256:802fb65f45b0acc4f189fca1e7d3deb22aadf4f363c035a0bbdbdcc1969c04b5\n\n$ nautra run upper:v1\nnautra: this image asks for grants this run does not give: -v <dir>:/data  --allow-net api.example.com:443  -e API_TOKEN\nError: fs.read_text(\"/data/in.txt\"): Bad file descriptor (os error 9)\n\n$ nautra run -v ./data:/data upper:v1\ncopied 5 characters from /data/in.txt to /data/out.txt"
+  },
+  "score": 40
  }
 ]

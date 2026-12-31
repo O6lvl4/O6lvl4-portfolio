@@ -12,7 +12,7 @@
   "name": "O6lvl4",
   "realName": "本寺 広海",
   "nameEn": "PUBLIC WORK",
-  "life": "205 repos",
+  "life": "214 repos",
   "avatar": "assets/avatar.png",
   "role": "開発の道具を、言語からつくる。",
   "ogham": {
@@ -97,7 +97,7 @@
   "breakdown": "何を書いてきたか",
   "allWorks": "全部を一覧で見る",
   "home": "プロフィールへ",
-  "briefLead": "系統ごとに、いちばん手を入れているものを一つずつ。残りは一覧で見られます。",
+  "briefLead": "系統ごとに三つまで。系統名からその全部が見られます。",
   "listLead": "言語をつくり、その上に道具を重ねる。開発ツールからAIの基盤、小さな実験まで、これまでにつくってきたものをまとめました。気になる分野からご覧ください。"
  },
  "index": {
@@ -105,9 +105,9 @@
   "first": true
  },
  "home": {
-  "kicker": "公開リポジトリ 205 件",
+  "kicker": "公開リポジトリ 214 件",
   "lead": "Almideと、コードを書く人やエージェントのための道具を開発しています。",
-  "note": "公開リポジトリ 205 件を並べた頁です。各プロジェクトの図版は、作者が設定したプレビュー画像・そのサイトの画面・コマンドの出力・README の要約から作りました。",
+  "note": "公開リポジトリ 214 件を並べた頁です。各プロジェクトの図版は、作者が設定したプレビュー画像・そのサイトの画面・コマンドの出力・README の要約から作りました。",
   "description": "必要な道具を、言語からつくるプログラマーです。静的型付け言語 Almide を設計し、その上でコードを読む道具からエージェントの実行環境までつくっています。"
  },
  "landing": {
@@ -119,9 +119,9 @@
    {
     "heading": "よく書く言語",
     "items": [
-     "Almide（112）",
-     "Python（45）",
-     "Shell（40）",
+     "Almide（113）",
+     "Python（51）",
+     "Shell（41）",
      "JavaScript（36）",
      "TypeScript（34）"
     ]
@@ -142,8 +142,8 @@
   "timeline": [
    {
     "period": "2026年",
-    "title": "172件を始めた",
-    "lead": "almide、porta、als、sprid ほか168件",
+    "title": "181件を始めた",
+    "lead": "almide、porta、nautra、als ほか177件",
     "tags": [
      "Rust",
      "Almide"
@@ -201,16 +201,14 @@
   ],
   "showcase": [
    "almide/almide",
-   "O6lvl4/hew",
-   "almide/porta",
-   "O6lvl4/codopsy",
-   "O6lvl4/golemide",
+   "nautrahq/nautra",
+   "wyve-lang/wyve",
    "O6lvl4/comide"
   ],
   "panel": [
    {
     "key": "org",
-    "value": "5"
+    "value": "7"
    },
    {
     "key": "最初のコミット",
@@ -218,41 +216,41 @@
    },
    {
     "key": "直近の更新",
-    "value": "cyber-incident-chronicle · 2026年12月"
+    "value": "wyve · 2027年1月"
    },
    {
     "key": "Almide で書いた割合",
-    "value": "45%",
-    "fill": 0.45
+    "value": "43%",
+    "fill": 0.43
    },
    {
-    "key": "2026年のコミット",
-    "value": "99%",
-    "fill": 0.99
+    "key": "2027年のコミット",
+    "value": "0%",
+    "fill": 0
    }
   ],
   "figures": [
    {
-    "value": "205",
+    "value": "214",
     "label": "公開リポジトリ"
    },
    {
-    "value": "29,839",
+    "value": "33,796",
     "label": "コミット"
    },
    {
-    "value": "17",
+    "value": "18",
     "label": "言語"
    },
    {
-    "value": "5",
+    "value": "6",
     "label": "年"
    }
   ],
   "langs": [
    {
     "name": "Almide",
-    "count": 92,
+    "count": 93,
     "color": "currentColor"
    },
    {
@@ -272,17 +270,17 @@
    },
    {
     "name": "Rust",
-    "count": 12,
+    "count": 13,
     "color": "#dea584"
    },
    {
     "name": "Python",
-    "count": 9,
+    "count": 12,
     "color": "#3572a5"
    },
    {
     "name": "HTML",
-    "count": 8,
+    "count": 9,
     "color": "#e34c26"
    },
    {
@@ -299,6 +297,10 @@
     "name": "CSS",
     "count": 3,
     "color": "#563d7c"
+   },
+   {
+    "name": "Wyve",
+    "count": 3
    },
    {
     "name": "C",
@@ -354,18 +356,36 @@
    {
     "name": "almd-mc",
     "count": 24
+   },
+   {
+    "name": "wyve-lang",
+    "count": 8
+   },
+   {
+    "name": "nautrahq",
+    "count": 1
    }
   ],
   "orgCommits": [
    {
     "name": "almide",
-    "count": 25571,
+    "count": 25619,
     "of": 36
    },
    {
     "name": "O6lvl4",
-    "count": 3393,
+    "count": 3404,
     "of": 131
+   },
+   {
+    "name": "wyve-lang",
+    "count": 2864,
+    "of": 8
+   },
+   {
+    "name": "nautrahq",
+    "count": 1034,
+    "of": 1
    },
    {
     "name": "almide-graphics",
@@ -402,7 +422,11 @@
    },
    {
     "name": "2026",
-    "count": 29594
+    "count": 33436
+   },
+   {
+    "name": "2027",
+    "count": 115
    }
   ]
  },
@@ -411,29 +435,33 @@
    "id": "almide",
    "title": "言語をつくる",
    "short": "言語",
-   "intro": "静的型付けの言語 Almide 本体と、その周り。規範的な意味論と適合性コーパス（als）、文法の一元管理（almide-grammar）とそこから作るパーサ（parsegen・tree-sitter-almide）、エディタ支援（vscode-almide）、他言語と WASM への書き出し（almide-bindgen・almide-wasm-bindgen・almide-lander）、ドキュメントと playground、そして生成コードが直されても壊れない率を毎日測る場（almide-dojo）。Almideで書いた証明言語Arlkもここに含みます。wyveは、LLVM IRの一層上に静的な意味論を置き、最適化器に契約を書かせるRacket製の言語です。",
+   "intro": "静的型付けの言語 Almide 本体と、その周り。規範的な意味論と適合性コーパス（als）、文法の一元管理（almide-grammar）とそこから作るパーサ（parsegen・tree-sitter-almide）、エディタ支援（vscode-almide）、他言語と WASM への書き出し（almide-bindgen・almide-wasm-bindgen・almide-lander）、ドキュメントと playground、そして生成コードが直されても壊れない率を毎日測る場（almide-dojo）。Almideで書いた証明言語Arlkもここに含みます。WyveはObjective-C風の構文を持ち、LLVMに最適化の契約を伝えるコンパイル言語です。言語仕様（wls）や関連ツールもここに含みます。",
    "figures": [
     {
-     "value": "25",
+     "value": "33",
      "label": "公開リポジトリ"
     },
     {
-     "value": "25,141",
+     "value": "28,053",
      "label": "コミット"
     },
     {
-     "value": "6",
+     "value": "8",
      "label": "言語"
     },
     {
-     "value": "2026–2026",
+     "value": "2026–2027",
      "label": "期間"
     }
    ],
    "years": [
     {
      "name": "2026",
-     "count": 25141
+     "count": 27938
+    },
+    {
+     "name": "2027",
+     "count": 115
     }
    ],
    "works": [
@@ -463,7 +491,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "21,392"
+       "value": "21,439"
       },
       {
        "label": "初回",
@@ -489,7 +517,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-30"
+      "date": "2026-12-31"
      }
     },
     {
@@ -533,6 +561,61 @@
      ],
      "order": {
       "date": "2026-12-30"
+     }
+    },
+    {
+     "image": "plates/shared/wyve-lang/wyve.jpg",
+     "readme": {
+      "lead": "LLVM向けの最適化契約を検査するコンパイル言語",
+      "points": [
+       "Objective-C風の構文",
+       "メモリ範囲・副作用を検査",
+       "ベクトル化の要求と失敗理由"
+      ]
+     },
+     "id": "wyve-lang/wyve",
+     "title": "wyve",
+     "titleEn": "LLVM向けの最適化契約を検査するコンパイル言語",
+     "date": "2027年1月",
+     "format": "Wyve",
+     "credit": "wyve-lang",
+     "url": "https://github.com/wyve-lang/wyve",
+     "tags": [
+      "Wyve",
+      "C",
+      "Rust",
+      "compiler"
+     ],
+     "stats": [
+      {
+       "label": "コミット",
+       "value": "2,715"
+      },
+      {
+       "label": "初回",
+       "value": "2026年6月"
+      },
+      {
+       "label": "リリース",
+       "value": "v0.8.1"
+      },
+      {
+       "label": "星",
+       "value": "1"
+      }
+     ],
+     "links": [
+      {
+       "label": "リポジトリ",
+       "href": "https://github.com/wyve-lang/wyve"
+      },
+      {
+       "label": "サイト",
+       "href": "https://wyve-lang.github.io/"
+      }
+     ],
+     "order": {
+      "date": "2027-01-01"
      }
     },
     {
@@ -681,7 +764,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "671"
+       "value": "672"
       },
       {
        "label": "初回",
@@ -699,7 +782,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-30"
+      "date": "2026-12-31"
      }
     },
     {
@@ -739,6 +822,81 @@
      ],
      "order": {
       "date": "2026-12-13"
+     }
+    },
+    {
+     "image": "",
+     "id": "wyve-lang/wls",
+     "title": "wls",
+     "titleEn": "Wyveの規範的な言語仕様と適合性テスト集",
+     "date": "2026年12月",
+     "format": "Python",
+     "credit": "wyve-lang",
+     "url": "https://github.com/wyve-lang/wls",
+     "tags": [
+      "Python"
+     ],
+     "stats": [
+      {
+       "label": "コミット",
+       "value": "19"
+      },
+      {
+       "label": "初回",
+       "value": "2026年12月"
+      },
+      {
+       "label": "星",
+       "value": "1"
+      }
+     ],
+     "links": [
+      {
+       "label": "リポジトリ",
+       "href": "https://github.com/wyve-lang/wls"
+      }
+     ],
+     "order": {
+      "date": "2026-12-30"
+     }
+    },
+    {
+     "image": "",
+     "id": "wyve-lang/llvm-irlink",
+     "title": "llvm-irlink",
+     "titleEn": "Rust付属LLVMツールでIRをリンクするライブラリ",
+     "date": "2026年12月",
+     "format": "Rust",
+     "credit": "wyve-lang",
+     "url": "https://github.com/wyve-lang/llvm-irlink",
+     "tags": [
+      "Rust",
+      "compiler",
+      "linker",
+      "llvm"
+     ],
+     "stats": [
+      {
+       "label": "コミット",
+       "value": "4"
+      },
+      {
+       "label": "初回",
+       "value": "2026年12月"
+      },
+      {
+       "label": "星",
+       "value": "1"
+      }
+     ],
+     "links": [
+      {
+       "label": "リポジトリ",
+       "href": "https://github.com/wyve-lang/llvm-irlink"
+      }
+     ],
+     "order": {
+      "date": "2026-12-30"
      }
     },
     {
@@ -1233,6 +1391,75 @@
     },
     {
      "image": "",
+     "id": "wyve-lang/wjq",
+     "title": "wjq",
+     "titleEn": "Wyveで実装したjqのJSONフィルター処理系",
+     "date": "2026年12月",
+     "format": "Wyve",
+     "credit": "wyve-lang",
+     "url": "https://github.com/wyve-lang/wjq",
+     "tags": [
+      "Wyve",
+      "Python",
+      "Shell",
+      "command-line"
+     ],
+     "stats": [
+      {
+       "label": "コミット",
+       "value": "69"
+      },
+      {
+       "label": "初回",
+       "value": "2026年12月"
+      }
+     ],
+     "links": [
+      {
+       "label": "リポジトリ",
+       "href": "https://github.com/wyve-lang/wjq"
+      }
+     ],
+     "order": {
+      "date": "2026-12-31"
+     }
+    },
+    {
+     "image": "",
+     "id": "wyve-lang/xv6-wyve",
+     "title": "xv6-wyve",
+     "titleEn": "xv6, with its kernel going from C to Wyve one file at a time",
+     "date": "2026年12月",
+     "format": "Wyve",
+     "credit": "wyve-lang",
+     "url": "https://github.com/wyve-lang/xv6-wyve",
+     "tags": [
+      "Wyve",
+      "C",
+      "Python"
+     ],
+     "stats": [
+      {
+       "label": "コミット",
+       "value": "41"
+      },
+      {
+       "label": "初回",
+       "value": "2026年12月"
+      }
+     ],
+     "links": [
+      {
+       "label": "リポジトリ",
+       "href": "https://github.com/wyve-lang/xv6-wyve"
+      }
+     ],
+     "order": {
+      "date": "2026-12-31"
+     }
+    },
+    {
+     "image": "",
      "id": "almide/cloud-examples",
      "title": "cloud-examples",
      "titleEn": "同じAlmideのJSON APIを複数クラウドで動かす例",
@@ -1263,6 +1490,39 @@
      ],
      "order": {
       "date": "2026-11-06"
+     }
+    },
+    {
+     "image": "",
+     "id": "wyve-lang/homebrew-tap",
+     "title": "homebrew-tap",
+     "titleEn": "WyveコンパイラのHomebrew配布リポジトリ",
+     "date": "2026年12月",
+     "format": "Python",
+     "credit": "wyve-lang",
+     "url": "https://github.com/wyve-lang/homebrew-tap",
+     "tags": [
+      "Python",
+      "Ruby"
+     ],
+     "stats": [
+      {
+       "label": "コミット",
+       "value": "14"
+      },
+      {
+       "label": "初回",
+       "value": "2026年12月"
+      }
+     ],
+     "links": [
+      {
+       "label": "リポジトリ",
+       "href": "https://github.com/wyve-lang/homebrew-tap"
+      }
+     ],
+     "order": {
+      "date": "2026-12-31"
      }
     },
     {
@@ -1328,6 +1588,75 @@
      ],
      "order": {
       "date": "2026-12-20"
+     }
+    },
+    {
+     "image": "",
+     "id": "wyve-lang/objc-spec",
+     "title": "objc-spec",
+     "titleEn": "clangの構文解釈に基づくObjective-C仕様集",
+     "date": "2026年12月",
+     "format": "Python",
+     "credit": "wyve-lang",
+     "url": "https://github.com/wyve-lang/objc-spec",
+     "tags": [
+      "Python",
+      "C"
+     ],
+     "stats": [
+      {
+       "label": "コミット",
+       "value": "1"
+      },
+      {
+       "label": "初回",
+       "value": "2026年12月"
+      }
+     ],
+     "links": [
+      {
+       "label": "リポジトリ",
+       "href": "https://github.com/wyve-lang/objc-spec"
+      }
+     ],
+     "order": {
+      "date": "2026-12-29"
+     }
+    },
+    {
+     "image": "",
+     "id": "wyve-lang/wyve-lang.github.io",
+     "title": "wyve-lang.github.io",
+     "titleEn": "The website of Wyve",
+     "date": "2026年12月",
+     "format": "HTML",
+     "credit": "wyve-lang",
+     "url": "https://github.com/wyve-lang/wyve-lang.github.io",
+     "tags": [
+      "HTML"
+     ],
+     "stats": [
+      {
+       "label": "コミット",
+       "value": "1"
+      },
+      {
+       "label": "初回",
+       "value": "2026年12月"
+      }
+     ],
+     "links": [
+      {
+       "label": "リポジトリ",
+       "href": "https://github.com/wyve-lang/wyve-lang.github.io"
+      },
+      {
+       "label": "サイト",
+       "href": "https://wyve-lang.github.io/"
+      }
+     ],
+     "order": {
+      "date": "2026-12-31"
      }
     },
     {
@@ -1854,14 +2183,14 @@
    "id": "agent-tools",
    "title": "エージェントの道具",
    "short": "エージェントの道具",
-   "intro": "モデルがコードを読み、直し、測るための道具。構造で読む hew、構文木をつくる gramide と各言語のパッケージ、質を採点する codopsy、文脈を守る ctxgate、エージェントを閉じ込める porta、証拠に基づいて編集する golemide とそれに編集を任せる対話エージェント comide、その道具呼び出しを一つずつ閉じ込める onogoro、主張を出典と照合する emet、複数のエージェントを束ねる ccgrid。どれも自分の作業で毎日使うものから始まっています。",
+   "intro": "モデルがコードを読み、直し、測るための道具。構造で読む hew、構文木をつくる gramide と各言語のパッケージ、質を採点する codopsy、文脈を守る ctxgate、エージェントを閉じ込める porta、渡した権限だけで Wasm を動かす nautra、証拠に基づいて編集する golemide とそれに編集を任せる対話エージェント comide、その道具呼び出しを一つずつ閉じ込める onogoro、主張を出典と照合する emet、複数のエージェントを束ねる ccgrid。どれも自分の作業で毎日使うものから始まっています。",
    "figures": [
     {
-     "value": "33",
+     "value": "34",
      "label": "公開リポジトリ"
     },
     {
-     "value": "1,456",
+     "value": "2,496",
      "label": "コミット"
     },
     {
@@ -1880,7 +2209,7 @@
     },
     {
      "name": "2026",
-     "count": 1440
+     "count": 2480
     }
    ],
    "works": [
@@ -1933,6 +2262,61 @@
      ],
      "order": {
       "date": "2026-12-24"
+     }
+    },
+    {
+     "image": "plates/shared/nautrahq/nautra.jpg",
+     "readme": {
+      "lead": "渡した権限だけで動かす、WebAssemblyのコンテナエンジン",
+      "points": [
+       "権限ゼロから始まり、runに書いた分だけ使える",
+       "イメージにまとめ、OCIレジストリで配布",
+       "デーモンもroot権限も要らない"
+      ]
+     },
+     "id": "nautrahq/nautra",
+     "title": "nautra",
+     "titleEn": "渡した権限だけで動かす、WebAssemblyのコンテナエンジン",
+     "date": "2026年12月",
+     "format": "Almide",
+     "credit": "nautrahq",
+     "url": "https://github.com/nautrahq/nautra",
+     "tags": [
+      "Almide",
+      "Python",
+      "Rust",
+      "component-model"
+     ],
+     "stats": [
+      {
+       "label": "コミット",
+       "value": "1,034"
+      },
+      {
+       "label": "初回",
+       "value": "2026年11月"
+      },
+      {
+       "label": "タグ",
+       "value": "v0.9.1"
+      },
+      {
+       "label": "星",
+       "value": "5"
+      }
+     ],
+     "links": [
+      {
+       "label": "リポジトリ",
+       "href": "https://github.com/nautrahq/nautra"
+      },
+      {
+       "label": "サイト",
+       "href": "https://nautra.dev/"
+      }
+     ],
+     "order": {
+      "date": "2026-12-28"
      }
     },
     {
@@ -2011,7 +2395,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "51"
+       "value": "57"
       },
       {
        "label": "初回",
@@ -2019,7 +2403,7 @@
       },
       {
        "label": "リリース",
-       "value": "v2.3.1"
+       "value": "v2.4.1"
       },
       {
        "label": "星",
@@ -2033,7 +2417,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-24"
+      "date": "2026-12-31"
      }
     },
     {
@@ -2312,15 +2696,7 @@
      }
     },
     {
-     "image": "plates/shared/O6lvl4/golemide.jpg",
-     "readme": {
-      "lead": "読んで、直して、テストを回す。同じモデルで Aider より多く解くコーディングエージェント",
-      "points": [
-       "Aider の多言語ベンチ 225 問で 75.1%（$0.45）。同じモデル・同じ環境で Aider は 67.1%",
-       "試行を 8 回まで許すと、Rust と Python の 64 問を全問正解（$0.23）",
-       "書き込む前に構文を検査し、壊れた編集はファイルに残さない"
-      ]
-     },
+     "image": "",
      "id": "O6lvl4/golemide",
      "title": "golemide",
      "titleEn": "読んで、直して、テストを回す。同じモデルで Aider より多く解くコーディングエージェント",
@@ -4699,7 +5075,7 @@
      "label": "公開リポジトリ"
     },
     {
-     "value": "195",
+     "value": "197",
      "label": "コミット"
     },
     {
@@ -4714,7 +5090,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 195
+     "count": 197
     }
    ],
    "works": [
@@ -4898,7 +5274,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "60"
+       "value": "62"
       },
       {
        "label": "初回",
@@ -4912,7 +5288,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-29"
+      "date": "2026-12-31"
      }
     }
    ]
@@ -5114,7 +5490,7 @@
      "label": "公開リポジトリ"
     },
     {
-     "value": "302",
+     "value": "304",
      "label": "コミット"
     },
     {
@@ -5129,7 +5505,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 302
+     "count": 304
     }
    ],
    "works": [
@@ -5195,7 +5571,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "145"
+       "value": "146"
       },
       {
        "label": "初回",
@@ -5213,7 +5589,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-30"
+      "date": "2026-12-31"
      }
     },
     {
@@ -5233,7 +5609,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "96"
+       "value": "97"
       },
       {
        "label": "初回",
@@ -5251,7 +5627,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-30"
+      "date": "2026-12-31"
      }
     },
     {
@@ -6800,7 +7176,7 @@
      "label": "公開リポジトリ"
     },
     {
-     "value": "777",
+     "value": "778",
      "label": "コミット"
     },
     {
@@ -6831,7 +7207,7 @@
     },
     {
      "name": "2026",
-     "count": 628
+     "count": 629
     }
    ],
    "works": [
@@ -7061,7 +7437,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "194"
+       "value": "195"
       },
       {
        "label": "初回",
@@ -7075,7 +7451,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-30"
+      "date": "2026-12-31"
      }
     },
     {

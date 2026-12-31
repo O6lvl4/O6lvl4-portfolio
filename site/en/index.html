@@ -137,14 +137,14 @@ html:is([lang='ja'], [lang='zh']) :is(
 html:is([lang='ja'], [lang='zh']) :is(
   .panel-key, .org-btn, .tl-count, .locale-btn, .entry-social-link, .om-link,
   .repo-lang-tag, .repo-date, .show-more-btn, .show-more-count, .section-count,
-  .entry-handle-at, .lbr-name, .lbr-count, .note-key, .fam-link-count, .lbr-sub
+  .entry-handle-at, .lbr-name, .lbr-count, .note-key, .lbr-sub
 ) { font-size: 0.6875rem; }
 html:is([lang='ja'], [lang='zh']) h4.readme-h2,
 html:is([lang='ja'], [lang='zh']) .hdr-nav a { font-size: 0.6875rem; }
 /* Reading text, not a label: one notch up for CJK as well. */
 html:is([lang='ja'], [lang='zh']) :is(.readme-p, .entry-bio) { font-size: 0.9375rem; }
 html:is([lang='ja'], [lang='zh']) :is(
-  .note-foot, .fam-link, .fam-back, .om-path, .entry-handle, .panel-val,
+  .note-foot, .fam-back, .om-path, .entry-handle, .panel-val,
   .repo-go, .om-updated-val, .repo-stars, .repo-meta-unit
 ) { font-size: 0.75rem; }
 /* Japanese breaks where a phrase ends, not between any two characters, so a line never
@@ -1405,20 +1405,22 @@ h4.readme-h2 {
 
 /* ─── the families, and the page each one has ───────────────────────────── */
 
-/* One line of links, not fourteen cards: the front page says which families there are and lets a
-   reader open one; the family's own page is where its introduction belongs. */
-.fam-links { display: flex; flex-wrap: wrap; gap: 0.375rem; margin-bottom: 1.5rem; }
-.fam-link {
-  display: inline-flex; align-items: center; gap: 0.4rem;
-  padding: 0.3125rem 0.625rem;
-  font-family: var(--font-mono); font-size: 0.625rem; letter-spacing: 0.04em;
-  color: var(--fg-muted); border: 1px solid var(--border); border-radius: var(--radius-sm);
-  transition: color 0.12s, border-color 0.12s;
+/* A card per family: what it is called, how much is in it, and a few works by name. */
+.fam-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 1rem; list-style: none; }
+.fam-card { min-width: 0; padding: 1.5rem 1.5rem 1rem; }
+.fam-card-title { font-size: 1rem; font-weight: 600; line-height: 1.5; }
+.fam-card-title a { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; color: var(--fg); text-decoration: none; }
+.fam-card-title a:hover { color: var(--red); }
+.fam-card-count { font-family: var(--font-mono); font-size: 0.8125rem; font-weight: 400; color: var(--fg-muted); font-variant-numeric: tabular-nums; }
+.fam-works { list-style: none; margin-top: 0.875rem; }
+.fam-works li { border-top: 1px solid var(--border); }
+.fam-work { display: block; padding: 0.75rem 0; color: inherit; text-decoration: none; }
+.fam-work-name { display: block; font-family: var(--font-mono); font-size: 0.875rem; font-weight: 500; color: var(--fg); overflow-wrap: anywhere; }
+.fam-work:hover .fam-work-name { text-decoration: underline; text-underline-offset: 3px; }
+.fam-work-desc {
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden;
+  margin-top: 0.25rem; font-size: 0.75rem; line-height: 1.6; color: var(--fg-muted);
 }
-.fam-link:hover { color: var(--fg); border-color: var(--border-mid); }
-.fam-link-mark { font-family: var(--font-ogham); font-size: 0.8125rem; color: var(--fg-faint); }
-.fam-link:hover .fam-link-mark { color: var(--red); }
-.fam-link-count { font-size: 0.5625rem; color: var(--fg-faint); font-variant-numeric: tabular-nums; }
 
 /* a family's own page */
 .fam-hero { display: flex; align-items: flex-start; justify-content: space-between; gap: 2rem; margin-bottom: var(--item-gap); }
@@ -1545,46 +1547,13 @@ a.show-more-btn { display: inline-flex; align-items: baseline; gap: 0.25rem; tex
   .repo-row { padding-inline: 0.5rem; margin-inline: -0.5rem; }
 }
 
-/* fit: oghma surfaces — the panels sit as solid instruments on a lit ground. There is no blur
-   anywhere: a translucent pane costs a backdrop snapshot per frame, and the page is a list of
-   hundreds of lines that has to scroll. What is left is what the light was for — the field behind
-   the page, the hairline grid it is set out on, and the red that marks what is chosen. */
+/* fit: oghma surfaces — solid panels on a plain ground, told apart by a hairline and nothing else.
+   No blur, glow or pattern: the page is a list of hundreds of lines that has to be read and
+   scrolled. The one colour is the red that marks what is chosen. */
 
 :root {
   --radius: 14px;
   --radius-sm: 10px;
-}
-
-/* ── the lit ground ─────────────────────────────────────────────────────── */
-/* The field is painted by the body's own layers, so the body itself must not paint over them:
-   the ground colour stays on `html`, where the canvas takes it from. */
-body { background: transparent; }
-
-body::before {
-  content: '';
-  position: fixed;
-  inset: 0;
-  z-index: -2;
-  background:
-    radial-gradient(38rem 30rem at 16% 22%, var(--bloom-1), transparent 70%),
-    radial-gradient(34rem 26rem at 90% 30%, var(--bloom-2), transparent 72%),
-    radial-gradient(44rem 32rem at 74% 84%, var(--bloom-1), transparent 70%),
-    radial-gradient(40rem 30rem at 32% 68%, var(--bloom-3), transparent 72%),
-    var(--bg);
-}
-
-/* the grid a panel is set out on: hairlines, only just visible */
-body::after {
-  content: '';
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  background-image:
-    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
-    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
-  background-size: 3.5rem 3.5rem;
-  mask-image: radial-gradient(150% 120% at 50% -10%, black, transparent 90%);
 }
 
 /* ── the panels ─────────────────────────────────────────────────────────── */
@@ -1594,6 +1563,7 @@ body::after {
 .kpi-card,
 .object-meta-panel,
 .readme-panel,
+.fam-card,
 .repo-list,
 .theme-toggle,
 .locale-switcher,
@@ -1603,13 +1573,13 @@ body::after {
 .org-rail .org-btn {
   background: var(--bg-raised);
   border: 1px solid var(--border);
-  box-shadow: 0 1px 2px var(--panel-shadow);
 }
 
 .instrument-panel,
 .kpi-card,
 .object-meta-panel,
 .readme-panel,
+.fam-card,
 .repo-list,
 .stat-panel { border-radius: var(--radius); }
 .theme-toggle,
@@ -1642,30 +1612,15 @@ body::after {
 .repo-item { border-radius: var(--radius-sm); }
 .repo-item:hover { background: var(--bg-subtle); }
 
-/* ── where the light catches ─────────────────────────────────────────────── */
+/* ── under the pointer ─────────────────────────────────────────────── */
 
 .kpi-card:hover,
-.fam-link:hover,
 .show-more-btn:hover,
 .lang-chip:hover {
   border-color: var(--border-mid);
-  box-shadow: 0 2px 6px var(--panel-shadow);
 }
 
-/* the red index mark carries a little light of its own */
-.hdr-callsign::before { box-shadow: 0 0 10px 1px color-mix(in oklch, var(--red) 50%, transparent); }
-.tl-bar.current { box-shadow: 0 0 20px -6px color-mix(in oklch, var(--red) 60%, transparent); }
-
-/* the hairline that says a bar is live, the way an instrument's own edge is lit */
 .site-header { position: sticky; }
-.site-header::after {
-  content: '';
-  position: absolute;
-  inset: auto 0 -1px;
-  height: 1px;
-  pointer-events: none;
-  background: linear-gradient(90deg, transparent, color-mix(in oklch, var(--red) 70%, transparent) 30%, color-mix(in oklch, var(--red) 70%, transparent) 70%, transparent);
-}
 /* the plate of a work opened in full keeps the panel's rounded corner */
 .readme-shot { border-radius: var(--radius) var(--radius) 0 0; overflow: hidden; }
 
@@ -1679,10 +1634,10 @@ body::after {
   <div class="main-wrap">
     <header class="site-header">
     <a class="hdr-callsign" href="./">O6lvl4</a>
-    <nav class="hdr-nav" aria-label="Page sections"><a href="./#entry" aria-current="location">About</a><a href="works/">Work</a><a href="./#object">One in full</a><a href="./#breakdown">What I have written</a></nav>
+    <nav class="hdr-nav" aria-label="Page sections"><a href="./#entry" aria-current="location">About</a><a href="./#object">One in full</a><a href="works/">Work</a><a href="./#breakdown">What I have written</a></nav>
     <div class="hdr-right">
-      <div class="hdr-readout"><span class="hdr-readout-val">205</span><span class="hdr-readout-lbl">repos</span></div>
-      <div class="hdr-readout"><span class="hdr-readout-val">17</span><span class="hdr-readout-lbl">langs</span></div>
+      <div class="hdr-readout"><span class="hdr-readout-val">214</span><span class="hdr-readout-lbl">repos</span></div>
+      <div class="hdr-readout"><span class="hdr-readout-val">18</span><span class="hdr-readout-lbl">langs</span></div>
       <div class="locale-switcher" role="group" aria-label="Language"><span class="locale-btn active" aria-current="true" lang="en">EN</span><a class="locale-btn" href="../ja/">日本</a><a class="locale-btn" href="../zh/">中文</a></div>
       <div class="theme-toggle" role="group" aria-label="Colour scheme">
         <button type="button" class="theme-icon-btn" data-theme-set="light" aria-pressed="false" aria-label="Light"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" width="13" height="13"><circle cx="8" cy="8" r="3"/><line x1="8" y1="1" x2="8" y2="2.5"/><line x1="8" y1="13.5" x2="8" y2="15"/><line x1="1" y1="8" x2="2.5" y2="8"/><line x1="13.5" y1="8" x2="15" y2="8"/><line x1="3.05" y1="3.05" x2="4.1" y2="4.1"/><line x1="11.9" y1="11.9" x2="12.95" y2="12.95"/><line x1="12.95" y1="3.05" x2="11.9" y2="4.1"/><line x1="4.1" y1="11.9" x2="3.05" y2="12.95"/></svg></button>
@@ -1720,272 +1675,9 @@ body::after {
     </div>
     </div>
   </section>
-        <section id="works" class="section" aria-labelledby="heading-works">
-    <div class="section-head">
-      <span class="ogham-mark" aria-hidden="true">ᚂ</span>
-      <h2 class="section-title" id="heading-works">Work</h2>
-      <span class="section-count">12 / 205</span>
-    </div>
-    <p class="works-lead">One from each family, the one most worked on. The rest are in the list.</p>
-    <nav class="fam-links" aria-label="Families"><a class="fam-link" href="almide/" title="Almide itself — a statically-typed language — and everything around it: the normative semantics with its conformance corpus (als), one source of truth for the grammar (almide-grammar) and the parsers built from it (parsegen, tree-sitter-almide), editor support (vscode-almide), exports to other languages and to WASM (almide-bindgen, almide-wasm-bindgen, almide-lander), the documentation and the playground, and a ground that measures every day how much generated code survives being modified (almide-dojo). Arlk is a proof language written in Almide that tracks a theorem&#39;s assumptions. wyve, written in Racket, puts static semantics above LLVM IR and asks the optimizer to record its contracts.">
-        <span class="fam-link-mark" aria-hidden="true">ᚁ</span>Making languages<span class="fam-link-count">25</span>
-      </a><a class="fam-link" href="stdlib/" title="Before writing in the language, the things you write with: pure-Almide parts — encodings (Base64, CSV, TOML, YAML, SVG), ciphers (AES, RSA, SHA-1), arbitrary-precision integers, a set of regular expressions folded into one DFA, and a door to SQLite.">
-        <span class="fam-link-mark" aria-hidden="true">ᚂ</span>Almide&#39;s standard library<span class="fam-link-count">11</span>
-      </a><a class="fam-link" href="agent-tools/" title="What a model needs to read, fix and measure code: hew reads by structure, gramide builds syntax trees with a package per language, codopsy grades quality, ctxgate keeps the context, porta boxes an agent in, golemide edits on evidence and comide, a terminal agent, hands its edits to golemide, onogoro confines each of its tool calls, emet checks a claim against its source, ccgrid runs a team of them. Each started as something needed that day.">
-        <span class="fam-link-mark" aria-hidden="true">ᚃ</span>Tools for coding agents<span class="fam-link-count">33</span>
-      </a><a class="fam-link" href="llm/" title="What it takes to actually use a model: one door to every provider (almai), an agent runtime written in Almide (homullus) with a hand that works a Mac (manus), a CLI that reaches many models through one mouth (llmine), and the model itself written in pure Almide and run as WASM (bonsai-almide).">
-        <span class="fam-link-mark" aria-hidden="true">ᚄ</span>Agents, and groundwork for LLMs<span class="fam-link-count">5</span>
-      </a><a class="fam-link" href="mc/" title="Minecraft&#39;s protocol implemented in Almide from the bottom up (mc-protocol): authentication, chunks, NBT, the registry, physics, pathfinding, inventory, PvP, a proxy, a server, and bots (mc-bot, craftsman) — replacing the layers of node-minecraft-protocol and prismarine in a typed language.">
-        <span class="fam-link-mark" aria-hidden="true">ᚅ</span>Minecraft, in Almide<span class="fam-link-count">25</span>
-      </a><a class="fam-link" href="graphics/" title="The layer for drawing in Almide: a GPU-native UI (ceangal) and its animation engine (ceangal-anime), Canvas and WebGL driven from WASM (obsid), pure maths primitives (lumen), a VRM/glTF character layer (cruth) with a toolkit for the files themselves (nendo), neural-network primitives (nn), and a differentiable-programming base with reverse-mode autograd (slabhra).">
-        <span class="fam-link-mark" aria-hidden="true">ᚆ</span>Drawing, and the maths under it<span class="fam-link-count">11</span>
-      </a><a class="fam-link" href="toolchain/" title="Having the right version of every language&#39;s toolchain at hand, and only when it is needed: a superposition that collapses on cd (qusp), a Go version manager at uv speed (gv) on the substrate the *v managers share (anyv-core), static PHP binaries that need no apt, brew or Docker (php-build-standalone), and my own tap (homebrew-tap).">
-        <span class="fam-link-mark" aria-hidden="true">ᚇ</span>Getting a toolchain in place<span class="fam-link-count">5</span>
-      </a><a class="fam-link" href="knowledge/" title="The layer for remembering what has been read: an Obsidian vault, Git LFS and all, seen as a graph (O6lvl4-knowledge); a CLI that revises a markdown vault by SM-2 (awen); the same thing as a macOS app (memre); and an Astro integration that turns a vault into a static knowledge base (graph-garden).">
-        <span class="fam-link-mark" aria-hidden="true">ᚈ</span>Keeping what is learnt<span class="fam-link-count">4</span>
-      </a><a class="fam-link" href="sites/" title="Things that open in a browser and are finished there: a sample portfolio for an artist (hokusai-portfolio), a timeline of chips and world affairs (chip-war-chronicle), agent benchmarks gathered into one table (agent-bench-matrix), a talk&#39;s slides, small apps that look after a body (gulp-coach, environment-health-viewer, tabi-navi), and two that play with sound (pitchy, almide-headset-eq).">
-        <span class="fam-link-mark" aria-hidden="true">ᚉ</span>Pages made to be looked at<span class="fam-link-count">9</span>
-      </a><a class="fam-link" href="tools/" title="The small binaries written for the day&#39;s work: getting paperwork out of the way (keiri, pdf-burger, resepy, capto, gformiac), looking at an environment and a machine (netcheck, igloc, syncenv, macleap, dns-checker), switching accounts (azprofile, chropen), turning what is written into something you can hand over (pagina, premaid, image-catalog-composer), hearing about a supply-chain attack early (tocsin, tocsin-almd), lifting a UI&#39;s structure into a Layout AST (uimodulay), and my own working protocol with the checker that grades against it (O6lvl4-protocol, O6lvl4-vitals).">
-        <span class="fam-link-mark" aria-hidden="true">ᚊ</span>Tools at hand<span class="fam-link-count">25</span>
-      </a><a class="fam-link" href="other-langs/" title="Written outside my own language: lean2ts turns Lean 4 theorems into TypeScript property tests, lean4-rust-backend lowers Lean to Rust, and before either of those comes the practice (hello-lean4, lean-lang-sandbox, lean4-practice, fizzbuzz-lean4-lib, fizzbuzz-lean4-cli); zfp is a zero-cost functional toolkit that disappears into Zig&#39;s types; sashiko watches Ruby&#39;s concurrency boundaries through OpenTelemetry; archgopher, in Go, pushes the expected load through a Terraform architecture and reads its cost and headroom.">
-        <span class="fam-link-mark" aria-hidden="true">ᚋ</span>Writing in other languages<span class="fam-link-count">10</span>
-      </a><a class="fam-link" href="lab/" title="Touched, compared and left standing: sound made with my own language (almide-audio-poc) and tracing written in it (almide-otel-demo), the way Go reads from version to version (go1.26-vs-go1.27, go1.27-vs-almide), and a template or a study per language and per framework. They are kept because the next time the same wall comes up, the record helps.">
-        <span class="fam-link-mark" aria-hidden="true">ᚌ</span>Things tried out<span class="fam-link-count">42</span>
-      </a></nav>
-    <ul class="repo-list" role="list" aria-label="Work"><li class="repo-item" data-org="almide" data-lang="Rust" data-name="almide" data-date="2026-12-30" data-commits="21392" data-rank="0">
-      <a class="repo-row" href="https://github.com/almide/almide" target="_blank" rel="noopener noreferrer">
-        <div>
-          <div class="repo-top-line">
-            <span class="repo-name">almide</span>
-            <span class="repo-org-tag">Languages</span>
-          </div>
-          <p class="repo-desc">A statically typed language built for one thing: code that survives AI edits</p>
-          <ul class="repo-topics"><li class="repo-topic">Almide</li><li class="repo-topic">Shell</li><li class="repo-topic">code-generation</li></ul>
-        </div>
-        <div class="repo-meta">
-          <span class="repo-stars">21,392<span class="repo-meta-unit"> Commits</span></span>
-          <time class="repo-date" datetime="2026-12-30">Dec 2026</time>
-          <div class="repo-foot">
-            <span class="repo-lang-tag"><span class="lang-dot" style="background:#dea584;width:5px;height:5px" aria-hidden="true"></span>Rust</span>
-
-          </div>
-        </div>
-      </a>
-    </li><li class="repo-item" data-org="stdlib" data-lang="Almide" data-name="yaml" data-date="2026-12-13" data-commits="18" data-rank="1">
-      <a class="repo-row" href="https://github.com/almide/yaml" target="_blank" rel="noopener noreferrer">
-        <div>
-          <div class="repo-top-line">
-            <span class="repo-name">yaml</span>
-            <span class="repo-org-tag">Stdlib</span>
-          </div>
-          <p class="repo-desc">Pure Almide YAML parser and serializer for Almide, with Codec integration for typed records</p>
-          <ul class="repo-topics"><li class="repo-topic">almide</li><li class="repo-topic">parser</li><li class="repo-topic">yaml</li></ul>
-        </div>
-        <div class="repo-meta">
-          <span class="repo-stars">18<span class="repo-meta-unit"> Commits</span></span>
-          <time class="repo-date" datetime="2026-12-13">Dec 2026</time>
-          <div class="repo-foot">
-            <span class="repo-lang-tag"><span class="lang-dot" style="background:currentColor;width:5px;height:5px" aria-hidden="true"></span>Almide</span>
-
-          </div>
-        </div>
-      </a>
-    </li><li class="repo-item" data-org="agent-tools" data-lang="Rust" data-name="porta" data-date="2026-12-24" data-commits="317" data-rank="2">
-      <a class="repo-row" href="https://github.com/almide/porta" target="_blank" rel="noopener noreferrer">
-        <div>
-          <div class="repo-top-line">
-            <span class="repo-name">porta</span>
-            <span class="repo-org-tag">Agent tools</span>
-          </div>
-          <p class="repo-desc">Run an agent with only the permissions you actually granted it</p>
-          <ul class="repo-topics"><li class="repo-topic">Python</li><li class="repo-topic">Almide</li><li class="repo-topic">ai-agent</li></ul>
-        </div>
-        <div class="repo-meta">
-          <span class="repo-stars">317<span class="repo-meta-unit"> Commits</span></span>
-          <time class="repo-date" datetime="2026-12-24">Dec 2026</time>
-          <div class="repo-foot">
-            <span class="repo-lang-tag"><span class="lang-dot" style="background:#dea584;width:5px;height:5px" aria-hidden="true"></span>Rust</span>
-
-          </div>
-        </div>
-      </a>
-    </li><li class="repo-item" data-org="llm" data-lang="JavaScript" data-name="bonsai-almide" data-date="2026-12-13" data-commits="97" data-rank="3">
-      <a class="repo-row" href="https://github.com/almide/bonsai-almide" target="_blank" rel="noopener noreferrer">
-        <div>
-          <div class="repo-top-line">
-            <span class="repo-name">bonsai-almide</span>
-            <span class="repo-org-tag">LLM groundwork</span>
-          </div>
-          <p class="repo-desc">Browser chat demo running the Bonsai 1-bit LLM compiled to WASM through the Almide language</p>
-          <ul class="repo-topics"><li class="repo-topic">Almide</li><li class="repo-topic">HTML</li></ul>
-        </div>
-        <div class="repo-meta">
-          <span class="repo-stars">97<span class="repo-meta-unit"> Commits</span></span>
-          <time class="repo-date" datetime="2026-12-13">Dec 2026</time>
-          <div class="repo-foot">
-            <span class="repo-lang-tag"><span class="lang-dot" style="background:#f1e05a;width:5px;height:5px" aria-hidden="true"></span>JavaScript</span>
-
-          </div>
-        </div>
-      </a>
-    </li><li class="repo-item" data-org="mc" data-lang="Almide" data-name="mc-protocol" data-date="2026-11-06" data-commits="23" data-rank="4">
-      <a class="repo-row" href="https://github.com/almd-mc/mc-protocol" target="_blank" rel="noopener noreferrer">
-        <div>
-          <div class="repo-top-line">
-            <span class="repo-name">mc-protocol</span>
-            <span class="repo-org-tag">Minecraft</span>
-          </div>
-          <p class="repo-desc">Minecraft protocol implementation in Almide: TCP, packet framing, encryption, compression</p>
-          
-        </div>
-        <div class="repo-meta">
-          <span class="repo-stars">23<span class="repo-meta-unit"> Commits</span></span>
-          <time class="repo-date" datetime="2026-11-06">Nov 2026</time>
-          <div class="repo-foot">
-            <span class="repo-lang-tag"><span class="lang-dot" style="background:currentColor;width:5px;height:5px" aria-hidden="true"></span>Almide</span>
-
-          </div>
-        </div>
-      </a>
-    </li><li class="repo-item" data-org="graphics" data-lang="Almide" data-name="snaidhm" data-date="2026-11-20" data-commits="179" data-rank="5">
-      <a class="repo-row" href="https://github.com/almide-graphics/snaidhm" target="_blank" rel="noopener noreferrer">
-        <div>
-          <div class="repo-top-line">
-            <span class="repo-name">snaidhm</span>
-            <span class="repo-org-tag">Drawing</span>
-          </div>
-          <p class="repo-desc">A WebGPU-based 2D and 3D rendering foundation for Almide</p>
-          <ul class="repo-topics"><li class="repo-topic">JavaScript</li><li class="repo-topic">Rust</li></ul>
-        </div>
-        <div class="repo-meta">
-          <span class="repo-stars">179<span class="repo-meta-unit"> Commits</span></span>
-          <time class="repo-date" datetime="2026-11-20">Nov 2026</time>
-          <div class="repo-foot">
-            <span class="repo-lang-tag"><span class="lang-dot" style="background:currentColor;width:5px;height:5px" aria-hidden="true"></span>Almide</span>
-
-          </div>
-        </div>
-      </a>
-    </li><li class="repo-item" data-org="toolchain" data-lang="Rust" data-name="qusp" data-date="2026-10-08" data-commits="100" data-rank="6">
-      <a class="repo-row" href="https://github.com/O6lvl4/qusp" target="_blank" rel="noopener noreferrer">
-        <div>
-          <div class="repo-top-line">
-            <span class="repo-name">qusp</span>
-            <span class="repo-org-tag">Toolchains</span>
-          </div>
-          <p class="repo-desc">A native-Rust multi-language toolchain manager driven by qusp.toml, locked in qusp.lock.</p>
-          <ul class="repo-topics"><li class="repo-topic">Shell</li><li class="repo-topic">Python</li><li class="repo-topic">asdf</li></ul>
-        </div>
-        <div class="repo-meta">
-          <span class="repo-stars">100<span class="repo-meta-unit"> Commits</span></span>
-          <time class="repo-date" datetime="2026-10-08">Oct 2026</time>
-          <div class="repo-foot">
-            <span class="repo-lang-tag"><span class="lang-dot" style="background:#dea584;width:5px;height:5px" aria-hidden="true"></span>Rust</span>
-
-          </div>
-        </div>
-      </a>
-    </li><li class="repo-item" data-org="knowledge" data-lang="JavaScript" data-name="o6lvl4-knowledge" data-date="2026-08-22" data-commits="275" data-rank="7">
-      <a class="repo-row" href="https://github.com/O6lvl4/O6lvl4-knowledge" target="_blank" rel="noopener noreferrer">
-        <div>
-          <div class="repo-top-line">
-            <span class="repo-name">O6lvl4-knowledge</span>
-            <span class="repo-org-tag">Knowledge</span>
-          </div>
-          <p class="repo-desc">An Obsidian knowledge base stored with Git LFS, with a graph viewer for browsing it</p>
-          <ul class="repo-topics"><li class="repo-topic">TypeScript</li><li class="repo-topic">CSS</li></ul>
-        </div>
-        <div class="repo-meta">
-          <span class="repo-stars">275<span class="repo-meta-unit"> Commits</span></span>
-          <time class="repo-date" datetime="2026-08-22">Aug 2026</time>
-          <div class="repo-foot">
-            <span class="repo-lang-tag"><span class="lang-dot" style="background:#f1e05a;width:5px;height:5px" aria-hidden="true"></span>JavaScript</span>
-
-          </div>
-        </div>
-      </a>
-    </li><li class="repo-item" data-org="sites" data-lang="TypeScript" data-name="chip-war-chronicle" data-date="2026-12-30" data-commits="145" data-rank="8">
-      <a class="repo-row" href="https://github.com/O6lvl4/chip-war-chronicle" target="_blank" rel="noopener noreferrer">
-        <div>
-          <div class="repo-top-line">
-            <span class="repo-name">chip-war-chronicle</span>
-            <span class="repo-org-tag">Pages</span>
-          </div>
-          <p class="repo-desc">Swimlane timeline of semiconductors and world affairs, 2018–2026, with sourced events and causal links.</p>
-          <ul class="repo-topics"><li class="repo-topic">JavaScript</li><li class="repo-topic">CSS</li></ul>
-        </div>
-        <div class="repo-meta">
-          <span class="repo-stars">145<span class="repo-meta-unit"> Commits</span></span>
-          <time class="repo-date" datetime="2026-12-30">Dec 2026</time>
-          <div class="repo-foot">
-            <span class="repo-lang-tag"><span class="lang-dot" style="background:#3178c6;width:5px;height:5px" aria-hidden="true"></span>TypeScript</span>
-
-          </div>
-        </div>
-      </a>
-    </li><li class="repo-item" data-org="tools" data-lang="Rust" data-name="pagina" data-date="2026-05-20" data-commits="34" data-rank="9">
-      <a class="repo-row" href="https://github.com/O6lvl4/pagina" target="_blank" rel="noopener noreferrer">
-        <div>
-          <div class="repo-top-line">
-            <span class="repo-name">pagina</span>
-            <span class="repo-org-tag">Tools at hand</span>
-          </div>
-          <p class="repo-desc">Rust engine that converts HTML with CSS Paged Media into PDF, built on Servo components</p>
-          <ul class="repo-topics"><li class="repo-topic">HTML</li><li class="repo-topic">Shell</li></ul>
-        </div>
-        <div class="repo-meta">
-          <span class="repo-stars">34<span class="repo-meta-unit"> Commits</span></span>
-          <time class="repo-date" datetime="2026-05-20">May 2026</time>
-          <div class="repo-foot">
-            <span class="repo-lang-tag"><span class="lang-dot" style="background:#dea584;width:5px;height:5px" aria-hidden="true"></span>Rust</span>
-
-          </div>
-        </div>
-      </a>
-    </li><li class="repo-item" data-org="other-langs" data-lang="Go" data-name="archgopher" data-date="2026-12-02" data-commits="182" data-rank="10">
-      <a class="repo-row" href="https://github.com/O6lvl4/archgopher" target="_blank" rel="noopener noreferrer">
-        <div>
-          <div class="repo-top-line">
-            <span class="repo-name">archgopher</span>
-            <span class="repo-org-tag">Other languages</span>
-          </div>
-          <p class="repo-desc">Read an architecture before you build it: push the expected load through Terraform and read cost, headroom, latency and availability</p>
-          <ul class="repo-topics"><li class="repo-topic">TypeScript</li><li class="repo-topic">CSS</li></ul>
-        </div>
-        <div class="repo-meta">
-          <span class="repo-stars">182<span class="repo-meta-unit"> Commits</span></span>
-          <time class="repo-date" datetime="2026-12-02">Dec 2026</time>
-          <div class="repo-foot">
-            <span class="repo-lang-tag"><span class="lang-dot" style="background:#00add8;width:5px;height:5px" aria-hidden="true"></span>Go</span>
-
-          </div>
-        </div>
-      </a>
-    </li><li class="repo-item" data-org="lab" data-lang="Almide" data-name="sprid" data-date="2026-11-20" data-commits="228" data-rank="11">
-      <a class="repo-row" href="https://github.com/O6lvl4/sprid" target="_blank" rel="noopener noreferrer">
-        <div>
-          <div class="repo-top-line">
-            <span class="repo-name">sprid</span>
-            <span class="repo-org-tag">Tried out</span>
-          </div>
-          <p class="repo-desc">A lightweight macOS and Linux terminal for long interactive CLI sessions</p>
-          <ul class="repo-topics"><li class="repo-topic">Rust</li><li class="repo-topic">Python</li></ul>
-        </div>
-        <div class="repo-meta">
-          <span class="repo-stars">228<span class="repo-meta-unit"> Commits</span></span>
-          <time class="repo-date" datetime="2026-11-20">Nov 2026</time>
-          <div class="repo-foot">
-            <span class="repo-lang-tag"><span class="lang-dot" style="background:currentColor;width:5px;height:5px" aria-hidden="true"></span>Almide</span>
-
-          </div>
-        </div>
-      </a>
-    </li></ul>
-    <a class="show-more-btn" href="works/">See the whole list<span class="show-more-count"> (205)</span></a>
-  </section>
         <section id="object" class="section" aria-labelledby="heading-object">
     <div class="section-head">
-      <span class="ogham-mark" aria-hidden="true">ᚃ</span>
+      <span class="ogham-mark" aria-hidden="true">ᚂ</span>
       <h2 class="section-title" id="heading-object">Selected work</h2>
       
     </div>
@@ -1997,42 +1689,182 @@ body::after {
       <h4 class="readme-h2">What it does</h4><ul class="readme-points"><li>One metric: how much code still passes after an AI&#39;s edits</li><li>Diagnostics that name the one fix, not a list of guesses</li><li>Native via Rust and WebAssembly, byte-identical output</li></ul>
       <div class="om-links"><a class="om-link" href="https://github.com/almide/almide" target="_blank" rel="noopener noreferrer">Source code</a><a class="om-link" href="https://almide.github.io/docs/" target="_blank" rel="noopener noreferrer">Documentation</a></div>
     </article>
-      <article class="readme-panel" aria-label="hew README">
-      <figure class="readme-shot"><img src="img/plates/shared/O6lvl4/hew-lo.webp" width="640" height="320" alt="O6lvl4「hew」" loading="lazy" decoding="async"></figure>
-      <h3 class="readme-h1">hew</h3>
-      <p class="readme-p">Read code the way a model should: cat, grep and sed for coding agents</p>
-      <h4 class="readme-h2">What it does</h4><ul class="readme-points"><li>Name a function or type, get exactly that back</li><li>Numbered, sized output: no line the agent did not ask for</li><li>grep folds repeats and names the function each match sits in</li></ul>
-      <div class="om-links"><a class="om-link" href="https://github.com/O6lvl4/hew" target="_blank" rel="noopener noreferrer">Source code</a></div>
+      <article class="readme-panel" aria-label="nautra README">
+      <figure class="readme-shot"><img src="img/plates/shared/nautrahq/nautra-lo.webp" width="640" height="269" alt="O6lvl4「nautra」" loading="lazy" decoding="async"></figure>
+      <h3 class="readme-h1">nautra</h3>
+      <p class="readme-p">A container engine for WebAssembly that runs a workload with exactly what you grant it</p>
+      <h4 class="readme-h2">What it does</h4><ul class="readme-points"><li>Starts with nothing; gets only what `run` names</li><li>Packed as images, moved through any OCI registry</li><li>No daemon and no root</li></ul>
+      <div class="om-links"><a class="om-link" href="https://github.com/nautrahq/nautra" target="_blank" rel="noopener noreferrer">Source code</a><a class="om-link" href="https://nautra.dev/" target="_blank" rel="noopener noreferrer">Site</a></div>
     </article>
-      <article class="readme-panel" aria-label="porta README">
-      <figure class="readme-shot"><img src="img/plates/shared/almide/porta-lo.webp" width="640" height="357" alt="O6lvl4「porta」" loading="lazy" decoding="async"></figure>
-      <h3 class="readme-h1">porta</h3>
-      <p class="readme-p">Run an agent with only the permissions you actually granted it</p>
-      <h4 class="readme-h2">What it does</h4><ul class="readme-points"><li>OS-enforced limits for the CLI agents you already use</li><li>A WASM runtime for the agents you build yourself</li><li>One porta.toml, and no Docker</li></ul>
-      <div class="om-links"><a class="om-link" href="https://github.com/almide/porta" target="_blank" rel="noopener noreferrer">Source code</a></div>
-    </article>
-      <article class="readme-panel" aria-label="codopsy README">
-      <figure class="readme-shot"><img src="img/plates/shared/O6lvl4/codopsy-lo.webp" width="640" height="320" alt="O6lvl4「codopsy」" loading="lazy" decoding="async"></figure>
-      <h3 class="readme-h1">codopsy</h3>
-      <p class="readme-p">Static analysis that scores 35 languages on one scale</p>
-      <h4 class="readme-h2">What it does</h4><ul class="readme-points"><li>182 rules and complexity, summed up as a grade from A to F</li><li>Never runs your code: one binary, no compilers or language servers</li><li>Checks only the diff, and fails CI when quality drops</li></ul>
-      <div class="om-links"><a class="om-link" href="https://github.com/O6lvl4/codopsy" target="_blank" rel="noopener noreferrer">Source code</a></div>
-    </article>
-      <article class="readme-panel" aria-label="golemide README">
-      <figure class="readme-shot"><img src="img/plates/shared/O6lvl4/golemide-lo.webp" width="640" height="320" alt="O6lvl4「golemide」" loading="lazy" decoding="async"></figure>
-      <h3 class="readme-h1">golemide</h3>
-      <p class="readme-p">Read, edit, run the tests: a coding agent that solves more than Aider on the same model</p>
-      <h4 class="readme-h2">What it does</h4><ul class="readme-points"><li>75.1% on Aider&#39;s 225-exercise polyglot benchmark for $0.45; Aider, same model and container: 67.1%</li><li>Given eight attempts, all 64 Rust and Python exercises, for $0.23</li><li>Every edit is syntax-checked before it is written</li></ul>
-      <div class="om-links"><a class="om-link" href="https://github.com/O6lvl4/golemide" target="_blank" rel="noopener noreferrer">Source code</a></div>
+      <article class="readme-panel" aria-label="wyve README">
+      <figure class="readme-shot"><img src="img/plates/shared/wyve-lang/wyve-lo.webp" width="640" height="269" alt="O6lvl4「wyve」" loading="lazy" decoding="async"></figure>
+      <h3 class="readme-h1">wyve</h3>
+      <p class="readme-p">A compiled language that checks optimization contracts for LLVM.</p>
+      <h4 class="readme-h2">What it does</h4><ul class="readme-points"><li>Objective-C syntax without its runtime</li><li>Bounds, aliasing and effect contracts</li><li>Required vectorization checked at build time</li></ul>
+      <div class="om-links"><a class="om-link" href="https://github.com/wyve-lang/wyve" target="_blank" rel="noopener noreferrer">Source code</a><a class="om-link" href="https://wyve-lang.github.io/" target="_blank" rel="noopener noreferrer">Site</a></div>
     </article>
       <article class="readme-panel" aria-label="comide README">
-      <figure class="readme-shot"><img src="img/plates/shared/O6lvl4/comide-lo.webp" width="640" height="316" alt="O6lvl4「comide」" loading="lazy" decoding="async"></figure>
+      <figure class="readme-shot"><img src="img/plates/shared/O6lvl4/comide-lo.webp" width="640" height="269" alt="O6lvl4「comide」" loading="lazy" decoding="async"></figure>
       <h3 class="readme-h1">comide</h3>
       <p class="readme-p">A coding agent in the terminal, in the line of Claude Code, Codex and Aider</p>
       <h4 class="readme-h2">What it does</h4><ul class="readme-points"><li>Decides what to look at and what to change; golemide makes the edit and runs the tests</li><li>Its tools are programs that already exist: hew, gramide, golemide, ctxgate</li><li>Runs on Cloudflare, any OpenAI-compatible service, Anthropic, Gemini, a local server or your Claude login</li></ul>
       <div class="om-links"><a class="om-link" href="https://github.com/O6lvl4/comide" target="_blank" rel="noopener noreferrer">Source code</a></div>
     </article>
     </div>
+  </section>
+        <section id="works" class="section" aria-labelledby="heading-works">
+    <div class="section-head">
+      <span class="ogham-mark" aria-hidden="true">ᚃ</span>
+      <h2 class="section-title" id="heading-works">Work</h2>
+      <span class="section-count">214</span>
+    </div>
+    <p class="works-lead">Up to three from each family. A family&#39;s name opens all of it.</p>
+    <ul class="fam-cards" role="list"><li class="fam-card">
+      <h3 class="fam-card-title"><a href="almide/">Making languages<span class="fam-card-count">33</span></a></h3>
+      <ul class="fam-works" role="list"><li><a class="fam-work" href="https://github.com/almide/almide" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">almide</span>
+          <span class="fam-work-desc">A statically typed language built for one thing: code that survives AI edits</span>
+        </a></li><li><a class="fam-work" href="https://github.com/almide/als" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">als</span>
+          <span class="fam-work-desc">Normative semantics, contract ledger and conformance corpus that judge any almide binary; no compiler.</span>
+        </a></li><li><a class="fam-work" href="https://github.com/wyve-lang/wyve" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">wyve</span>
+          <span class="fam-work-desc">A compiled language that checks optimization contracts for LLVM.</span>
+        </a></li></ul>
+    </li><li class="fam-card">
+      <h3 class="fam-card-title"><a href="stdlib/">Almide&#39;s standard library<span class="fam-card-count">11</span></a></h3>
+      <ul class="fam-works" role="list"><li><a class="fam-work" href="https://github.com/almide/yaml" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">yaml</span>
+          <span class="fam-work-desc">Pure Almide YAML parser and serializer for Almide, with Codec integration for typed records</span>
+        </a></li><li><a class="fam-work" href="https://github.com/almide/dfa" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">dfa</span>
+          <span class="fam-work-desc">Multi-pattern DFA matcher for Almide: compiles a regex set into one leftmost-longest automaton.</span>
+        </a></li><li><a class="fam-work" href="https://github.com/almide/svg" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">svg</span>
+          <span class="fam-work-desc">Pure Almide library for generating SVG documents, working on all Almide targets.</span>
+        </a></li></ul>
+    </li><li class="fam-card">
+      <h3 class="fam-card-title"><a href="agent-tools/">Tools for coding agents<span class="fam-card-count">34</span></a></h3>
+      <ul class="fam-works" role="list"><li><a class="fam-work" href="https://github.com/almide/porta" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">porta</span>
+          <span class="fam-work-desc">Run an agent with only the permissions you actually granted it</span>
+        </a></li><li><a class="fam-work" href="https://github.com/nautrahq/nautra" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">nautra</span>
+          <span class="fam-work-desc">A container engine for WebAssembly that runs a workload with exactly what you grant it</span>
+        </a></li><li><a class="fam-work" href="https://github.com/O6lvl4/comide" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">comide</span>
+          <span class="fam-work-desc">A coding agent in the terminal, in the line of Claude Code, Codex and Aider</span>
+        </a></li></ul>
+    </li><li class="fam-card">
+      <h3 class="fam-card-title"><a href="llm/">Agents, and groundwork for LLMs<span class="fam-card-count">5</span></a></h3>
+      <ul class="fam-works" role="list"><li><a class="fam-work" href="https://github.com/almide/bonsai-almide" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">bonsai-almide</span>
+          <span class="fam-work-desc">Browser chat demo running the Bonsai 1-bit LLM compiled to WASM through the Almide language</span>
+        </a></li><li><a class="fam-work" href="https://github.com/almide-ai/almai" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">almai</span>
+          <span class="fam-work-desc">Multi-provider LLM client for Almide: one interface for every provider, pure Almide.</span>
+        </a></li><li><a class="fam-work" href="https://github.com/almide-ai/homullus" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">homullus</span>
+          <span class="fam-work-desc">Modular AI agent CLI runtime written in Almide, built on almai for multiple LLM providers</span>
+        </a></li></ul>
+    </li><li class="fam-card">
+      <h3 class="fam-card-title"><a href="mc/">Minecraft, in Almide<span class="fam-card-count">25</span></a></h3>
+      <ul class="fam-works" role="list"><li><a class="fam-work" href="https://github.com/almd-mc/mc-protocol" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">mc-protocol</span>
+          <span class="fam-work-desc">Minecraft protocol implementation in Almide: TCP, packet framing, encryption, compression</span>
+        </a></li><li><a class="fam-work" href="https://github.com/almd-mc/mc-bot-cli" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">mc-bot-cli</span>
+          <span class="fam-work-desc">A command-line interface for the Almide Minecraft bot, written in Almide.</span>
+        </a></li><li><a class="fam-work" href="https://github.com/almd-mc/mc-bot" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">mc-bot</span>
+          <span class="fam-work-desc">Minecraft bot framework in Almide handling authentication, login, NeoForge handshake and keep alive</span>
+        </a></li></ul>
+    </li><li class="fam-card">
+      <h3 class="fam-card-title"><a href="graphics/">Drawing, and the maths under it<span class="fam-card-count">11</span></a></h3>
+      <ul class="fam-works" role="list"><li><a class="fam-work" href="https://github.com/almide-graphics/nendo" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">nendo</span>
+          <span class="fam-work-desc">Avatar sculpting toolkit to inspect, edit and visually customize VRM 3D avatar files</span>
+        </a></li><li><a class="fam-work" href="https://github.com/almide-graphics/nn" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">nn</span>
+          <span class="fam-work-desc">Inference for Almide: Whisper plus Qwen CPU execution</span>
+        </a></li><li><a class="fam-work" href="https://github.com/almide-graphics/almide-shell" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">almide-shell</span>
+          <span class="fam-work-desc">A desktop shell for Hyprland written in Almide</span>
+        </a></li></ul>
+    </li><li class="fam-card">
+      <h3 class="fam-card-title"><a href="toolchain/">Getting a toolchain in place<span class="fam-card-count">5</span></a></h3>
+      <ul class="fam-works" role="list"><li><a class="fam-work" href="https://github.com/O6lvl4/php-build-standalone" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">php-build-standalone</span>
+          <span class="fam-work-desc">Pre-built static PHP binaries for every platform, needing no apt, brew or Docker to run.</span>
+        </a></li><li><a class="fam-work" href="https://github.com/O6lvl4/qusp" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">qusp</span>
+          <span class="fam-work-desc">A native-Rust multi-language toolchain manager driven by qusp.toml, locked in qusp.lock.</span>
+        </a></li><li><a class="fam-work" href="https://github.com/O6lvl4/gv" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">gv</span>
+          <span class="fam-work-desc">Fast single-binary Go version and toolchain manager in Rust, like uv for Python</span>
+        </a></li></ul>
+    </li><li class="fam-card">
+      <h3 class="fam-card-title"><a href="knowledge/">Keeping what is learnt<span class="fam-card-count">4</span></a></h3>
+      <ul class="fam-works" role="list"><li><a class="fam-work" href="https://github.com/O6lvl4/awen" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">awen</span>
+          <span class="fam-work-desc">Knowledge-retention CLI that runs SM-2 spaced repetition on a markdown vault, written in Almide</span>
+        </a></li><li><a class="fam-work" href="https://github.com/O6lvl4/O6lvl4-knowledge" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">O6lvl4-knowledge</span>
+          <span class="fam-work-desc">An Obsidian knowledge base stored with Git LFS, with a graph viewer for browsing it</span>
+        </a></li><li><a class="fam-work" href="https://github.com/O6lvl4/memre" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">memre</span>
+          <span class="fam-work-desc">Native macOS desktop app for AI-powered spaced repetition flashcards, with local-first storage.</span>
+        </a></li></ul>
+    </li><li class="fam-card">
+      <h3 class="fam-card-title"><a href="sites/">Pages made to be looked at<span class="fam-card-count">9</span></a></h3>
+      <ul class="fam-works" role="list"><li><a class="fam-work" href="https://github.com/O6lvl4/almide-headset-eq" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">almide-headset-eq</span>
+          <span class="fam-work-desc">Parametric EQ of cascaded RBJ biquads in Almide, correcting the CYBER CY-P5GMWHS headset&#39;s sound</span>
+        </a></li><li><a class="fam-work" href="https://github.com/O6lvl4/chip-war-chronicle" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">chip-war-chronicle</span>
+          <span class="fam-work-desc">Swimlane timeline of semiconductors and world affairs, 2018–2026, with sourced events and causal links.</span>
+        </a></li><li><a class="fam-work" href="https://github.com/O6lvl4/agent-bench-matrix" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">agent-bench-matrix</span>
+          <span class="fam-work-desc">A single table gathering public agent-benchmark leaderboards by model, with every number sourced.</span>
+        </a></li></ul>
+    </li><li class="fam-card">
+      <h3 class="fam-card-title"><a href="tools/">Tools at hand<span class="fam-card-count">25</span></a></h3>
+      <ul class="fam-works" role="list"><li><a class="fam-work" href="https://github.com/O6lvl4/gformiac" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">gformiac</span>
+          <span class="fam-work-desc">Infrastructure-as-code CLI that declaratively manages Google Forms from YAML definitions.</span>
+        </a></li><li><a class="fam-work" href="https://github.com/O6lvl4/tocsin" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">tocsin</span>
+          <span class="fam-work-desc">Early warning system that detects supply chain attacks from social signals before CVEs exist</span>
+        </a></li><li><a class="fam-work" href="https://github.com/O6lvl4/premaid" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">premaid</span>
+          <span class="fam-work-desc">A CLI that renders Mermaid diagrams to refined SVG and PNG using a custom pretty theme</span>
+        </a></li></ul>
+    </li><li class="fam-card">
+      <h3 class="fam-card-title"><a href="other-langs/">Writing in other languages<span class="fam-card-count">10</span></a></h3>
+      <ul class="fam-works" role="list"><li><a class="fam-work" href="https://github.com/O6lvl4/lean2ts" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">lean2ts</span>
+          <span class="fam-work-desc">Converts Lean 4 specs into TypeScript types, function stubs and fast-check property tests.</span>
+        </a></li><li><a class="fam-work" href="https://github.com/O6lvl4/zfp" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">zfp</span>
+          <span class="fam-work-desc">Zero-cost functional programming toolkit for Zig, working directly on native ?T and E!T</span>
+        </a></li><li><a class="fam-work" href="https://github.com/O6lvl4/sashiko" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">sashiko</span>
+          <span class="fam-work-desc">Ruby library that keeps OpenTelemetry traces connected across Thread, Fiber, queue and Ractor boundaries.</span>
+        </a></li></ul>
+    </li><li class="fam-card">
+      <h3 class="fam-card-title"><a href="lab/">Things tried out<span class="fam-card-count">42</span></a></h3>
+      <ul class="fam-works" role="list"><li><a class="fam-work" href="https://github.com/O6lvl4/sprid" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">sprid</span>
+          <span class="fam-work-desc">A lightweight macOS and Linux terminal for long interactive CLI sessions</span>
+        </a></li><li><a class="fam-work" href="https://github.com/O6lvl4/ruby-kaigi-kaigi-2027-lab" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">ruby-kaigi-kaigi-2027-lab</span>
+          <span class="fam-work-desc">An unofficial guide to public information about RubyKaigi 2027 in Miyazaki.</span>
+        </a></li><li><a class="fam-work" href="https://github.com/O6lvl4/pqc-litmus" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">pqc-litmus</span>
+          <span class="fam-work-desc">Check a website’s TLS certificate and key exchange method.</span>
+        </a></li></ul>
+    </li></ul>
+    <a class="show-more-btn" href="works/">See the whole list<span class="show-more-count"> (214)</span></a>
   </section>
         <section id="breakdown" class="section" aria-labelledby="heading-breakdown">
     <div class="section-head">
@@ -2044,104 +1876,110 @@ body::after {
     <div class="lang-dist-grid">
       <div><div class="lang-bar-row">
       <span class="lbr-name"><span class="lang-dot" style="background:currentColor;width:5px;height:5px" aria-hidden="true"></span>Almide</span>
-      <div class="lbr-track" role="meter" aria-valuenow="92" aria-valuemin="0" aria-valuemax="92" aria-label="Almide">
+      <div class="lbr-track" role="meter" aria-valuenow="93" aria-valuemin="0" aria-valuemax="93" aria-label="Almide">
         <div class="lbr-fill" style="width:100.0%;background:currentColor"></div>
       </div>
-      <span class="lbr-count" aria-hidden="true">92</span>
+      <span class="lbr-count" aria-hidden="true">93</span>
     </div><div class="lang-bar-row">
       <span class="lbr-name"><span class="lang-dot" style="background:#3178c6;width:5px;height:5px" aria-hidden="true"></span>TypeScript</span>
-      <div class="lbr-track" role="meter" aria-valuenow="25" aria-valuemin="0" aria-valuemax="92" aria-label="TypeScript">
-        <div class="lbr-fill" style="width:27.2%;background:#3178c6"></div>
+      <div class="lbr-track" role="meter" aria-valuenow="25" aria-valuemin="0" aria-valuemax="93" aria-label="TypeScript">
+        <div class="lbr-fill" style="width:26.9%;background:#3178c6"></div>
       </div>
       <span class="lbr-count" aria-hidden="true">25</span>
     </div><div class="lang-bar-row">
       <span class="lbr-name"><span class="lang-dot" style="background:#00add8;width:5px;height:5px" aria-hidden="true"></span>Go</span>
-      <div class="lbr-track" role="meter" aria-valuenow="16" aria-valuemin="0" aria-valuemax="92" aria-label="Go">
-        <div class="lbr-fill" style="width:17.4%;background:#00add8"></div>
+      <div class="lbr-track" role="meter" aria-valuenow="16" aria-valuemin="0" aria-valuemax="93" aria-label="Go">
+        <div class="lbr-fill" style="width:17.2%;background:#00add8"></div>
       </div>
       <span class="lbr-count" aria-hidden="true">16</span>
     </div><div class="lang-bar-row">
       <span class="lbr-name"><span class="lang-dot" style="background:#f1e05a;width:5px;height:5px" aria-hidden="true"></span>JavaScript</span>
-      <div class="lbr-track" role="meter" aria-valuenow="16" aria-valuemin="0" aria-valuemax="92" aria-label="JavaScript">
-        <div class="lbr-fill" style="width:17.4%;background:#f1e05a"></div>
+      <div class="lbr-track" role="meter" aria-valuenow="16" aria-valuemin="0" aria-valuemax="93" aria-label="JavaScript">
+        <div class="lbr-fill" style="width:17.2%;background:#f1e05a"></div>
       </div>
       <span class="lbr-count" aria-hidden="true">16</span>
     </div><div class="lang-bar-row">
       <span class="lbr-name"><span class="lang-dot" style="background:#dea584;width:5px;height:5px" aria-hidden="true"></span>Rust</span>
-      <div class="lbr-track" role="meter" aria-valuenow="12" aria-valuemin="0" aria-valuemax="92" aria-label="Rust">
-        <div class="lbr-fill" style="width:13.0%;background:#dea584"></div>
+      <div class="lbr-track" role="meter" aria-valuenow="13" aria-valuemin="0" aria-valuemax="93" aria-label="Rust">
+        <div class="lbr-fill" style="width:14.0%;background:#dea584"></div>
+      </div>
+      <span class="lbr-count" aria-hidden="true">13</span>
+    </div><div class="lang-bar-row">
+      <span class="lbr-name"><span class="lang-dot" style="background:#3572a5;width:5px;height:5px" aria-hidden="true"></span>Python</span>
+      <div class="lbr-track" role="meter" aria-valuenow="12" aria-valuemin="0" aria-valuemax="93" aria-label="Python">
+        <div class="lbr-fill" style="width:12.9%;background:#3572a5"></div>
       </div>
       <span class="lbr-count" aria-hidden="true">12</span>
     </div><div class="lang-bar-row">
-      <span class="lbr-name"><span class="lang-dot" style="background:#3572a5;width:5px;height:5px" aria-hidden="true"></span>Python</span>
-      <div class="lbr-track" role="meter" aria-valuenow="9" aria-valuemin="0" aria-valuemax="92" aria-label="Python">
-        <div class="lbr-fill" style="width:9.8%;background:#3572a5"></div>
+      <span class="lbr-name"><span class="lang-dot" style="background:#e34c26;width:5px;height:5px" aria-hidden="true"></span>HTML</span>
+      <div class="lbr-track" role="meter" aria-valuenow="9" aria-valuemin="0" aria-valuemax="93" aria-label="HTML">
+        <div class="lbr-fill" style="width:9.7%;background:#e34c26"></div>
       </div>
       <span class="lbr-count" aria-hidden="true">9</span>
     </div><div class="lang-bar-row">
-      <span class="lbr-name"><span class="lang-dot" style="background:#e34c26;width:5px;height:5px" aria-hidden="true"></span>HTML</span>
-      <div class="lbr-track" role="meter" aria-valuenow="8" aria-valuemin="0" aria-valuemax="92" aria-label="HTML">
-        <div class="lbr-fill" style="width:8.7%;background:#e34c26"></div>
-      </div>
-      <span class="lbr-count" aria-hidden="true">8</span>
-    </div><div class="lang-bar-row">
       <span class="lbr-name"><span class="lang-dot" style="background:#4c3023;width:5px;height:5px" aria-hidden="true"></span>Lean</span>
-      <div class="lbr-track" role="meter" aria-valuenow="4" aria-valuemin="0" aria-valuemax="92" aria-label="Lean">
+      <div class="lbr-track" role="meter" aria-valuenow="4" aria-valuemin="0" aria-valuemax="93" aria-label="Lean">
         <div class="lbr-fill" style="width:4.3%;background:#4c3023"></div>
       </div>
       <span class="lbr-count" aria-hidden="true">4</span>
     </div><div class="lang-bar-row">
       <span class="lbr-name"><span class="lang-dot" style="background:#89e051;width:5px;height:5px" aria-hidden="true"></span>Shell</span>
-      <div class="lbr-track" role="meter" aria-valuenow="4" aria-valuemin="0" aria-valuemax="92" aria-label="Shell">
+      <div class="lbr-track" role="meter" aria-valuenow="4" aria-valuemin="0" aria-valuemax="93" aria-label="Shell">
         <div class="lbr-fill" style="width:4.3%;background:#89e051"></div>
       </div>
       <span class="lbr-count" aria-hidden="true">4</span>
     </div></div>
       <div><div class="lang-bar-row">
       <span class="lbr-name"><span class="lang-dot" style="background:#563d7c;width:5px;height:5px" aria-hidden="true"></span>CSS</span>
-      <div class="lbr-track" role="meter" aria-valuenow="3" aria-valuemin="0" aria-valuemax="92" aria-label="CSS">
-        <div class="lbr-fill" style="width:3.3%;background:#563d7c"></div>
+      <div class="lbr-track" role="meter" aria-valuenow="3" aria-valuemin="0" aria-valuemax="93" aria-label="CSS">
+        <div class="lbr-fill" style="width:3.2%;background:#563d7c"></div>
+      </div>
+      <span class="lbr-count" aria-hidden="true">3</span>
+    </div><div class="lang-bar-row">
+      <span class="lbr-name"><span class="lang-dot" style="background:currentColor;width:5px;height:5px" aria-hidden="true"></span>Wyve</span>
+      <div class="lbr-track" role="meter" aria-valuenow="3" aria-valuemin="0" aria-valuemax="93" aria-label="Wyve">
+        <div class="lbr-fill" style="width:3.2%"></div>
       </div>
       <span class="lbr-count" aria-hidden="true">3</span>
     </div><div class="lang-bar-row">
       <span class="lbr-name"><span class="lang-dot" style="background:#555555;width:5px;height:5px" aria-hidden="true"></span>C</span>
-      <div class="lbr-track" role="meter" aria-valuenow="2" aria-valuemin="0" aria-valuemax="92" aria-label="C">
+      <div class="lbr-track" role="meter" aria-valuenow="2" aria-valuemin="0" aria-valuemax="93" aria-label="C">
         <div class="lbr-fill" style="width:2.2%;background:#555555"></div>
       </div>
       <span class="lbr-count" aria-hidden="true">2</span>
     </div><div class="lang-bar-row">
       <span class="lbr-name"><span class="lang-dot" style="background:#000080;width:5px;height:5px" aria-hidden="true"></span>Lua</span>
-      <div class="lbr-track" role="meter" aria-valuenow="2" aria-valuemin="0" aria-valuemax="92" aria-label="Lua">
+      <div class="lbr-track" role="meter" aria-valuenow="2" aria-valuemin="0" aria-valuemax="93" aria-label="Lua">
         <div class="lbr-fill" style="width:2.2%;background:#000080"></div>
       </div>
       <span class="lbr-count" aria-hidden="true">2</span>
     </div><div class="lang-bar-row">
       <span class="lbr-name"><span class="lang-dot" style="background:#ec915c;width:5px;height:5px" aria-hidden="true"></span>Zig</span>
-      <div class="lbr-track" role="meter" aria-valuenow="1" aria-valuemin="0" aria-valuemax="92" aria-label="Zig">
+      <div class="lbr-track" role="meter" aria-valuenow="1" aria-valuemin="0" aria-valuemax="93" aria-label="Zig">
         <div class="lbr-fill" style="width:1.1%;background:#ec915c"></div>
       </div>
       <span class="lbr-count" aria-hidden="true">1</span>
     </div><div class="lang-bar-row">
       <span class="lbr-name"><span class="lang-dot" style="background:#701516;width:5px;height:5px" aria-hidden="true"></span>Ruby</span>
-      <div class="lbr-track" role="meter" aria-valuenow="1" aria-valuemin="0" aria-valuemax="92" aria-label="Ruby">
+      <div class="lbr-track" role="meter" aria-valuenow="1" aria-valuemin="0" aria-valuemax="93" aria-label="Ruby">
         <div class="lbr-fill" style="width:1.1%;background:#701516"></div>
       </div>
       <span class="lbr-count" aria-hidden="true">1</span>
     </div><div class="lang-bar-row">
       <span class="lbr-name"><span class="lang-dot" style="background:currentColor;width:5px;height:5px" aria-hidden="true"></span>MoonBit</span>
-      <div class="lbr-track" role="meter" aria-valuenow="1" aria-valuemin="0" aria-valuemax="92" aria-label="MoonBit">
+      <div class="lbr-track" role="meter" aria-valuenow="1" aria-valuemin="0" aria-valuemax="93" aria-label="MoonBit">
         <div class="lbr-fill" style="width:1.1%"></div>
       </div>
       <span class="lbr-count" aria-hidden="true">1</span>
     </div><div class="lang-bar-row">
       <span class="lbr-name"><span class="lang-dot" style="background:#00b4ab;width:5px;height:5px" aria-hidden="true"></span>Dart</span>
-      <div class="lbr-track" role="meter" aria-valuenow="1" aria-valuemin="0" aria-valuemax="92" aria-label="Dart">
+      <div class="lbr-track" role="meter" aria-valuenow="1" aria-valuemin="0" aria-valuemax="93" aria-label="Dart">
         <div class="lbr-fill" style="width:1.1%;background:#00b4ab"></div>
       </div>
       <span class="lbr-count" aria-hidden="true">1</span>
     </div><div class="lang-bar-row">
       <span class="lbr-name"><span class="lang-dot" style="background:currentColor;width:5px;height:5px" aria-hidden="true"></span>Makefile</span>
-      <div class="lbr-track" role="meter" aria-valuenow="1" aria-valuemin="0" aria-valuemax="92" aria-label="Makefile">
+      <div class="lbr-track" role="meter" aria-valuenow="1" aria-valuemin="0" aria-valuemax="93" aria-label="Makefile">
         <div class="lbr-fill" style="width:1.1%"></div>
       </div>
       <span class="lbr-count" aria-hidden="true">1</span>
@@ -2151,31 +1989,43 @@ body::after {
       <div class="timeline-sub">Commits by org</div>
       <div class="lang-bar-row org-bar-row">
         <a class="lbr-name" href="https://github.com/almide" target="_blank" rel="noopener noreferrer">almide<span class="lbr-sub">36</span></a>
-        <div class="lbr-track" role="meter" aria-valuenow="25571" aria-valuemin="0" aria-valuemax="25571" aria-label="almide">
+        <div class="lbr-track" role="meter" aria-valuenow="25619" aria-valuemin="0" aria-valuemax="25619" aria-label="almide">
           <div class="lbr-fill" style="width:100.0%"></div>
         </div>
-        <span class="lbr-count" aria-hidden="true">25,571</span>
+        <span class="lbr-count" aria-hidden="true">25,619</span>
       </div><div class="lang-bar-row org-bar-row">
         <a class="lbr-name" href="https://github.com/O6lvl4" target="_blank" rel="noopener noreferrer">O6lvl4<span class="lbr-sub">131</span></a>
-        <div class="lbr-track" role="meter" aria-valuenow="3393" aria-valuemin="0" aria-valuemax="25571" aria-label="O6lvl4">
+        <div class="lbr-track" role="meter" aria-valuenow="3404" aria-valuemin="0" aria-valuemax="25619" aria-label="O6lvl4">
           <div class="lbr-fill" style="width:13.3%"></div>
         </div>
-        <span class="lbr-count" aria-hidden="true">3,393</span>
+        <span class="lbr-count" aria-hidden="true">3,404</span>
+      </div><div class="lang-bar-row org-bar-row">
+        <a class="lbr-name" href="https://github.com/wyve-lang" target="_blank" rel="noopener noreferrer">wyve-lang<span class="lbr-sub">8</span></a>
+        <div class="lbr-track" role="meter" aria-valuenow="2864" aria-valuemin="0" aria-valuemax="25619" aria-label="wyve-lang">
+          <div class="lbr-fill" style="width:11.2%"></div>
+        </div>
+        <span class="lbr-count" aria-hidden="true">2,864</span>
+      </div><div class="lang-bar-row org-bar-row">
+        <a class="lbr-name" href="https://github.com/nautrahq" target="_blank" rel="noopener noreferrer">nautrahq<span class="lbr-sub">1</span></a>
+        <div class="lbr-track" role="meter" aria-valuenow="1034" aria-valuemin="0" aria-valuemax="25619" aria-label="nautrahq">
+          <div class="lbr-fill" style="width:4.0%"></div>
+        </div>
+        <span class="lbr-count" aria-hidden="true">1,034</span>
       </div><div class="lang-bar-row org-bar-row">
         <a class="lbr-name" href="https://github.com/almide-graphics" target="_blank" rel="noopener noreferrer">almide-graphics<span class="lbr-sub">11</span></a>
-        <div class="lbr-track" role="meter" aria-valuenow="598" aria-valuemin="0" aria-valuemax="25571" aria-label="almide-graphics">
+        <div class="lbr-track" role="meter" aria-valuenow="598" aria-valuemin="0" aria-valuemax="25619" aria-label="almide-graphics">
           <div class="lbr-fill" style="width:2.3%"></div>
         </div>
         <span class="lbr-count" aria-hidden="true">598</span>
       </div><div class="lang-bar-row org-bar-row">
         <a class="lbr-name" href="https://github.com/almd-mc" target="_blank" rel="noopener noreferrer">almd-mc<span class="lbr-sub">24</span></a>
-        <div class="lbr-track" role="meter" aria-valuenow="193" aria-valuemin="0" aria-valuemax="25571" aria-label="almd-mc">
+        <div class="lbr-track" role="meter" aria-valuenow="193" aria-valuemin="0" aria-valuemax="25619" aria-label="almd-mc">
           <div class="lbr-fill" style="width:0.8%"></div>
         </div>
         <span class="lbr-count" aria-hidden="true">193</span>
       </div><div class="lang-bar-row org-bar-row">
         <a class="lbr-name" href="https://github.com/almide-ai" target="_blank" rel="noopener noreferrer">almide-ai<span class="lbr-sub">3</span></a>
-        <div class="lbr-track" role="meter" aria-valuenow="84" aria-valuemin="0" aria-valuemax="25571" aria-label="almide-ai">
+        <div class="lbr-track" role="meter" aria-valuenow="84" aria-valuemin="0" aria-valuemax="25619" aria-label="almide-ai">
           <div class="lbr-fill" style="width:0.3%"></div>
         </div>
         <span class="lbr-count" aria-hidden="true">84</span>

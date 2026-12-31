@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script>document.documentElement.classList.add("js")</script>
 <title>言語をつくる | O6lvl4</title>
-<meta name="description" content="静的型付けの言語 Almide 本体と、その周り。規範的な意味論と適合性コーパス（als）、文法の一元管理（almide-grammar）とそこから作るパーサ（parsegen・tree-sitter-almide）、エディタ支援（vscode-almide）、他言語と WASM への書き出し（almide-bindgen・almide-wasm-bindgen・almide-lander）、ドキュメントと playground、そして生成コードが直されても壊れない率を毎日測る場（almide-dojo）。Almideで書いた証明言語Arlkもここに含みます。wyveは、LLVM IRの一層上に静的な意味論を置き、最適化器に契約を書かせるRacket製の言語です。">
+<meta name="description" content="静的型付けの言語 Almide 本体と、その周り。規範的な意味論と適合性コーパス（als）、文法の一元管理（almide-grammar）とそこから作るパーサ（parsegen・tree-sitter-almide）、エディタ支援（vscode-almide）、他言語と WASM への書き出し（almide-bindgen・almide-wasm-bindgen・almide-lander）、ドキュメントと playground、そして生成コードが直されても壊れない率を毎日測る場（almide-dojo）。Almideで書いた証明言語Arlkもここに含みます。WyveはObjective-C風の構文を持ち、LLVMに最適化の契約を伝えるコンパイル言語です。言語仕様（wls）や関連ツールもここに含みます。">
 <meta name="theme-color" content="light-dark(oklch(0.985 0.002 250), oklch(0.09 0.004 260))">
 <meta property="og:site_name" content="O6lvl4">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://o6lvl4.github.io/O6lvl4-portfolio/ja/almide/"><link rel="canonical" href="https://o6lvl4.github.io/O6lvl4-portfolio/ja/almide/">
 <meta property="og:title" content="言語をつくる | O6lvl4">
-<meta property="og:description" content="静的型付けの言語 Almide 本体と、その周り。規範的な意味論と適合性コーパス（als）、文法の一元管理（almide-grammar）とそこから作るパーサ（parsegen・tree-sitter-almide）、エディタ支援（vscode-almide）、他言語と WASM への書き出し（almide-bindgen・almide-wasm-bindgen・almide-lander）、ドキュメントと playground、そして生成コードが直されても壊れない率を毎日測る場（almide-dojo）。Almideで書いた証明言語Arlkもここに含みます。wyveは、LLVM IRの一層上に静的な意味論を置き、最適化器に契約を書かせるRacket製の言語です。">
+<meta property="og:description" content="静的型付けの言語 Almide 本体と、その周り。規範的な意味論と適合性コーパス（als）、文法の一元管理（almide-grammar）とそこから作るパーサ（parsegen・tree-sitter-almide）、エディタ支援（vscode-almide）、他言語と WASM への書き出し（almide-bindgen・almide-wasm-bindgen・almide-lander）、ドキュメントと playground、そして生成コードが直されても壊れない率を毎日測る場（almide-dojo）。Almideで書いた証明言語Arlkもここに含みます。WyveはObjective-C風の構文を持ち、LLVMに最適化の契約を伝えるコンパイル言語です。言語仕様（wls）や関連ツールもここに含みます。">
 <meta property="og:image" content="https://o6lvl4.github.io/O6lvl4-portfolio/ja/share/og.jpg">
 <meta property="og:image:alt" content="O6lvl4 — 開発の道具を、言語からつくる。">
 <meta name="twitter:card" content="summary_large_image">
@@ -137,14 +137,14 @@ html:is([lang='ja'], [lang='zh']) :is(
 html:is([lang='ja'], [lang='zh']) :is(
   .panel-key, .org-btn, .tl-count, .locale-btn, .entry-social-link, .om-link,
   .repo-lang-tag, .repo-date, .show-more-btn, .show-more-count, .section-count,
-  .entry-handle-at, .lbr-name, .lbr-count, .note-key, .fam-link-count, .lbr-sub
+  .entry-handle-at, .lbr-name, .lbr-count, .note-key, .lbr-sub
 ) { font-size: 0.6875rem; }
 html:is([lang='ja'], [lang='zh']) h4.readme-h2,
 html:is([lang='ja'], [lang='zh']) .hdr-nav a { font-size: 0.6875rem; }
 /* Reading text, not a label: one notch up for CJK as well. */
 html:is([lang='ja'], [lang='zh']) :is(.readme-p, .entry-bio) { font-size: 0.9375rem; }
 html:is([lang='ja'], [lang='zh']) :is(
-  .note-foot, .fam-link, .fam-back, .om-path, .entry-handle, .panel-val,
+  .note-foot, .fam-back, .om-path, .entry-handle, .panel-val,
   .repo-go, .om-updated-val, .repo-stars, .repo-meta-unit
 ) { font-size: 0.75rem; }
 /* Japanese breaks where a phrase ends, not between any two characters, so a line never
@@ -1405,20 +1405,22 @@ h4.readme-h2 {
 
 /* ─── the families, and the page each one has ───────────────────────────── */
 
-/* One line of links, not fourteen cards: the front page says which families there are and lets a
-   reader open one; the family's own page is where its introduction belongs. */
-.fam-links { display: flex; flex-wrap: wrap; gap: 0.375rem; margin-bottom: 1.5rem; }
-.fam-link {
-  display: inline-flex; align-items: center; gap: 0.4rem;
-  padding: 0.3125rem 0.625rem;
-  font-family: var(--font-mono); font-size: 0.625rem; letter-spacing: 0.04em;
-  color: var(--fg-muted); border: 1px solid var(--border); border-radius: var(--radius-sm);
-  transition: color 0.12s, border-color 0.12s;
+/* A card per family: what it is called, how much is in it, and a few works by name. */
+.fam-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 1rem; list-style: none; }
+.fam-card { min-width: 0; padding: 1.5rem 1.5rem 1rem; }
+.fam-card-title { font-size: 1rem; font-weight: 600; line-height: 1.5; }
+.fam-card-title a { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; color: var(--fg); text-decoration: none; }
+.fam-card-title a:hover { color: var(--red); }
+.fam-card-count { font-family: var(--font-mono); font-size: 0.8125rem; font-weight: 400; color: var(--fg-muted); font-variant-numeric: tabular-nums; }
+.fam-works { list-style: none; margin-top: 0.875rem; }
+.fam-works li { border-top: 1px solid var(--border); }
+.fam-work { display: block; padding: 0.75rem 0; color: inherit; text-decoration: none; }
+.fam-work-name { display: block; font-family: var(--font-mono); font-size: 0.875rem; font-weight: 500; color: var(--fg); overflow-wrap: anywhere; }
+.fam-work:hover .fam-work-name { text-decoration: underline; text-underline-offset: 3px; }
+.fam-work-desc {
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden;
+  margin-top: 0.25rem; font-size: 0.75rem; line-height: 1.6; color: var(--fg-muted);
 }
-.fam-link:hover { color: var(--fg); border-color: var(--border-mid); }
-.fam-link-mark { font-family: var(--font-ogham); font-size: 0.8125rem; color: var(--fg-faint); }
-.fam-link:hover .fam-link-mark { color: var(--red); }
-.fam-link-count { font-size: 0.5625rem; color: var(--fg-faint); font-variant-numeric: tabular-nums; }
 
 /* a family's own page */
 .fam-hero { display: flex; align-items: flex-start; justify-content: space-between; gap: 2rem; margin-bottom: var(--item-gap); }
@@ -1545,46 +1547,13 @@ a.show-more-btn { display: inline-flex; align-items: baseline; gap: 0.25rem; tex
   .repo-row { padding-inline: 0.5rem; margin-inline: -0.5rem; }
 }
 
-/* fit: oghma surfaces — the panels sit as solid instruments on a lit ground. There is no blur
-   anywhere: a translucent pane costs a backdrop snapshot per frame, and the page is a list of
-   hundreds of lines that has to scroll. What is left is what the light was for — the field behind
-   the page, the hairline grid it is set out on, and the red that marks what is chosen. */
+/* fit: oghma surfaces — solid panels on a plain ground, told apart by a hairline and nothing else.
+   No blur, glow or pattern: the page is a list of hundreds of lines that has to be read and
+   scrolled. The one colour is the red that marks what is chosen. */
 
 :root {
   --radius: 14px;
   --radius-sm: 10px;
-}
-
-/* ── the lit ground ─────────────────────────────────────────────────────── */
-/* The field is painted by the body's own layers, so the body itself must not paint over them:
-   the ground colour stays on `html`, where the canvas takes it from. */
-body { background: transparent; }
-
-body::before {
-  content: '';
-  position: fixed;
-  inset: 0;
-  z-index: -2;
-  background:
-    radial-gradient(38rem 30rem at 16% 22%, var(--bloom-1), transparent 70%),
-    radial-gradient(34rem 26rem at 90% 30%, var(--bloom-2), transparent 72%),
-    radial-gradient(44rem 32rem at 74% 84%, var(--bloom-1), transparent 70%),
-    radial-gradient(40rem 30rem at 32% 68%, var(--bloom-3), transparent 72%),
-    var(--bg);
-}
-
-/* the grid a panel is set out on: hairlines, only just visible */
-body::after {
-  content: '';
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  background-image:
-    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
-    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
-  background-size: 3.5rem 3.5rem;
-  mask-image: radial-gradient(150% 120% at 50% -10%, black, transparent 90%);
 }
 
 /* ── the panels ─────────────────────────────────────────────────────────── */
@@ -1594,6 +1563,7 @@ body::after {
 .kpi-card,
 .object-meta-panel,
 .readme-panel,
+.fam-card,
 .repo-list,
 .theme-toggle,
 .locale-switcher,
@@ -1603,13 +1573,13 @@ body::after {
 .org-rail .org-btn {
   background: var(--bg-raised);
   border: 1px solid var(--border);
-  box-shadow: 0 1px 2px var(--panel-shadow);
 }
 
 .instrument-panel,
 .kpi-card,
 .object-meta-panel,
 .readme-panel,
+.fam-card,
 .repo-list,
 .stat-panel { border-radius: var(--radius); }
 .theme-toggle,
@@ -1642,30 +1612,15 @@ body::after {
 .repo-item { border-radius: var(--radius-sm); }
 .repo-item:hover { background: var(--bg-subtle); }
 
-/* ── where the light catches ─────────────────────────────────────────────── */
+/* ── under the pointer ─────────────────────────────────────────────── */
 
 .kpi-card:hover,
-.fam-link:hover,
 .show-more-btn:hover,
 .lang-chip:hover {
   border-color: var(--border-mid);
-  box-shadow: 0 2px 6px var(--panel-shadow);
 }
 
-/* the red index mark carries a little light of its own */
-.hdr-callsign::before { box-shadow: 0 0 10px 1px color-mix(in oklch, var(--red) 50%, transparent); }
-.tl-bar.current { box-shadow: 0 0 20px -6px color-mix(in oklch, var(--red) 60%, transparent); }
-
-/* the hairline that says a bar is live, the way an instrument's own edge is lit */
 .site-header { position: sticky; }
-.site-header::after {
-  content: '';
-  position: absolute;
-  inset: auto 0 -1px;
-  height: 1px;
-  pointer-events: none;
-  background: linear-gradient(90deg, transparent, color-mix(in oklch, var(--red) 70%, transparent) 30%, color-mix(in oklch, var(--red) 70%, transparent) 70%, transparent);
-}
 /* the plate of a work opened in full keeps the panel's rounded corner */
 .readme-shot { border-radius: var(--radius) var(--radius) 0 0; overflow: hidden; }
 
@@ -1677,10 +1632,10 @@ body::after {
   <div class="main-wrap">
     <header class="site-header">
     <a class="hdr-callsign" href="../">O6lvl4</a>
-    <nav class="hdr-nav" aria-label="この頁の節"><a href="../#entry">これまで</a><a href="../works/">つくったもの</a><a href="../#object">代表作</a><a href="../#breakdown">何を書いてきたか</a></nav>
+    <nav class="hdr-nav" aria-label="この頁の節"><a href="../#entry">これまで</a><a href="../#object">代表作</a><a href="../works/">つくったもの</a><a href="../#breakdown">何を書いてきたか</a></nav>
     <div class="hdr-right">
-      <div class="hdr-readout"><span class="hdr-readout-val">205</span><span class="hdr-readout-lbl">リポジトリ</span></div>
-      <div class="hdr-readout"><span class="hdr-readout-val">17</span><span class="hdr-readout-lbl">言語</span></div>
+      <div class="hdr-readout"><span class="hdr-readout-val">214</span><span class="hdr-readout-lbl">リポジトリ</span></div>
+      <div class="hdr-readout"><span class="hdr-readout-val">18</span><span class="hdr-readout-lbl">言語</span></div>
       <div class="locale-switcher" role="group" aria-label="言語"><a class="locale-btn" href="../../en/">EN</a><span class="locale-btn active" aria-current="true" lang="ja">日本</span><a class="locale-btn" href="../../zh/">中文</a></div>
       <div class="theme-toggle" role="group" aria-label="配色">
         <button type="button" class="theme-icon-btn" data-theme-set="light" aria-pressed="false" aria-label="明るく"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" width="13" height="13"><circle cx="8" cy="8" r="3"/><line x1="8" y1="1" x2="8" y2="2.5"/><line x1="8" y1="13.5" x2="8" y2="15"/><line x1="1" y1="8" x2="2.5" y2="8"/><line x1="13.5" y1="8" x2="15" y2="8"/><line x1="3.05" y1="3.05" x2="4.1" y2="4.1"/><line x1="11.9" y1="11.9" x2="12.95" y2="12.95"/><line x1="12.95" y1="3.05" x2="11.9" y2="4.1"/><line x1="4.1" y1="11.9" x2="3.05" y2="12.95"/></svg></button>
@@ -1699,13 +1654,23 @@ body::after {
     <div class="fam-hero">
       <div>
         <h1 class="entry-name">言語をつくる</h1>
-        <p class="fam-intro">静的型付けの言語 Almide 本体と、その周り。規範的な意味論と適合性コーパス（als）、文法の一元管理（almide-grammar）とそこから作るパーサ（parsegen・tree-sitter-almide）、エディタ支援（vscode-almide）、他言語と WASM への書き出し（almide-bindgen・almide-wasm-bindgen・almide-lander）、ドキュメントと playground、そして生成コードが直されても壊れない率を毎日測る場（almide-dojo）。Almideで書いた証明言語Arlkもここに含みます。wyveは、LLVM IRの一層上に静的な意味論を置き、最適化器に契約を書かせるRacket製の言語です。</p>
+        <p class="fam-intro">静的型付けの言語 Almide 本体と、その周り。規範的な意味論と適合性コーパス（als）、文法の一元管理（almide-grammar）とそこから作るパーサ（parsegen・tree-sitter-almide）、エディタ支援（vscode-almide）、他言語と WASM への書き出し（almide-bindgen・almide-wasm-bindgen・almide-lander）、ドキュメントと playground、そして生成コードが直されても壊れない率を毎日測る場（almide-dojo）。Almideで書いた証明言語Arlkもここに含みます。WyveはObjective-C風の構文を持ち、LLVMに最適化の契約を伝えるコンパイル言語です。言語仕様（wls）や関連ツールもここに含みます。</p>
         <a class="fam-back" href="../#families">系統の一覧へ</a>
       </div>
       <span class="fam-hero-mark" aria-hidden="true">ᚁ</span>
     </div>
-    <div class="overview-kpis" role="list"><div class="kpi-card" role="listitem"><div class="kpi-val">25</div><div class="kpi-label">公開リポジトリ</div></div><div class="kpi-card" role="listitem"><div class="kpi-val">25,141</div><div class="kpi-label">コミット</div></div><div class="kpi-card" role="listitem"><div class="kpi-val">6</div><div class="kpi-label">言語</div></div><div class="kpi-card" role="listitem"><div class="kpi-val">2026–2026</div><div class="kpi-label">期間</div></div></div>
-    
+    <div class="overview-kpis" role="list"><div class="kpi-card" role="listitem"><div class="kpi-val">33</div><div class="kpi-label">公開リポジトリ</div></div><div class="kpi-card" role="listitem"><div class="kpi-val">28,053</div><div class="kpi-label">コミット</div></div><div class="kpi-card" role="listitem"><div class="kpi-val">8</div><div class="kpi-label">言語</div></div><div class="kpi-card" role="listitem"><div class="kpi-val">2026–2027</div><div class="kpi-label">期間</div></div></div>
+    <div>
+      <div class="timeline-sub">年ごとのコミット</div>
+      <div class="timeline-chart few" role="img" aria-label="年表: 2026 27938, 2027 115"><div class="tl-bar-wrap">
+        <span class="tl-count">27,938</span>
+        <div class="tl-bar" style="height:100.0%" title="2026: 27938"></div>
+      </div><div class="tl-bar-wrap">
+        <span class="tl-count">115</span>
+        <div class="tl-bar current" style="height:0.4%" title="2027: 115"></div>
+      </div></div>
+      <div class="timeline-labels few" aria-hidden="true"><span class="tl-yr">2026</span><span class="tl-yr">2027</span></div>
+    </div>
   </section>
         <section id="object" class="section" aria-labelledby="heading-object">
     <div class="section-head">
@@ -1721,7 +1686,7 @@ body::after {
     </div>
     <h3 class="om-name">almide</h3>
     <p class="om-path">almide<span class="om-slash">/</span>almide</p>
-      <dl class="om-figures"><div class="om-fig"><dd class="om-fig-val">21,392</dd><dt class="om-fig-key">コミット</dt></div><div class="om-fig"><dd class="om-fig-val">2026年3月</dd><dt class="om-fig-key">初回</dt></div><div class="om-fig"><dd class="om-fig-val">v0.71.4</dd><dt class="om-fig-key">リリース</dt></div><div class="om-fig"><dd class="om-fig-val">41</dd><dt class="om-fig-key">星</dt></div></dl>
+      <dl class="om-figures"><div class="om-fig"><dd class="om-fig-val">21,439</dd><dt class="om-fig-key">コミット</dt></div><div class="om-fig"><dd class="om-fig-val">2026年3月</dd><dt class="om-fig-key">初回</dt></div><div class="om-fig"><dd class="om-fig-val">v0.71.4</dd><dt class="om-fig-key">リリース</dt></div><div class="om-fig"><dd class="om-fig-val">41</dd><dt class="om-fig-key">星</dt></div></dl>
       <p class="om-updated">更新<span class="om-updated-val">2026年12月</span></p>
     <ul class="om-topics"><li class="repo-topic">Rust</li><li class="repo-topic">Almide</li><li class="repo-topic">Shell</li><li class="repo-topic">code-generation</li></ul>
     <div class="om-links"><a class="om-link" href="https://github.com/almide/almide" target="_blank" rel="noopener noreferrer">リポジトリ</a><a class="om-link" href="https://almide.github.io/docs/" target="_blank" rel="noopener noreferrer">サイト</a></div>
@@ -1739,14 +1704,14 @@ body::after {
     <div class="section-head">
       <span class="ogham-mark" aria-hidden="true">ᚂ</span>
       <h2 class="section-title" id="heading-works">つくったもの</h2>
-      <span class="section-count">25 / 25</span>
+      <span class="section-count">33 / 33</span>
     </div>
     
     <div class="works-toolbar">
       <div class="sort-bar" role="group" aria-label="並べ替え"><button type="button" class="sort-btn active" data-sort="date" aria-pressed="true">更新順</button><button type="button" class="sort-btn" data-sort="commits" aria-pressed="false">コミット順</button><button type="button" class="sort-btn" data-sort="format" aria-pressed="false">言語順</button><button type="button" class="sort-btn" data-sort="name" aria-pressed="false">名前順</button></div>
-      <div class="lang-filter-list" role="group" aria-label="言語"><button type="button" class="lang-chip active" data-lang="" aria-pressed="true">すべて</button><button type="button" class="lang-chip" data-lang="Rust" aria-pressed="false"><span class="lang-dot" style="background:#dea584;width:5px;height:5px" aria-hidden="true"></span>Rust</button><button type="button" class="lang-chip" data-lang="Almide" aria-pressed="false"><span class="lang-dot" style="background:currentColor;width:5px;height:5px" aria-hidden="true"></span>Almide</button><button type="button" class="lang-chip" data-lang="JavaScript" aria-pressed="false"><span class="lang-dot" style="background:#f1e05a;width:5px;height:5px" aria-hidden="true"></span>JavaScript</button><button type="button" class="lang-chip" data-lang="HTML" aria-pressed="false"><span class="lang-dot" style="background:#e34c26;width:5px;height:5px" aria-hidden="true"></span>HTML</button><button type="button" class="lang-chip" data-lang="C" aria-pressed="false"><span class="lang-dot" style="background:#555555;width:5px;height:5px" aria-hidden="true"></span>C</button><button type="button" class="lang-chip" data-lang="Shell" aria-pressed="false"><span class="lang-dot" style="background:#89e051;width:5px;height:5px" aria-hidden="true"></span>Shell</button></div>
+      <div class="lang-filter-list" role="group" aria-label="言語"><button type="button" class="lang-chip active" data-lang="" aria-pressed="true">すべて</button><button type="button" class="lang-chip" data-lang="Rust" aria-pressed="false"><span class="lang-dot" style="background:#dea584;width:5px;height:5px" aria-hidden="true"></span>Rust</button><button type="button" class="lang-chip" data-lang="Almide" aria-pressed="false"><span class="lang-dot" style="background:currentColor;width:5px;height:5px" aria-hidden="true"></span>Almide</button><button type="button" class="lang-chip" data-lang="Wyve" aria-pressed="false"><span class="lang-dot" style="background:currentColor;width:5px;height:5px" aria-hidden="true"></span>Wyve</button><button type="button" class="lang-chip" data-lang="JavaScript" aria-pressed="false"><span class="lang-dot" style="background:#f1e05a;width:5px;height:5px" aria-hidden="true"></span>JavaScript</button><button type="button" class="lang-chip" data-lang="HTML" aria-pressed="false"><span class="lang-dot" style="background:#e34c26;width:5px;height:5px" aria-hidden="true"></span>HTML</button><button type="button" class="lang-chip" data-lang="Python" aria-pressed="false"><span class="lang-dot" style="background:#3572a5;width:5px;height:5px" aria-hidden="true"></span>Python</button><button type="button" class="lang-chip" data-lang="C" aria-pressed="false"><span class="lang-dot" style="background:#555555;width:5px;height:5px" aria-hidden="true"></span>C</button><button type="button" class="lang-chip" data-lang="Shell" aria-pressed="false"><span class="lang-dot" style="background:#89e051;width:5px;height:5px" aria-hidden="true"></span>Shell</button></div>
     </div>
-    <ul class="repo-list" role="list" aria-label="つくったもの"><li class="repo-item" data-org="almide" data-lang="Rust" data-name="almide" data-date="2026-12-30" data-commits="21392" data-rank="0">
+    <ul class="repo-list" role="list" aria-label="つくったもの"><li class="repo-item" data-org="almide" data-lang="Rust" data-name="almide" data-date="2026-12-31" data-commits="21439" data-rank="0">
       <a class="repo-row" href="https://github.com/almide/almide" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -1757,8 +1722,8 @@ body::after {
           <ul class="repo-topics"><li class="repo-topic">Almide</li><li class="repo-topic">Shell</li><li class="repo-topic">code-generation</li></ul>
         </div>
         <div class="repo-meta">
-          <span class="repo-stars">21,392<span class="repo-meta-unit"> コミット</span></span>
-          <time class="repo-date" datetime="2026-12-30">2026年12月</time>
+          <span class="repo-stars">21,439<span class="repo-meta-unit"> コミット</span></span>
+          <time class="repo-date" datetime="2026-12-31">2026年12月</time>
           <div class="repo-foot">
             <span class="repo-lang-tag"><span class="lang-dot" style="background:#dea584;width:5px;height:5px" aria-hidden="true"></span>Rust</span>
 
@@ -1784,7 +1749,26 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="almide" data-lang="Almide" data-name="almide-bindgen" data-date="2026-12-13" data-commits="55" data-rank="2">
+    </li><li class="repo-item" data-org="almide" data-lang="Wyve" data-name="wyve" data-date="2027-01-01" data-commits="2715" data-rank="2">
+      <a class="repo-row" href="https://github.com/wyve-lang/wyve" target="_blank" rel="noopener noreferrer">
+        <div>
+          <div class="repo-top-line">
+            <span class="repo-name">wyve</span>
+            <span class="repo-org-tag">wyve-lang</span>
+          </div>
+          <p class="repo-desc">LLVM向けの最適化契約を検査するコンパイル言語</p>
+          <ul class="repo-topics"><li class="repo-topic">C</li><li class="repo-topic">Rust</li><li class="repo-topic">compiler</li></ul>
+        </div>
+        <div class="repo-meta">
+          <span class="repo-stars">2,715<span class="repo-meta-unit"> コミット</span></span>
+          <time class="repo-date" datetime="2027-01-01">2027年1月</time>
+          <div class="repo-foot">
+            <span class="repo-lang-tag"><span class="lang-dot" style="background:currentColor;width:5px;height:5px" aria-hidden="true"></span>Wyve</span>
+
+          </div>
+        </div>
+      </a>
+    </li><li class="repo-item" data-org="almide" data-lang="Almide" data-name="almide-bindgen" data-date="2026-12-13" data-commits="55" data-rank="3">
       <a class="repo-row" href="https://github.com/almide/almide-bindgen" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -1803,7 +1787,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="almide" data-lang="Almide" data-name="almide-ui" data-date="2026-12-20" data-commits="194" data-rank="3">
+    </li><li class="repo-item" data-org="almide" data-lang="Almide" data-name="almide-ui" data-date="2026-12-20" data-commits="194" data-rank="4">
       <a class="repo-row" href="https://github.com/almide/almide-ui" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -1822,7 +1806,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="almide" data-lang="JavaScript" data-name="docs" data-date="2026-12-11" data-commits="91" data-rank="4">
+    </li><li class="repo-item" data-org="almide" data-lang="JavaScript" data-name="docs" data-date="2026-12-11" data-commits="91" data-rank="5">
       <a class="repo-row" href="https://github.com/almide/docs" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -1841,7 +1825,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="almide" data-lang="HTML" data-name="almide-dojo" data-date="2026-12-30" data-commits="671" data-rank="5">
+    </li><li class="repo-item" data-org="almide" data-lang="HTML" data-name="almide-dojo" data-date="2026-12-31" data-commits="672" data-rank="6">
       <a class="repo-row" href="https://github.com/almide/almide-dojo" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -1852,15 +1836,15 @@ body::after {
           <ul class="repo-topics"><li class="repo-topic">Almide</li><li class="repo-topic">Shell</li><li class="repo-topic">almide</li></ul>
         </div>
         <div class="repo-meta">
-          <span class="repo-stars">671<span class="repo-meta-unit"> コミット</span></span>
-          <time class="repo-date" datetime="2026-12-30">2026年12月</time>
+          <span class="repo-stars">672<span class="repo-meta-unit"> コミット</span></span>
+          <time class="repo-date" datetime="2026-12-31">2026年12月</time>
           <div class="repo-foot">
             <span class="repo-lang-tag"><span class="lang-dot" style="background:#e34c26;width:5px;height:5px" aria-hidden="true"></span>HTML</span>
 
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="almide" data-lang="Almide" data-name="almide-lander" data-date="2026-12-13" data-commits="72" data-rank="6">
+    </li><li class="repo-item" data-org="almide" data-lang="Almide" data-name="almide-lander" data-date="2026-12-13" data-commits="72" data-rank="7">
       <a class="repo-row" href="https://github.com/almide/almide-lander" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -1879,7 +1863,45 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="almide" data-lang="Rust" data-name="wasmhost" data-date="2026-12-23" data-commits="42" data-rank="7">
+    </li><li class="repo-item" data-org="almide" data-lang="Python" data-name="wls" data-date="2026-12-30" data-commits="19" data-rank="8">
+      <a class="repo-row" href="https://github.com/wyve-lang/wls" target="_blank" rel="noopener noreferrer">
+        <div>
+          <div class="repo-top-line">
+            <span class="repo-name">wls</span>
+            <span class="repo-org-tag">wyve-lang</span>
+          </div>
+          <p class="repo-desc">Wyveの規範的な言語仕様と適合性テスト集</p>
+          
+        </div>
+        <div class="repo-meta">
+          <span class="repo-stars">19<span class="repo-meta-unit"> コミット</span></span>
+          <time class="repo-date" datetime="2026-12-30">2026年12月</time>
+          <div class="repo-foot">
+            <span class="repo-lang-tag"><span class="lang-dot" style="background:#3572a5;width:5px;height:5px" aria-hidden="true"></span>Python</span>
+
+          </div>
+        </div>
+      </a>
+    </li><li class="repo-item" data-org="almide" data-lang="Rust" data-name="llvm-irlink" data-date="2026-12-30" data-commits="4" data-rank="9">
+      <a class="repo-row" href="https://github.com/wyve-lang/llvm-irlink" target="_blank" rel="noopener noreferrer">
+        <div>
+          <div class="repo-top-line">
+            <span class="repo-name">llvm-irlink</span>
+            <span class="repo-org-tag">wyve-lang</span>
+          </div>
+          <p class="repo-desc">Rust付属LLVMツールでIRをリンクするライブラリ</p>
+          <ul class="repo-topics"><li class="repo-topic">compiler</li><li class="repo-topic">linker</li><li class="repo-topic">llvm</li></ul>
+        </div>
+        <div class="repo-meta">
+          <span class="repo-stars">4<span class="repo-meta-unit"> コミット</span></span>
+          <time class="repo-date" datetime="2026-12-30">2026年12月</time>
+          <div class="repo-foot">
+            <span class="repo-lang-tag"><span class="lang-dot" style="background:#dea584;width:5px;height:5px" aria-hidden="true"></span>Rust</span>
+
+          </div>
+        </div>
+      </a>
+    </li><li class="repo-item" data-org="almide" data-lang="Rust" data-name="wasmhost" data-date="2026-12-23" data-commits="42" data-rank="10">
       <a class="repo-row" href="https://github.com/almide/wasmhost" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -1898,7 +1920,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="almide" data-lang="Almide" data-name="vscode-almide" data-date="2026-12-13" data-commits="33" data-rank="8">
+    </li><li class="repo-item" data-org="almide" data-lang="Almide" data-name="vscode-almide" data-date="2026-12-13" data-commits="33" data-rank="11">
       <a class="repo-row" href="https://github.com/almide/vscode-almide" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -1917,7 +1939,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="almide" data-lang="Almide" data-name="almide-grammar" data-date="2026-12-13" data-commits="32" data-rank="9">
+    </li><li class="repo-item" data-org="almide" data-lang="Almide" data-name="almide-grammar" data-date="2026-12-13" data-commits="32" data-rank="12">
       <a class="repo-row" href="https://github.com/almide/almide-grammar" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -1936,7 +1958,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="almide" data-lang="Almide" data-name="almide-wasm-bindgen" data-date="2026-12-13" data-commits="29" data-rank="10">
+    </li><li class="repo-item" data-org="almide" data-lang="Almide" data-name="almide-wasm-bindgen" data-date="2026-12-13" data-commits="29" data-rank="13">
       <a class="repo-row" href="https://github.com/almide/almide-wasm-bindgen" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -1955,7 +1977,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="almide" data-lang="JavaScript" data-name="almide-web" data-date="2026-12-20" data-commits="10" data-rank="11">
+    </li><li class="repo-item" data-org="almide" data-lang="JavaScript" data-name="almide-web" data-date="2026-12-20" data-commits="10" data-rank="14">
       <a class="repo-row" href="https://github.com/almide/almide-web" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -1974,7 +1996,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="almide" data-lang="Almide" data-name="llm" data-date="2026-12-13" data-commits="10" data-rank="12">
+    </li><li class="repo-item" data-org="almide" data-lang="Almide" data-name="llm" data-date="2026-12-13" data-commits="10" data-rank="15">
       <a class="repo-row" href="https://github.com/almide/llm" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -1993,7 +2015,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="almide" data-lang="Almide" data-name="parsegen" data-date="2026-12-13" data-commits="10" data-rank="13">
+    </li><li class="repo-item" data-org="almide" data-lang="Almide" data-name="parsegen" data-date="2026-12-13" data-commits="10" data-rank="16">
       <a class="repo-row" href="https://github.com/almide/parsegen" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -2012,7 +2034,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="almide" data-lang="Almide" data-name="zstd" data-date="2026-12-20" data-commits="5" data-rank="14">
+    </li><li class="repo-item" data-org="almide" data-lang="Almide" data-name="zstd" data-date="2026-12-20" data-commits="5" data-rank="17">
       <a class="repo-row" href="https://github.com/almide/zstd" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -2031,7 +2053,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="almide" data-lang="Almide" data-name="nnlib" data-date="2026-10-27" data-commits="2" data-rank="15">
+    </li><li class="repo-item" data-org="almide" data-lang="Almide" data-name="nnlib" data-date="2026-10-27" data-commits="2" data-rank="18">
       <a class="repo-row" href="https://github.com/almide/nnlib" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -2050,7 +2072,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="almide" data-lang="JavaScript" data-name="playground" data-date="2026-12-24" data-commits="191" data-rank="16">
+    </li><li class="repo-item" data-org="almide" data-lang="JavaScript" data-name="playground" data-date="2026-12-24" data-commits="191" data-rank="19">
       <a class="repo-row" href="https://github.com/almide/playground" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -2069,7 +2091,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="almide" data-lang="C" data-name="tree-sitter-almide" data-date="2026-09-26" data-commits="25" data-rank="17">
+    </li><li class="repo-item" data-org="almide" data-lang="C" data-name="tree-sitter-almide" data-date="2026-09-26" data-commits="25" data-rank="20">
       <a class="repo-row" href="https://github.com/almide/tree-sitter-almide" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -2088,7 +2110,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="almide" data-lang="Almide" data-name="arlk" data-date="2026-11-06" data-commits="102" data-rank="18">
+    </li><li class="repo-item" data-org="almide" data-lang="Almide" data-name="arlk" data-date="2026-11-06" data-commits="102" data-rank="21">
       <a class="repo-row" href="https://github.com/O6lvl4/arlk" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -2107,7 +2129,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="almide" data-lang="HTML" data-name="almide.github.io" data-date="2026-12-25" data-commits="100" data-rank="19">
+    </li><li class="repo-item" data-org="almide" data-lang="HTML" data-name="almide.github.io" data-date="2026-12-25" data-commits="100" data-rank="22">
       <a class="repo-row" href="https://github.com/almide/almide.github.io" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -2126,7 +2148,45 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="almide" data-lang="JavaScript" data-name="cloud-examples" data-date="2026-11-06" data-commits="21" data-rank="20">
+    </li><li class="repo-item" data-org="almide" data-lang="Wyve" data-name="wjq" data-date="2026-12-31" data-commits="69" data-rank="23">
+      <a class="repo-row" href="https://github.com/wyve-lang/wjq" target="_blank" rel="noopener noreferrer">
+        <div>
+          <div class="repo-top-line">
+            <span class="repo-name">wjq</span>
+            <span class="repo-org-tag">wyve-lang</span>
+          </div>
+          <p class="repo-desc">Wyveで実装したjqのJSONフィルター処理系</p>
+          <ul class="repo-topics"><li class="repo-topic">Python</li><li class="repo-topic">Shell</li><li class="repo-topic">command-line</li></ul>
+        </div>
+        <div class="repo-meta">
+          <span class="repo-stars">69<span class="repo-meta-unit"> コミット</span></span>
+          <time class="repo-date" datetime="2026-12-31">2026年12月</time>
+          <div class="repo-foot">
+            <span class="repo-lang-tag"><span class="lang-dot" style="background:currentColor;width:5px;height:5px" aria-hidden="true"></span>Wyve</span>
+
+          </div>
+        </div>
+      </a>
+    </li><li class="repo-item" data-org="almide" data-lang="Wyve" data-name="xv6-wyve" data-date="2026-12-31" data-commits="41" data-rank="24">
+      <a class="repo-row" href="https://github.com/wyve-lang/xv6-wyve" target="_blank" rel="noopener noreferrer">
+        <div>
+          <div class="repo-top-line">
+            <span class="repo-name">xv6-wyve</span>
+            <span class="repo-org-tag">wyve-lang</span>
+          </div>
+          <p class="repo-desc">xv6, with its kernel going from C to Wyve one file at a time</p>
+          <ul class="repo-topics"><li class="repo-topic">C</li><li class="repo-topic">Python</li></ul>
+        </div>
+        <div class="repo-meta">
+          <span class="repo-stars">41<span class="repo-meta-unit"> コミット</span></span>
+          <time class="repo-date" datetime="2026-12-31">2026年12月</time>
+          <div class="repo-foot">
+            <span class="repo-lang-tag"><span class="lang-dot" style="background:currentColor;width:5px;height:5px" aria-hidden="true"></span>Wyve</span>
+
+          </div>
+        </div>
+      </a>
+    </li><li class="repo-item" data-org="almide" data-lang="JavaScript" data-name="cloud-examples" data-date="2026-11-06" data-commits="21" data-rank="25">
       <a class="repo-row" href="https://github.com/almide/cloud-examples" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -2145,7 +2205,26 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="almide" data-lang="Shell" data-name="almide-examples" data-date="2026-11-06" data-commits="4" data-rank="21">
+    </li><li class="repo-item" data-org="almide" data-lang="Python" data-name="homebrew-tap" data-date="2026-12-31" data-commits="14" data-rank="26">
+      <a class="repo-row" href="https://github.com/wyve-lang/homebrew-tap" target="_blank" rel="noopener noreferrer">
+        <div>
+          <div class="repo-top-line">
+            <span class="repo-name">homebrew-tap</span>
+            <span class="repo-org-tag">wyve-lang</span>
+          </div>
+          <p class="repo-desc">WyveコンパイラのHomebrew配布リポジトリ</p>
+          <ul class="repo-topics"><li class="repo-topic">Ruby</li></ul>
+        </div>
+        <div class="repo-meta">
+          <span class="repo-stars">14<span class="repo-meta-unit"> コミット</span></span>
+          <time class="repo-date" datetime="2026-12-31">2026年12月</time>
+          <div class="repo-foot">
+            <span class="repo-lang-tag"><span class="lang-dot" style="background:#3572a5;width:5px;height:5px" aria-hidden="true"></span>Python</span>
+
+          </div>
+        </div>
+      </a>
+    </li><li class="repo-item" data-org="almide" data-lang="Shell" data-name="almide-examples" data-date="2026-11-06" data-commits="4" data-rank="27">
       <a class="repo-row" href="https://github.com/O6lvl4/almide-examples" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -2164,7 +2243,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="almide" data-lang="Almide" data-name="almide-ui-hello" data-date="2026-12-20" data-commits="5" data-rank="22">
+    </li><li class="repo-item" data-org="almide" data-lang="Almide" data-name="almide-ui-hello" data-date="2026-12-20" data-commits="5" data-rank="28">
       <a class="repo-row" href="https://github.com/almide/almide-ui-hello" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -2183,7 +2262,45 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="almide" data-lang="" data-name="almide-agents" data-date="2026-09-22" data-commits="8" data-rank="23">
+    </li><li class="repo-item" data-org="almide" data-lang="Python" data-name="objc-spec" data-date="2026-12-29" data-commits="1" data-rank="29">
+      <a class="repo-row" href="https://github.com/wyve-lang/objc-spec" target="_blank" rel="noopener noreferrer">
+        <div>
+          <div class="repo-top-line">
+            <span class="repo-name">objc-spec</span>
+            <span class="repo-org-tag">wyve-lang</span>
+          </div>
+          <p class="repo-desc">clangの構文解釈に基づくObjective-C仕様集</p>
+          <ul class="repo-topics"><li class="repo-topic">C</li></ul>
+        </div>
+        <div class="repo-meta">
+          <span class="repo-stars">1<span class="repo-meta-unit"> コミット</span></span>
+          <time class="repo-date" datetime="2026-12-29">2026年12月</time>
+          <div class="repo-foot">
+            <span class="repo-lang-tag"><span class="lang-dot" style="background:#3572a5;width:5px;height:5px" aria-hidden="true"></span>Python</span>
+
+          </div>
+        </div>
+      </a>
+    </li><li class="repo-item" data-org="almide" data-lang="HTML" data-name="wyve-lang.github.io" data-date="2026-12-31" data-commits="1" data-rank="30">
+      <a class="repo-row" href="https://github.com/wyve-lang/wyve-lang.github.io" target="_blank" rel="noopener noreferrer">
+        <div>
+          <div class="repo-top-line">
+            <span class="repo-name">wyve-lang.github.io</span>
+            <span class="repo-org-tag">wyve-lang</span>
+          </div>
+          <p class="repo-desc">The website of Wyve</p>
+          
+        </div>
+        <div class="repo-meta">
+          <span class="repo-stars">1<span class="repo-meta-unit"> コミット</span></span>
+          <time class="repo-date" datetime="2026-12-31">2026年12月</time>
+          <div class="repo-foot">
+            <span class="repo-lang-tag"><span class="lang-dot" style="background:#e34c26;width:5px;height:5px" aria-hidden="true"></span>HTML</span>
+
+          </div>
+        </div>
+      </a>
+    </li><li class="repo-item" data-org="almide" data-lang="" data-name="almide-agents" data-date="2026-09-22" data-commits="8" data-rank="31">
       <a class="repo-row" href="https://github.com/almide/almide-agents" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">
@@ -2202,7 +2319,7 @@ body::after {
           </div>
         </div>
       </a>
-    </li><li class="repo-item" data-org="almide" data-lang="JavaScript" data-name="almide-js" data-date="2026-04-15" data-commits="1" data-rank="24">
+    </li><li class="repo-item" data-org="almide" data-lang="JavaScript" data-name="almide-js" data-date="2026-04-15" data-commits="1" data-rank="32">
       <a class="repo-row" href="https://github.com/almide/almide-js" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-top-line">

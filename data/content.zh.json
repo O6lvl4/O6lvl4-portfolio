@@ -12,7 +12,7 @@
   "name": "O6lvl4",
   "realName": "本寺广海",
   "nameEn": "PUBLIC WORK",
-  "life": "205 repos",
+  "life": "214 repos",
   "avatar": "assets/avatar.png",
   "role": "从语言开始，构建开发工具。",
   "ogham": {
@@ -97,7 +97,7 @@
   "breakdown": "写过些什么",
   "allWorks": "查看完整列表",
   "home": "个人介绍",
-  "briefLead": "每个系列各取一个：最常动手的那个。其余都在列表里。",
+  "briefLead": "每个系列最多三个，点系列名可看全部。",
   "listLead": "创造语言，再用它构建工具。从开发工具、AI基础设施到小型实验，这里汇集了我一路做过的项目。从感兴趣的领域开始浏览吧。"
  },
  "index": {
@@ -105,9 +105,9 @@
   "first": true
  },
  "home": {
-  "kicker": "公开仓库 205 个",
+  "kicker": "公开仓库 214 个",
   "lead": "我开发Almide，以及供开发者和编程智能体使用的工具。",
-  "note": "这一页并列了 205 个公开仓库。每个图版都取自项目本身：作者设置的预览图、站点的画面、命令的输出，或 README 的摘要。",
+  "note": "这一页并列了 214 个公开仓库。每个图版都取自项目本身：作者设置的预览图、站点的画面、命令的输出，或 README 的摘要。",
   "description": "需要的工具，我从语言开始造。设计静态类型语言 Almide，并在它之上构建读代码的工具、智能体的运行环境和 LLM 的底层设施。"
  },
  "landing": {
@@ -119,9 +119,9 @@
    {
     "heading": "常写的语言",
     "items": [
-     "Almide（112）",
-     "Python（45）",
-     "Shell（40）",
+     "Almide（113）",
+     "Python（51）",
+     "Shell（41）",
      "JavaScript（36）",
      "TypeScript（34）"
     ]
@@ -142,8 +142,8 @@
   "timeline": [
    {
     "period": "2026年",
-    "title": "开始了 172 个",
-    "lead": "almide、porta、als、sprid 等 168 个",
+    "title": "开始了 181 个",
+    "lead": "almide、porta、nautra、als 等 177 个",
     "tags": [
      "Rust",
      "Almide"
@@ -201,16 +201,14 @@
   ],
   "showcase": [
    "almide/almide",
-   "O6lvl4/hew",
-   "almide/porta",
-   "O6lvl4/codopsy",
-   "O6lvl4/golemide",
+   "nautrahq/nautra",
+   "wyve-lang/wyve",
    "O6lvl4/comide"
   ],
   "panel": [
    {
     "key": "组织",
-    "value": "5"
+    "value": "7"
    },
    {
     "key": "首次提交",
@@ -218,41 +216,41 @@
    },
    {
     "key": "最近更新",
-    "value": "cyber-incident-chronicle · 2026年12月"
+    "value": "wyve · 2027年1月"
    },
    {
     "key": "用 Almide 写的比例",
-    "value": "45%",
-    "fill": 0.45
+    "value": "43%",
+    "fill": 0.43
    },
    {
-    "key": "2026 年的提交",
-    "value": "99%",
-    "fill": 0.99
+    "key": "2027 年的提交",
+    "value": "0%",
+    "fill": 0
    }
   ],
   "figures": [
    {
-    "value": "205",
+    "value": "214",
     "label": "公开仓库"
    },
    {
-    "value": "29,839",
+    "value": "33,796",
     "label": "提交"
    },
    {
-    "value": "17",
+    "value": "18",
     "label": "语言"
    },
    {
-    "value": "5",
+    "value": "6",
     "label": "年数"
    }
   ],
   "langs": [
    {
     "name": "Almide",
-    "count": 92,
+    "count": 93,
     "color": "currentColor"
    },
    {
@@ -272,17 +270,17 @@
    },
    {
     "name": "Rust",
-    "count": 12,
+    "count": 13,
     "color": "#dea584"
    },
    {
     "name": "Python",
-    "count": 9,
+    "count": 12,
     "color": "#3572a5"
    },
    {
     "name": "HTML",
-    "count": 8,
+    "count": 9,
     "color": "#e34c26"
    },
    {
@@ -299,6 +297,10 @@
     "name": "CSS",
     "count": 3,
     "color": "#563d7c"
+   },
+   {
+    "name": "Wyve",
+    "count": 3
    },
    {
     "name": "C",
@@ -354,18 +356,36 @@
    {
     "name": "almd-mc",
     "count": 24
+   },
+   {
+    "name": "wyve-lang",
+    "count": 8
+   },
+   {
+    "name": "nautrahq",
+    "count": 1
    }
   ],
   "orgCommits": [
    {
     "name": "almide",
-    "count": 25571,
+    "count": 25619,
     "of": 36
    },
    {
     "name": "O6lvl4",
-    "count": 3393,
+    "count": 3404,
     "of": 131
+   },
+   {
+    "name": "wyve-lang",
+    "count": 2864,
+    "of": 8
+   },
+   {
+    "name": "nautrahq",
+    "count": 1034,
+    "of": 1
    },
    {
     "name": "almide-graphics",
@@ -402,7 +422,11 @@
    },
    {
     "name": "2026",
-    "count": 29594
+    "count": 33436
+   },
+   {
+    "name": "2027",
+    "count": 115
    }
   ]
  },
@@ -411,29 +435,33 @@
    "id": "almide",
    "title": "做语言",
    "short": "语言",
-   "intro": "静态类型语言 Almide 本体及其周边：规范语义与一致性语料（als）、统一管理的文法（almide-grammar）与由它生成的解析器（parsegen、tree-sitter-almide）、编辑器支持（vscode-almide）、导出到其他语言与 WASM（almide-bindgen、almide-wasm-bindgen、almide-lander）、文档与 playground，以及每天测量生成代码被改动后存活率的场地（almide-dojo）。Arlk是用Almide编写、追踪定理前提的证明语言。用Racket编写的wyve在LLVM IR之上放置静态语义，让优化器记录契约。",
+   "intro": "静态类型语言 Almide 本体及其周边：规范语义与一致性语料（als）、统一管理的文法（almide-grammar）与由它生成的解析器（parsegen、tree-sitter-almide）、编辑器支持（vscode-almide）、导出到其他语言与 WASM（almide-bindgen、almide-wasm-bindgen、almide-lander）、文档与 playground，以及每天测量生成代码被改动后存活率的场地（almide-dojo）。Arlk是用Almide编写、追踪定理前提的证明语言。Wyve采用Objective-C语法，将经编译器检查的优化契约传给LLVM；这里也包括语言规范（wls）及相关工具。",
    "figures": [
     {
-     "value": "25",
+     "value": "33",
      "label": "公开仓库"
     },
     {
-     "value": "25,141",
+     "value": "28,053",
      "label": "提交"
     },
     {
-     "value": "6",
+     "value": "8",
      "label": "语言"
     },
     {
-     "value": "2026–2026",
+     "value": "2026–2027",
      "label": "年份"
     }
    ],
    "years": [
     {
      "name": "2026",
-     "count": 25141
+     "count": 27938
+    },
+    {
+     "name": "2027",
+     "count": 115
     }
    ],
    "works": [
@@ -463,7 +491,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "21,392"
+       "value": "21,439"
       },
       {
        "label": "首次",
@@ -489,7 +517,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-30"
+      "date": "2026-12-31"
      }
     },
     {
@@ -533,6 +561,61 @@
      ],
      "order": {
       "date": "2026-12-30"
+     }
+    },
+    {
+     "image": "plates/shared/wyve-lang/wyve.jpg",
+     "readme": {
+      "lead": "面向LLVM检查优化契约的编译语言",
+      "points": [
+       "Objective-C语法",
+       "检查边界、别名与副作用",
+       "编译时检查向量化要求"
+      ]
+     },
+     "id": "wyve-lang/wyve",
+     "title": "wyve",
+     "titleEn": "面向LLVM检查优化契约的编译语言",
+     "date": "2027年1月",
+     "format": "Wyve",
+     "credit": "wyve-lang",
+     "url": "https://github.com/wyve-lang/wyve",
+     "tags": [
+      "Wyve",
+      "C",
+      "Rust",
+      "compiler"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "2,715"
+      },
+      {
+       "label": "首次",
+       "value": "2026年6月"
+      },
+      {
+       "label": "发行版",
+       "value": "v0.8.1"
+      },
+      {
+       "label": "星标",
+       "value": "1"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/wyve-lang/wyve"
+      },
+      {
+       "label": "站点",
+       "href": "https://wyve-lang.github.io/"
+      }
+     ],
+     "order": {
+      "date": "2027-01-01"
      }
     },
     {
@@ -681,7 +764,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "671"
+       "value": "672"
       },
       {
        "label": "首次",
@@ -699,7 +782,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-30"
+      "date": "2026-12-31"
      }
     },
     {
@@ -739,6 +822,81 @@
      ],
      "order": {
       "date": "2026-12-13"
+     }
+    },
+    {
+     "image": "",
+     "id": "wyve-lang/wls",
+     "title": "wls",
+     "titleEn": "Wyve语言规范与可执行一致性测试",
+     "date": "2026年12月",
+     "format": "Python",
+     "credit": "wyve-lang",
+     "url": "https://github.com/wyve-lang/wls",
+     "tags": [
+      "Python"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "19"
+      },
+      {
+       "label": "首次",
+       "value": "2026年12月"
+      },
+      {
+       "label": "星标",
+       "value": "1"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/wyve-lang/wls"
+      }
+     ],
+     "order": {
+      "date": "2026-12-30"
+     }
+    },
+    {
+     "image": "",
+     "id": "wyve-lang/llvm-irlink",
+     "title": "llvm-irlink",
+     "titleEn": "用Rust随附LLVM工具链接IR的库与CLI",
+     "date": "2026年12月",
+     "format": "Rust",
+     "credit": "wyve-lang",
+     "url": "https://github.com/wyve-lang/llvm-irlink",
+     "tags": [
+      "Rust",
+      "compiler",
+      "linker",
+      "llvm"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "4"
+      },
+      {
+       "label": "首次",
+       "value": "2026年12月"
+      },
+      {
+       "label": "星标",
+       "value": "1"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/wyve-lang/llvm-irlink"
+      }
+     ],
+     "order": {
+      "date": "2026-12-30"
      }
     },
     {
@@ -1233,6 +1391,75 @@
     },
     {
      "image": "",
+     "id": "wyve-lang/wjq",
+     "title": "wjq",
+     "titleEn": "用Wyve实现的jq JSON筛选语言",
+     "date": "2026年12月",
+     "format": "Wyve",
+     "credit": "wyve-lang",
+     "url": "https://github.com/wyve-lang/wjq",
+     "tags": [
+      "Wyve",
+      "Python",
+      "Shell",
+      "command-line"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "69"
+      },
+      {
+       "label": "首次",
+       "value": "2026年12月"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/wyve-lang/wjq"
+      }
+     ],
+     "order": {
+      "date": "2026-12-31"
+     }
+    },
+    {
+     "image": "",
+     "id": "wyve-lang/xv6-wyve",
+     "title": "xv6-wyve",
+     "titleEn": "xv6, with its kernel going from C to Wyve one file at a time",
+     "date": "2026年12月",
+     "format": "Wyve",
+     "credit": "wyve-lang",
+     "url": "https://github.com/wyve-lang/xv6-wyve",
+     "tags": [
+      "Wyve",
+      "C",
+      "Python"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "41"
+      },
+      {
+       "label": "首次",
+       "value": "2026年12月"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/wyve-lang/xv6-wyve"
+      }
+     ],
+     "order": {
+      "date": "2026-12-31"
+     }
+    },
+    {
+     "image": "",
      "id": "almide/cloud-examples",
      "title": "cloud-examples",
      "titleEn": "在多种云运行方式下复用Almide API的示例",
@@ -1263,6 +1490,39 @@
      ],
      "order": {
       "date": "2026-11-06"
+     }
+    },
+    {
+     "image": "",
+     "id": "wyve-lang/homebrew-tap",
+     "title": "homebrew-tap",
+     "titleEn": "Wyve编译器的Homebrew分发仓库",
+     "date": "2026年12月",
+     "format": "Python",
+     "credit": "wyve-lang",
+     "url": "https://github.com/wyve-lang/homebrew-tap",
+     "tags": [
+      "Python",
+      "Ruby"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "14"
+      },
+      {
+       "label": "首次",
+       "value": "2026年12月"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/wyve-lang/homebrew-tap"
+      }
+     ],
+     "order": {
+      "date": "2026-12-31"
      }
     },
     {
@@ -1328,6 +1588,75 @@
      ],
      "order": {
       "date": "2026-12-20"
+     }
+    },
+    {
+     "image": "",
+     "id": "wyve-lang/objc-spec",
+     "title": "objc-spec",
+     "titleEn": "基于clang解析规则的Objective-C参考规范",
+     "date": "2026年12月",
+     "format": "Python",
+     "credit": "wyve-lang",
+     "url": "https://github.com/wyve-lang/objc-spec",
+     "tags": [
+      "Python",
+      "C"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "1"
+      },
+      {
+       "label": "首次",
+       "value": "2026年12月"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/wyve-lang/objc-spec"
+      }
+     ],
+     "order": {
+      "date": "2026-12-29"
+     }
+    },
+    {
+     "image": "",
+     "id": "wyve-lang/wyve-lang.github.io",
+     "title": "wyve-lang.github.io",
+     "titleEn": "The website of Wyve",
+     "date": "2026年12月",
+     "format": "HTML",
+     "credit": "wyve-lang",
+     "url": "https://github.com/wyve-lang/wyve-lang.github.io",
+     "tags": [
+      "HTML"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "1"
+      },
+      {
+       "label": "首次",
+       "value": "2026年12月"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/wyve-lang/wyve-lang.github.io"
+      },
+      {
+       "label": "站点",
+       "href": "https://wyve-lang.github.io/"
+      }
+     ],
+     "order": {
+      "date": "2026-12-31"
      }
     },
     {
@@ -1854,14 +2183,14 @@
    "id": "agent-tools",
    "title": "给编码智能体的工具",
    "short": "智能体工具",
-   "intro": "让模型读代码、改代码、量代码的工具：按结构阅读的 hew、构建语法树的 gramide 及各语言包、给质量评分的 codopsy、守住上下文的 ctxgate、把智能体关进沙箱的 porta、依据证据编辑的 golemide 与把编辑交给它的对话智能体 comide、把它的每次工具调用逐一关进沙箱的 onogoro、把主张与出处核对的 emet、把多个智能体编成一队的 ccgrid。每一个都源自当天的实际需要",
+   "intro": "让模型读代码、改代码、量代码的工具：按结构阅读的 hew、构建语法树的 gramide 及各语言包、给质量评分的 codopsy、守住上下文的 ctxgate、把智能体关进沙箱的 porta、只以所授权限运行 Wasm 的 nautra、依据证据编辑的 golemide 与把编辑交给它的对话智能体 comide、把它的每次工具调用逐一关进沙箱的 onogoro、把主张与出处核对的 emet、把多个智能体编成一队的 ccgrid。每一个都源自当天的实际需要",
    "figures": [
     {
-     "value": "33",
+     "value": "34",
      "label": "公开仓库"
     },
     {
-     "value": "1,456",
+     "value": "2,496",
      "label": "提交"
     },
     {
@@ -1880,7 +2209,7 @@
     },
     {
      "name": "2026",
-     "count": 1440
+     "count": 2480
     }
    ],
    "works": [
@@ -1933,6 +2262,61 @@
      ],
      "order": {
       "date": "2026-12-24"
+     }
+    },
+    {
+     "image": "plates/shared/nautrahq/nautra.jpg",
+     "readme": {
+      "lead": "只以你授予的权限运行的WebAssembly容器引擎",
+      "points": [
+       "从零权限开始，只给run写明的",
+       "打包为镜像，经OCI仓库分发",
+       "无需守护进程或root"
+      ]
+     },
+     "id": "nautrahq/nautra",
+     "title": "nautra",
+     "titleEn": "只以你授予的权限运行的WebAssembly容器引擎",
+     "date": "2026年12月",
+     "format": "Almide",
+     "credit": "nautrahq",
+     "url": "https://github.com/nautrahq/nautra",
+     "tags": [
+      "Almide",
+      "Python",
+      "Rust",
+      "component-model"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "1,034"
+      },
+      {
+       "label": "首次",
+       "value": "2026年11月"
+      },
+      {
+       "label": "标签",
+       "value": "v0.9.1"
+      },
+      {
+       "label": "星标",
+       "value": "5"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/nautrahq/nautra"
+      },
+      {
+       "label": "站点",
+       "href": "https://nautra.dev/"
+      }
+     ],
+     "order": {
+      "date": "2026-12-28"
      }
     },
     {
@@ -2011,7 +2395,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "51"
+       "value": "57"
       },
       {
        "label": "首次",
@@ -2019,7 +2403,7 @@
       },
       {
        "label": "发行版",
-       "value": "v2.3.1"
+       "value": "v2.4.1"
       },
       {
        "label": "星标",
@@ -2033,7 +2417,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-24"
+      "date": "2026-12-31"
      }
     },
     {
@@ -2312,15 +2696,7 @@
      }
     },
     {
-     "image": "plates/shared/O6lvl4/golemide.jpg",
-     "readme": {
-      "lead": "读、改、跑测试：同一模型下比 Aider 解出更多题的编码智能体",
-      "points": [
-       "Aider 多语言基准 225 题通过 75.1%，花费 $0.45；同模型同环境下 Aider 为 67.1%",
-       "允许尝试 8 次时，Rust 与 Python 64 题全部通过，花费 $0.23",
-       "每次编辑都先过语法检查再写入"
-      ]
-     },
+     "image": "",
      "id": "O6lvl4/golemide",
      "title": "golemide",
      "titleEn": "读、改、跑测试：同一模型下比 Aider 解出更多题的编码智能体",
@@ -4699,7 +5075,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "195",
+     "value": "197",
      "label": "提交"
     },
     {
@@ -4714,7 +5090,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 195
+     "count": 197
     }
    ],
    "works": [
@@ -4898,7 +5274,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "60"
+       "value": "62"
       },
       {
        "label": "首次",
@@ -4912,7 +5288,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-29"
+      "date": "2026-12-31"
      }
     }
    ]
@@ -5114,7 +5490,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "302",
+     "value": "304",
      "label": "提交"
     },
     {
@@ -5129,7 +5505,7 @@
    "years": [
     {
      "name": "2026",
-     "count": 302
+     "count": 304
     }
    ],
    "works": [
@@ -5195,7 +5571,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "145"
+       "value": "146"
       },
       {
        "label": "首次",
@@ -5213,7 +5589,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-30"
+      "date": "2026-12-31"
      }
     },
     {
@@ -5233,7 +5609,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "96"
+       "value": "97"
       },
       {
        "label": "首次",
@@ -5251,7 +5627,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-30"
+      "date": "2026-12-31"
      }
     },
     {
@@ -6800,7 +7176,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "777",
+     "value": "778",
      "label": "提交"
     },
     {
@@ -6831,7 +7207,7 @@
     },
     {
      "name": "2026",
-     "count": 628
+     "count": 629
     }
    ],
    "works": [
@@ -7061,7 +7437,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "194"
+       "value": "195"
       },
       {
        "label": "首次",
@@ -7075,7 +7451,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-30"
+      "date": "2026-12-31"
      }
     },
     {
