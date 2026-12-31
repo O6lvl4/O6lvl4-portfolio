@@ -1,10 +1,10 @@
 # O6lvl4-portfolio
 
 Every public repository under **O6lvl4**, **almide**, **almide-graphics**, **almide-ai**,
-**almd-mc** and **wyve-lang**, shown one at a time, the way a body of work is shown, in Japanese, English and
+**almd-mc** and **wyve-lang**, and **nautrahq/nautra**, shown one at a time, the way a body of work is shown, in Japanese, English and
 Chinese.
 
-O6lvl4、almide、almide-*、almd-mc、wyve-lang の公開リポジトリを、一つずつ見せるポートフォリオです。日本語・英語・中国語。
+O6lvl4、almide、almide-*、almd-mc、wyve-lang の公開リポジトリと nautrahq/nautra を、一つずつ見せるポートフォリオです。日本語・英語・中国語。
 
 **Live:** https://o6lvl4.github.io/O6lvl4-portfolio/ ([ja](https://o6lvl4.github.io/O6lvl4-portfolio/ja/) · [en](https://o6lvl4.github.io/O6lvl4-portfolio/en/) · [zh](https://o6lvl4.github.io/O6lvl4-portfolio/zh/))
 
@@ -21,7 +21,7 @@ O6lvl4、almide、almide-*、almd-mc、wyve-lang の公開リポジトリを、�
   spelled as notches cut along a stem. The rail down the left edge is that stem, reading ᚑᚌᚋᚐ from
   the foot up, with a hairline for each year; the sections are marked ᚁ ᚂ ᚃ ᚄ ᚅ, the ogham letters
   that count one to five.
-- **White, obsidian, and one red.** Both themes are complete — OKLCH through `light-dark()`, with a
+- **White, obsidian, and one red.** The ground is plain: no grid, no glow. Both themes are complete — OKLCH through `light-dark()`, with a
   toggle that remembers — and the red marks only what is chosen, current or counted. The panels are
   solid instruments on a lit ground: no blur anywhere, because a translucent pane costs a backdrop
   snapshot per frame on a page that scrolls hundreds of lines. Everything Latin is set in JetBrains
@@ -58,7 +58,7 @@ Run workflow**. Scheduled runs can start later when GitHub is busy.
 Pull requests run the same quality, refresh and browser checks without deploying.
 Only `main` can deploy.
 
-The build lists public, non-fork repositories for all six owners, clones their
+The build lists public, non-fork repositories for the owners in `scripts/owners.mjs` (of `nautrahq`, only `nautra`), clones their
 default-branch histories into a fresh temporary directory, and updates the project
 list, descriptions, languages, stars, tags, published releases and deduplicated commit statistics.
 Release labels use GitHub’s latest published non-draft, non-prerelease release,

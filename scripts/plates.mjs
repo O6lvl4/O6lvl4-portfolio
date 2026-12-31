@@ -41,6 +41,17 @@ const LOGOS = {
   "almide/almide": { file: "assets/almide-cover.png", tint: "#f7fafa", type: "image/png" },
 };
 
+/**
+ * Projects whose README cover is newer than the social preview GitHub still serves: the cover is
+ * shown in the preview's place. Drop an entry once the new picture is uploaded on GitHub. Wyve's
+ * preview is current but taller than the others; its logo is set here in the shape they share.
+ */
+const COVERS = {
+  "nautrahq/nautra": "assets/nautra-cover-dark.png",
+  "wyve-lang/wyve": "assets/wyve-cover-dark.png",
+  "O6lvl4/comide": "assets/comide-cover-dark.png",
+};
+
 const SOURCE = {
   ja: { label: "README.md より要約", font: "'JetBrains Mono', 'Noto Sans JP', monospace" },
   en: { label: "summarised from README.md", font: "'JetBrains Mono', monospace" },
@@ -147,16 +158,21 @@ async function write(file, html, size = PLATE) {
   return true;
 }
 
+async function fetchPreview(url) {
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`social preview answered ${res.status}`);
+  return Buffer.from(await res.arrayBuffer());
+}
+
 /**
  * A project whose author uploaded a social preview is shown by that picture, as they drew it and at
  * its own proportions — the same courtesy a project's own mark gets.
  */
-async function writePreview(file, url) {
+async function writePreview(file, p) {
   if (existsSync(file) && !force && !only) return false;
-  const res = await fetch(url);
-  if (!res.ok) throw new Error(`social preview answered ${res.status}`);
+  const picture = COVERS[p.full] ? readFileSync(COVERS[p.full]) : await fetchPreview(p.og);
   mkdirSync(dirname(file), { recursive: true });
-  await sharp(Buffer.from(await res.arrayBuffer()))
+  await sharp(picture)
     .resize({ width: 1600, withoutEnlargement: true })
     .flatten({ background: "#000000" })
     .jpeg({ quality: 90 })
@@ -176,7 +192,7 @@ for (const p of projects) {
   if (only && !only.includes(p.full)) continue;
   if (p.plate === "og") {
     try {
-      if (await writePreview(join("plates", "shared", p.owner, `${p.name}.jpg`), p.og)) made++;
+      if (await writePreview(join("plates", "shared", p.owner, `${p.name}.jpg`), p)) made++;
       continue;
     } catch (e) {
       process.stderr.write(`social preview failed, falling back to the summary: ${p.full}: ${String(e).slice(0, 90)}\n`);

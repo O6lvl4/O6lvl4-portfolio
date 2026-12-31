@@ -25,13 +25,11 @@ const FEATURED = [
   "O6lvl4/uimodulay",
 ];
 
-/** The works the front page opens as cards: the language, and what it is used to build. */
+/** The works the front page opens as cards, in this order: two languages, an engine and an agent. */
 const SHOWCASE = [
   "almide/almide",
-  "O6lvl4/hew",
-  "almide/porta",
-  "O6lvl4/codopsy",
-  "O6lvl4/golemide",
+  "nautrahq/nautra",
+  "wyve-lang/wyve",
   "O6lvl4/comide",
 ];
 

@@ -5900,5 +5900,31 @@
     "Rust API与命令行接口"
    ]
   }
+ },
+ "nautrahq/nautra": {
+  "ja": {
+   "what": "渡した権限だけで動かす、WebAssemblyのコンテナエンジン",
+   "points": [
+    "権限ゼロから始まり、runに書いた分だけ使える",
+    "イメージにまとめ、OCIレジストリで配布",
+    "デーモンもroot権限も要らない"
+   ]
+  },
+  "en": {
+   "what": "A container engine for WebAssembly that runs a workload with exactly what you grant it",
+   "points": [
+    "Starts with nothing; gets only what `run` names",
+    "Packed as images, moved through any OCI registry",
+    "No daemon and no root"
+   ]
+  },
+  "zh": {
+   "what": "只以你授予的权限运行的WebAssembly容器引擎",
+   "points": [
+    "从零权限开始，只给run写明的",
+    "打包为镜像，经OCI仓库分发",
+    "无需守护进程或root"
+   ]
+  }
  }
 }

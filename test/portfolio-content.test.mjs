@@ -7,6 +7,7 @@ import test from "node:test";
 import { familyOf } from "../scripts/families.mjs";
 import { TEXT } from "../scripts/text.mjs";
 import { OWNERS } from "../scripts/owners.mjs";
+import { shown } from "../scripts/shown.mjs";
 
 test("Arlk is a language; its and nn's editorial copy retains all three languages", () => {
   assert.equal(familyOf({ full: "O6lvl4/arlk", owner: "O6lvl4", name: "arlk" }).id, "almide");
@@ -17,7 +18,7 @@ test("Arlk is a language; its and nn's editorial copy retains all three language
     assert.equal(familyOf({ full: `wyve-lang/${name}`, owner: "wyve-lang", name }).id, "almide");
   }
   const limits = { ja: [42, 26], en: [90, 54], zh: [30, 18] };
-  for (const id of ["O6lvl4/arlk", "almide-graphics/nn", "wyve-lang/wyve", "wyve-lang/homebrew-tap", "wyve-lang/objc-spec", "wyve-lang/wls", "wyve-lang/wjq", "wyve-lang/llvm-irlink"]) {
+  for (const id of ["O6lvl4/arlk", "almide-graphics/nn", "wyve-lang/wyve", "wyve-lang/homebrew-tap", "wyve-lang/objc-spec", "wyve-lang/wls", "wyve-lang/wjq", "wyve-lang/llvm-irlink", "nautrahq/nautra"]) {
     for (const [lang, [lead, point]] of Object.entries(limits)) {
       const copy = summaries[id][lang];
       assert(copy.what.length <= lead);
@@ -26,6 +27,16 @@ test("Arlk is a language; its and nn's editorial copy retains all three language
       if (id.endsWith("/nn")) assert.match(JSON.stringify(copy), /Qwen/);
     }
   }
+});
+
+test("of nautrahq only nautra is shown, among the tools for agents", () => {
+  assert(OWNERS.includes("nautrahq"));
+  for (const lang of ["ja", "en", "zh"]) assert(TEXT[lang].orgs.nautrahq);
+  assert(shown("nautrahq/nautra"));
+  assert(!shown("nautrahq/nautra-go"));
+  assert(!shown("nautrahq/.github"));
+  assert(shown("wyve-lang/wyve"));
+  assert.equal(familyOf({ full: "nautrahq/nautra", owner: "nautrahq", name: "nautra" }).id, "agent-tools");
 });
 
 test("all languages prefer published releases, label fallback tags honestly, and omit absent versions", () => {

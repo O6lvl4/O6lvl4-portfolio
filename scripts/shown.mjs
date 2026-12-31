@@ -6,4 +6,12 @@
 // of any inventory it is handed, so one rule keeps the two lists the same.
 const EXCLUDED = new Set(["O6lvl4/O6lvl4-portfolio", "O6lvl4/dotfiles"]);
 
-export const shown = (full) => !EXCLUDED.has(full) && !full.endsWith("/.github");
+// Of these organisations only the named repositories are shown: nautrahq also holds a binding per
+// language and a set of demos, which are parts of Nautra rather than works of their own.
+const ONLY = { nautrahq: new Set(["nautrahq/nautra"]) };
+
+export function shown(full) {
+  const only = ONLY[full.split("/")[0]];
+  if (only) return only.has(full);
+  return !EXCLUDED.has(full) && !full.endsWith("/.github");
+}

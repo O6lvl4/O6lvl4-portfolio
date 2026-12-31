@@ -41,8 +41,8 @@ export const oghmaPage: Pattern = {
     <main id="main-content">
       <div class="content">
         ${entry(ctx)}
-        ${worksBrief(ctx)}
         ${objectSection(ctx)}
+        ${worksBrief(ctx)}
         ${breakdown(ctx)}
         ${notes(ctx)}
       </div>
