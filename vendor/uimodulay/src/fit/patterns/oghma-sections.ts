@@ -4,10 +4,9 @@
 // oghma-figures.ts.
 
 import { esc } from "../html.ts";
-import { href, imgTag, label, type PageCtx } from "../page.ts";
+import { href, imgTag, label, seriesPath, type PageCtx } from "../page.ts";
 import type { Bar, Figure, Series, Work } from "../model.ts";
 import { dot, head, meter, socialLinks, works } from "./oghma-parts.ts";
-import { famLinks } from "./oghma-figures.ts";
 
 // ── §1 entry ──────────────────────────────────────────────────────────────
 
@@ -141,25 +140,36 @@ function repoRow(work: Work, owner: Series, index: number, tag?: string): string
     </li>`;
 }
 
+/** How many of a family's works its card names; the rest are on the family's own page. */
+const CARD_WORKS = 3;
+
+/** A family as a card: its name and size, the works that stand for it, and the way to its page. */
+function familyCard(ctx: PageCtx, s: Series): string {
+  const rows = works([s])
+    .slice(0, CARD_WORKS)
+    .map(({ work }) => `<li><a class="fam-work" href="${esc(work.url)}" target="_blank" rel="noopener noreferrer">
+          <span class="fam-work-name">${esc(work.title)}</span>
+          ${work.titleEn ? `<span class="fam-work-desc">${esc(work.titleEn)}</span>` : ""}
+        </a></li>`);
+  return `<li class="fam-card">
+      <h3 class="fam-card-title"><a href="${href(ctx, seriesPath(s))}">${esc(s.title)}<span class="fam-card-count">${s.works.length}</span></a></h3>
+      <ul class="fam-works" role="list">${rows.join("")}</ul>
+    </li>`;
+}
+
 /**
- * One line per family, the most-worked-on of each: enough to see what kind of thing is here,
- * with the whole list one link away. The front page is not the place to read 265 lines.
+ * A card per family, naming a few of its works: enough to see what kind of thing is here, with the
+ * family's page and the whole list one link away.
  */
 export function worksBrief(ctx: PageCtx): string {
   const c = ctx.site.content;
-  const all = works(c.series);
-  const commitsOf = (w: Work): number => Number((w.stats?.[0]?.value ?? "0").replace(/[^0-9]/g, ""));
-  const firsts = c.series
-    .map((s) => [...works([s])].sort((a, b) => commitsOf(b.work) - commitsOf(a.work))[0])
-    .filter(Boolean)
-    // the tag says which family the line stands for, since that is why it is here
-    .map(({ work, owner }, i) => repoRow(work, owner, i, owner.short ?? owner.title));
+  const total = works(c.series).length;
+  const cards = c.series.filter((s) => s.works.length).map((s) => familyCard(ctx, s));
   return `<section id="works" class="section" aria-labelledby="heading-works">
-    ${head({ at: 1, id: "works", title: label(ctx, "work", "Works"), count: `${firsts.length} / ${all.length}` })}
-    <p class="works-lead">${esc(label(ctx, "briefLead", "One from each family; the rest are in the list."))}</p>
-    ${famLinks(ctx)}
-    <ul class="repo-list" role="list" aria-label="${esc(label(ctx, "work", "Works"))}">${firsts.join("")}</ul>
-    <a class="show-more-btn" href="${href(ctx, "works/")}">${esc(label(ctx, "allWorks", "See all"))}<span class="show-more-count"> (${all.length})</span></a>
+    ${head({ at: 2, id: "works", title: label(ctx, "work", "Works"), count: String(total) })}
+    <p class="works-lead">${esc(label(ctx, "briefLead", "By family; the rest are in the list."))}</p>
+    <ul class="fam-cards" role="list">${cards.join("")}</ul>
+    <a class="show-more-btn" href="${href(ctx, "works/")}">${esc(label(ctx, "allWorks", "See all"))}<span class="show-more-count"> (${total})</span></a>
   </section>`;
 }
 
@@ -285,7 +295,7 @@ export function objectSection(ctx: PageCtx): string {
   const chosen = pick(ctx, landing?.showcase ?? (landing?.featured ?? []).slice(0, 1));
   if (!chosen.length) return "";
   return `<section id="object" class="section" aria-labelledby="heading-object">
-    ${head({ at: 2, id: "object", title: label(ctx, "showcase", label(ctx, "object", "Selected work")) })}
+    ${head({ at: 1, id: "object", title: label(ctx, "showcase", label(ctx, "object", "Selected work")) })}
     <div class="object-grid showcase">
       ${chosen.map((c) => readmePanel(ctx, c.work, true)).join("\n      ")}
     </div>

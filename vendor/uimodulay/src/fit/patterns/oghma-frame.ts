@@ -39,7 +39,7 @@ export function header(ctx: PageCtx): string {
   });
   // The list of every repository is a page, not a section, so it is linked as one.
   const list = `<a href="${href(ctx, "works/")}"${ctx.path === "works/" ? ` aria-current="page"` : ""}>${esc(label(ctx, "work", "Work"))}</a>`;
-  const nav = [anchors[0], list, ...anchors.slice(1)];
+  const nav = [...anchors.slice(0, 2), list, ...anchors.slice(2)];
   const langCount = c.landing?.langs?.length ?? 0;
   return `<header class="site-header">
     <a class="hdr-callsign" href="${home}">${esc(c.artist.name)}</a>

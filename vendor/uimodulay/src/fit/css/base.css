@@ -67,14 +67,14 @@ html:is([lang='ja'], [lang='zh']) :is(
 html:is([lang='ja'], [lang='zh']) :is(
   .panel-key, .org-btn, .tl-count, .locale-btn, .entry-social-link, .om-link,
   .repo-lang-tag, .repo-date, .show-more-btn, .show-more-count, .section-count,
-  .entry-handle-at, .lbr-name, .lbr-count, .note-key, .fam-link-count, .lbr-sub
+  .entry-handle-at, .lbr-name, .lbr-count, .note-key, .lbr-sub
 ) { font-size: 0.6875rem; }
 html:is([lang='ja'], [lang='zh']) h4.readme-h2,
 html:is([lang='ja'], [lang='zh']) .hdr-nav a { font-size: 0.6875rem; }
 /* Reading text, not a label: one notch up for CJK as well. */
 html:is([lang='ja'], [lang='zh']) :is(.readme-p, .entry-bio) { font-size: 0.9375rem; }
 html:is([lang='ja'], [lang='zh']) :is(
-  .note-foot, .fam-link, .fam-back, .om-path, .entry-handle, .panel-val,
+  .note-foot, .fam-back, .om-path, .entry-handle, .panel-val,
   .repo-go, .om-updated-val, .repo-stars, .repo-meta-unit
 ) { font-size: 0.75rem; }
 /* Japanese breaks where a phrase ends, not between any two characters, so a line never

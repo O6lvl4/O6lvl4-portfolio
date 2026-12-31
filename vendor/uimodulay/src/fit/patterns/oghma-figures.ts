@@ -2,9 +2,9 @@
 // of which has a page of its own.
 
 import { esc } from "../html.ts";
-import { href, label, seriesPath, type PageCtx } from "../page.ts";
+import { label, type PageCtx } from "../page.ts";
 import type { Bar, Figure } from "../model.ts";
-import { MARKS, TRUNK_ENDS, dot, head } from "./oghma-parts.ts";
+import { dot, head } from "./oghma-parts.ts";
 
 
 /**
@@ -66,21 +66,6 @@ function orgBars(ctx: PageCtx): string {
       <div class="timeline-sub">${esc(label(ctx, "byOrg", "Commits by org"))}</div>
       ${rows.join("")}
     </div>`;
-}
-
-
-/**
- * The families as one line of links rather than fourteen cards: from the front page a reader needs
- * to know they exist and be able to open one, not read every introduction twice.
- */
-export function famLinks(ctx: PageCtx): string {
-  const c = ctx.site.content;
-  const links = c.series.map(
-    (s, i) => `<a class="fam-link" href="${href(ctx, seriesPath(s))}"${s.intro ? ` title="${esc(s.intro)}"` : ""}>
-        <span class="fam-link-mark" aria-hidden="true">${MARKS[i] ?? TRUNK_ENDS}</span>${esc(s.title)}<span class="fam-link-count">${s.works.length}</span>
-      </a>`,
-  );
-  return `<nav class="fam-links" aria-label="${esc(label(ctx, "families", "Families"))}">${links.join("")}</nav>`;
 }
 
 function langBar(bar: Bar, max: number): string {
