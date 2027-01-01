@@ -5978,5 +5978,31 @@
     "无需构建的静态HTML"
    ]
   }
+ },
+ "wyve-lang/bench": {
+  "ja": {
+   "what": "Wyveのプログラムを計測するためのベンチマーク集",
+   "points": [
+    "CompilerBenchの24課題を準備",
+    "Arenaで正解・テスト・変更要求を確認",
+    "コンパイラの改善点を探る計測"
+   ]
+  },
+  "en": {
+   "what": "A collection of Wyve programs and workflows for benchmark measurements.",
+   "points": [
+    "Preparing 24 CompilerBench tasks",
+    "Arena checks answers, tests and change requests",
+    "Measurements to guide compiler improvements"
+   ]
+  },
+  "zh": {
+   "what": "用于测量Wyve程序性能的基准测试集",
+   "points": [
+    "CompilerBench筹备中",
+    "Arena检查答案、测试及修改请求",
+    "测量以指导编译器改进"
+   ]
+  }
  }
 }
