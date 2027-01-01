@@ -5926,5 +5926,57 @@
     "无需守护进程或root"
    ]
   }
+ },
+ "wyve-lang/xv6-wyve": {
+  "ja": {
+   "what": "xv6のカーネルをCからWyveへ段階的に移植する実験",
+   "points": [
+    "ページ管理・プロセス制御・ファイルシステム",
+    "Cのユーザー空間プログラムを維持",
+    "QEMUでのxv6テストとディスク検査"
+   ]
+  },
+  "en": {
+   "what": "An experiment porting the xv6 kernel from C to Wyve one file at a time.",
+   "points": [
+    "Memory, process and filesystem modules",
+    "Unchanged C user-space programs",
+    "QEMU xv6 tests and offline disk checks"
+   ]
+  },
+  "zh": {
+   "what": "将xv6内核从C逐步移植到Wyve的实验",
+   "points": [
+    "内存、进程和文件系统模块",
+    "保留C用户态程序",
+    "QEMU测试与离线磁盘检查"
+   ]
+  }
+ },
+ "wyve-lang/wyve-lang.github.io": {
+  "ja": {
+   "what": "Wyveの言語仕様と実行例を紹介する公式サイト",
+   "points": [
+    "LLVMへの最適化情報の伝え方",
+    "実行結果と機械語の掲載",
+    "ビルド不要の静的HTML"
+   ]
+  },
+  "en": {
+   "what": "The official Wyve website, showcasing language features and runnable examples.",
+   "points": [
+    "How Wyve communicates optimizer contracts to LLVM",
+    "Execution results and machine-code examples",
+    "Static HTML with no build step"
+   ]
+  },
+  "zh": {
+   "what": "介绍Wyve语言特性与运行示例的官网",
+   "points": [
+    "向LLVM传递优化约束",
+    "运行结果与机器码示例",
+    "无需构建的静态HTML"
+   ]
+  }
  }
 }
