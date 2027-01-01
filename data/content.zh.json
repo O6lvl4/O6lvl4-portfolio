@@ -12,7 +12,7 @@
   "name": "O6lvl4",
   "realName": "本寺广海",
   "nameEn": "PUBLIC WORK",
-  "life": "214 repos",
+  "life": "216 repos",
   "avatar": "assets/avatar.png",
   "role": "从语言开始，构建开发工具。",
   "ogham": {
@@ -105,9 +105,9 @@
   "first": true
  },
  "home": {
-  "kicker": "公开仓库 214 个",
+  "kicker": "公开仓库 216 个",
   "lead": "我开发Almide，以及供开发者和编程智能体使用的工具。",
-  "note": "这一页并列了 214 个公开仓库。每个图版都取自项目本身：作者设置的预览图、站点的画面、命令的输出，或 README 的摘要。",
+  "note": "这一页并列了 216 个公开仓库。每个图版都取自项目本身：作者设置的预览图、站点的画面、命令的输出，或 README 的摘要。",
   "description": "需要的工具，我从语言开始造。设计静态类型语言 Almide，并在它之上构建读代码的工具、智能体的运行环境和 LLM 的底层设施。"
  },
  "landing": {
@@ -121,8 +121,8 @@
     "items": [
      "Almide（113）",
      "Python（51）",
-     "Shell（41）",
-     "JavaScript（36）",
+     "Shell（42）",
+     "JavaScript（37）",
      "TypeScript（34）"
     ]
    },
@@ -140,6 +140,14 @@
    }
   ],
   "timeline": [
+   {
+    "period": "2027年",
+    "title": "开始了 2 个",
+    "lead": "llvm-irwasm、bench",
+    "tags": [
+     "Wyve"
+    ]
+   },
    {
     "period": "2026年",
     "title": "开始了 181 个",
@@ -225,17 +233,17 @@
    },
    {
     "key": "2027 年的提交",
-    "value": "0%",
-    "fill": 0
+    "value": "3%",
+    "fill": 0.03
    }
   ],
   "figures": [
    {
-    "value": "214",
+    "value": "216",
     "label": "公开仓库"
    },
    {
-    "value": "33,796",
+    "value": "34,637",
     "label": "提交"
    },
    {
@@ -284,6 +292,10 @@
     "color": "#e34c26"
    },
    {
+    "name": "Wyve",
+    "count": 5
+   },
+   {
     "name": "Lean",
     "count": 4,
     "color": "#4c3023"
@@ -297,10 +309,6 @@
     "name": "CSS",
     "count": 3,
     "color": "#563d7c"
-   },
-   {
-    "name": "Wyve",
-    "count": 3
    },
    {
     "name": "C",
@@ -359,7 +367,7 @@
    },
    {
     "name": "wyve-lang",
-    "count": 8
+    "count": 10
    },
    {
     "name": "nautrahq",
@@ -369,18 +377,18 @@
   "orgCommits": [
    {
     "name": "almide",
-    "count": 25619,
+    "count": 25620,
     "of": 36
    },
    {
-    "name": "O6lvl4",
-    "count": 3404,
-    "of": 131
+    "name": "wyve-lang",
+    "count": 3695,
+    "of": 10
    },
    {
-    "name": "wyve-lang",
-    "count": 2864,
-    "of": 8
+    "name": "O6lvl4",
+    "count": 3413,
+    "of": 131
    },
    {
     "name": "nautrahq",
@@ -422,11 +430,11 @@
    },
    {
     "name": "2026",
-    "count": 33436
+    "count": 33442
    },
    {
     "name": "2027",
-    "count": 115
+    "count": 950
    }
   ]
  },
@@ -438,11 +446,11 @@
    "intro": "静态类型语言 Almide 本体及其周边：规范语义与一致性语料（als）、统一管理的文法（almide-grammar）与由它生成的解析器（parsegen、tree-sitter-almide）、编辑器支持（vscode-almide）、导出到其他语言与 WASM（almide-bindgen、almide-wasm-bindgen、almide-lander）、文档与 playground，以及每天测量生成代码被改动后存活率的场地（almide-dojo）。Arlk是用Almide编写、追踪定理前提的证明语言。Wyve采用Objective-C语法，将经编译器检查的优化契约传给LLVM；这里也包括语言规范（wls）及相关工具。",
    "figures": [
     {
-     "value": "33",
+     "value": "35",
      "label": "公开仓库"
     },
     {
-     "value": "28,053",
+     "value": "28,885",
      "label": "提交"
     },
     {
@@ -457,11 +465,11 @@
    "years": [
     {
      "name": "2026",
-     "count": 27938
+     "count": 27944
     },
     {
      "name": "2027",
-     "count": 115
+     "count": 941
     }
    ],
    "works": [
@@ -589,7 +597,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "2,715"
+       "value": "3,483"
       },
       {
        "label": "首次",
@@ -597,7 +605,7 @@
       },
       {
        "label": "发行版",
-       "value": "v0.8.1"
+       "value": "v0.9.3"
       },
       {
        "label": "星标",
@@ -615,7 +623,7 @@
       }
      ],
      "order": {
-      "date": "2027-01-01"
+      "date": "2027-01-02"
      }
     },
     {
@@ -748,10 +756,49 @@
     },
     {
      "image": "",
+     "id": "wyve-lang/llvm-irwasm",
+     "title": "llvm-irwasm",
+     "titleEn": "LLVM IR to WebAssembly without LLVM, written in Wyve",
+     "date": "2027年1月",
+     "format": "Wyve",
+     "credit": "wyve-lang",
+     "url": "https://github.com/wyve-lang/llvm-irwasm",
+     "tags": [
+      "Wyve",
+      "Shell",
+      "JavaScript",
+      "compiler"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "54"
+      },
+      {
+       "label": "首次",
+       "value": "2027年1月"
+      },
+      {
+       "label": "星标",
+       "value": "1"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/wyve-lang/llvm-irwasm"
+      }
+     ],
+     "order": {
+      "date": "2027-01-02"
+     }
+    },
+    {
+     "image": "",
      "id": "almide/almide-dojo",
      "title": "almide-dojo",
      "titleEn": "每日测量Almide中LLM代码的修改存活率",
-     "date": "2026年12月",
+     "date": "2027年1月",
      "format": "HTML",
      "credit": "almide",
      "url": "https://github.com/almide/almide-dojo",
@@ -764,7 +811,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "672"
+       "value": "673"
       },
       {
        "label": "首次",
@@ -782,7 +829,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-31"
+      "date": "2027-01-01"
      }
     },
     {
@@ -1428,7 +1475,7 @@
      "image": "",
      "id": "wyve-lang/xv6-wyve",
      "title": "xv6-wyve",
-     "titleEn": "xv6, with its kernel going from C to Wyve one file at a time",
+     "titleEn": "将xv6内核从C逐步移植到Wyve的实验",
      "date": "2026年12月",
      "format": "Wyve",
      "credit": "wyve-lang",
@@ -1497,7 +1544,7 @@
      "id": "wyve-lang/homebrew-tap",
      "title": "homebrew-tap",
      "titleEn": "Wyve编译器的Homebrew分发仓库",
-     "date": "2026年12月",
+     "date": "2027年1月",
      "format": "Python",
      "credit": "wyve-lang",
      "url": "https://github.com/wyve-lang/homebrew-tap",
@@ -1508,7 +1555,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "14"
+       "value": "17"
       },
       {
        "label": "首次",
@@ -1522,7 +1569,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-31"
+      "date": "2027-01-01"
      }
     },
     {
@@ -1592,6 +1639,38 @@
     },
     {
      "image": "",
+     "id": "wyve-lang/bench",
+     "title": "bench",
+     "titleEn": "用于测量Wyve程序性能的基准测试集",
+     "date": "2027年1月",
+     "format": "Wyve",
+     "credit": "wyve-lang",
+     "url": "https://github.com/wyve-lang/bench",
+     "tags": [
+      "Wyve"
+     ],
+     "stats": [
+      {
+       "label": "提交",
+       "value": "6"
+      },
+      {
+       "label": "首次",
+       "value": "2027年1月"
+      }
+     ],
+     "links": [
+      {
+       "label": "仓库",
+       "href": "https://github.com/wyve-lang/bench"
+      }
+     ],
+     "order": {
+      "date": "2027-01-01"
+     }
+    },
+    {
+     "image": "",
      "id": "wyve-lang/objc-spec",
      "title": "objc-spec",
      "titleEn": "基于clang解析规则的Objective-C参考规范",
@@ -1627,7 +1706,7 @@
      "image": "",
      "id": "wyve-lang/wyve-lang.github.io",
      "title": "wyve-lang.github.io",
-     "titleEn": "The website of Wyve",
+     "titleEn": "介绍Wyve语言特性与运行示例的官网",
      "date": "2026年12月",
      "format": "HTML",
      "credit": "wyve-lang",
@@ -2190,7 +2269,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "2,496",
+     "value": "2,502",
      "label": "提交"
     },
     {
@@ -2198,7 +2277,7 @@
      "label": "语言"
     },
     {
-     "value": "2025–2026",
+     "value": "2025–2027",
      "label": "年份"
     }
    ],
@@ -2210,6 +2289,10 @@
     {
      "name": "2026",
      "count": 2480
+    },
+    {
+     "name": "2027",
+     "count": 6
     }
    ],
    "works": [
@@ -2332,7 +2415,7 @@
      "id": "O6lvl4/comide",
      "title": "comide",
      "titleEn": "终端里的编码智能体，与 Claude Code、Codex、Aider 一脉相承",
-     "date": "2026年12月",
+     "date": "2027年1月",
      "format": "Almide",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/comide",
@@ -2344,15 +2427,15 @@
      "stats": [
       {
        "label": "提交",
-       "value": "147"
+       "value": "153"
       },
       {
        "label": "首次",
        "value": "2026年9月"
       },
       {
-       "label": "标签",
-       "value": "v0.5.0"
+       "label": "发行版",
+       "value": "v0.9.13"
       },
       {
        "label": "星标",
@@ -2366,7 +2449,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-24"
+      "date": "2027-01-01"
      }
     },
     {
@@ -5490,7 +5573,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "304",
+     "value": "306",
      "label": "提交"
     },
     {
@@ -5498,7 +5581,7 @@
      "label": "语言"
     },
     {
-     "value": "2026–2026",
+     "value": "2026–2027",
      "label": "年份"
     }
    ],
@@ -5506,6 +5589,10 @@
     {
      "name": "2026",
      "count": 304
+    },
+    {
+     "name": "2027",
+     "count": 2
     }
    ],
    "works": [
@@ -5559,7 +5646,7 @@
      "id": "O6lvl4/chip-war-chronicle",
      "title": "chip-war-chronicle",
      "titleEn": "半导体与世界局势的泳道时间线",
-     "date": "2026年12月",
+     "date": "2027年1月",
      "format": "TypeScript",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/chip-war-chronicle",
@@ -5571,7 +5658,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "146"
+       "value": "147"
       },
       {
        "label": "首次",
@@ -5589,7 +5676,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-31"
+      "date": "2027-01-01"
      }
     },
     {
@@ -5597,7 +5684,7 @@
      "id": "O6lvl4/agent-bench-matrix",
      "title": "agent-bench-matrix",
      "titleEn": "把智能体基准公开榜单按模型汇成一张表",
-     "date": "2026年12月",
+     "date": "2027年1月",
      "format": "JavaScript",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/agent-bench-matrix",
@@ -5609,7 +5696,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "97"
+       "value": "98"
       },
       {
        "label": "首次",
@@ -5627,7 +5714,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-31"
+      "date": "2027-01-01"
      }
     },
     {
@@ -7176,7 +7263,7 @@
      "label": "公开仓库"
     },
     {
-     "value": "778",
+     "value": "779",
      "label": "提交"
     },
     {
@@ -7184,7 +7271,7 @@
      "label": "语言"
     },
     {
-     "value": "2022–2026",
+     "value": "2022–2027",
      "label": "年份"
     }
    ],
@@ -7208,6 +7295,10 @@
     {
      "name": "2026",
      "count": 629
+    },
+    {
+     "name": "2027",
+     "count": 1
     }
    ],
    "works": [
@@ -7425,7 +7516,7 @@
      "id": "O6lvl4/cyber-incident-chronicle",
      "title": "cyber-incident-chronicle",
      "titleEn": "以一手资料追踪企业网络事件与库漏洞的时间线",
-     "date": "2026年12月",
+     "date": "2027年1月",
      "format": "JavaScript",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/cyber-incident-chronicle",
@@ -7437,7 +7528,7 @@
      "stats": [
       {
        "label": "提交",
-       "value": "195"
+       "value": "196"
       },
       {
        "label": "首次",
@@ -7451,7 +7542,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-31"
+      "date": "2027-01-01"
      }
     },
     {

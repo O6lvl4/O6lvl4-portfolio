@@ -12,7 +12,7 @@
   "name": "O6lvl4",
   "realName": "Hiromi Motodera",
   "nameEn": "PUBLIC WORK",
-  "life": "214 repos",
+  "life": "216 repos",
   "avatar": "assets/avatar.png",
   "role": "Building developer tools, from the language up.",
   "ogham": {
@@ -105,9 +105,9 @@
   "first": true
  },
  "home": {
-  "kicker": "214 public repositories",
+  "kicker": "216 public repositories",
   "lead": "I build Almide and tools for the people and agents writing code.",
-  "note": "214 public repositories, side by side. Each plate is drawn from the project itself: the preview its author set for it, its site as it renders, its command as it answers, or what its README says it does.",
+  "note": "216 public repositories, side by side. Each plate is drawn from the project itself: the preview its author set for it, its site as it renders, its command as it answers, or what its README says it does.",
   "description": "I build the tools I work with, starting with the language itself — Almide, and the code readers, agent runtimes and LLM groundwork that run on it."
  },
  "landing": {
@@ -121,8 +121,8 @@
     "items": [
      "Almide（113）",
      "Python（51）",
-     "Shell（41）",
-     "JavaScript（36）",
+     "Shell（42）",
+     "JavaScript（37）",
      "TypeScript（34）"
     ]
    },
@@ -140,6 +140,14 @@
    }
   ],
   "timeline": [
+   {
+    "period": "2027",
+    "title": "2 started",
+    "lead": "llvm-irwasm, bench",
+    "tags": [
+     "Wyve"
+    ]
+   },
    {
     "period": "2026",
     "title": "181 started",
@@ -225,17 +233,17 @@
    },
    {
     "key": "Commits in 2027",
-    "value": "0%",
-    "fill": 0
+    "value": "3%",
+    "fill": 0.03
    }
   ],
   "figures": [
    {
-    "value": "214",
+    "value": "216",
     "label": "Repositories"
    },
    {
-    "value": "33,796",
+    "value": "34,637",
     "label": "Commits"
    },
    {
@@ -284,6 +292,10 @@
     "color": "#e34c26"
    },
    {
+    "name": "Wyve",
+    "count": 5
+   },
+   {
     "name": "Lean",
     "count": 4,
     "color": "#4c3023"
@@ -297,10 +309,6 @@
     "name": "CSS",
     "count": 3,
     "color": "#563d7c"
-   },
-   {
-    "name": "Wyve",
-    "count": 3
    },
    {
     "name": "C",
@@ -359,7 +367,7 @@
    },
    {
     "name": "wyve-lang",
-    "count": 8
+    "count": 10
    },
    {
     "name": "nautrahq",
@@ -369,18 +377,18 @@
   "orgCommits": [
    {
     "name": "almide",
-    "count": 25619,
+    "count": 25620,
     "of": 36
    },
    {
-    "name": "O6lvl4",
-    "count": 3404,
-    "of": 131
+    "name": "wyve-lang",
+    "count": 3695,
+    "of": 10
    },
    {
-    "name": "wyve-lang",
-    "count": 2864,
-    "of": 8
+    "name": "O6lvl4",
+    "count": 3413,
+    "of": 131
    },
    {
     "name": "nautrahq",
@@ -422,11 +430,11 @@
    },
    {
     "name": "2026",
-    "count": 33436
+    "count": 33442
    },
    {
     "name": "2027",
-    "count": 115
+    "count": 950
    }
   ]
  },
@@ -438,11 +446,11 @@
    "intro": "Almide itself — a statically-typed language — and everything around it: the normative semantics with its conformance corpus (als), one source of truth for the grammar (almide-grammar) and the parsers built from it (parsegen, tree-sitter-almide), editor support (vscode-almide), exports to other languages and to WASM (almide-bindgen, almide-wasm-bindgen, almide-lander), the documentation and the playground, and a ground that measures every day how much generated code survives being modified (almide-dojo). Arlk is a proof language written in Almide that tracks a theorem's assumptions. Wyve is a compiled language with Objective-C syntax that passes checked optimization contracts to LLVM; its specification (wls) and related tools belong here too.",
    "figures": [
     {
-     "value": "33",
+     "value": "35",
      "label": "Repositories"
     },
     {
-     "value": "28,053",
+     "value": "28,885",
      "label": "Commits"
     },
     {
@@ -457,11 +465,11 @@
    "years": [
     {
      "name": "2026",
-     "count": 27938
+     "count": 27944
     },
     {
      "name": "2027",
-     "count": 115
+     "count": 941
     }
    ],
    "works": [
@@ -589,7 +597,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "2,715"
+       "value": "3,483"
       },
       {
        "label": "Started",
@@ -597,7 +605,7 @@
       },
       {
        "label": "Release",
-       "value": "v0.8.1"
+       "value": "v0.9.3"
       },
       {
        "label": "Stars",
@@ -615,7 +623,7 @@
       }
      ],
      "order": {
-      "date": "2027-01-01"
+      "date": "2027-01-02"
      }
     },
     {
@@ -748,10 +756,49 @@
     },
     {
      "image": "",
+     "id": "wyve-lang/llvm-irwasm",
+     "title": "llvm-irwasm",
+     "titleEn": "LLVM IR to WebAssembly without LLVM, written in Wyve",
+     "date": "Jan 2027",
+     "format": "Wyve",
+     "credit": "wyve-lang",
+     "url": "https://github.com/wyve-lang/llvm-irwasm",
+     "tags": [
+      "Wyve",
+      "Shell",
+      "JavaScript",
+      "compiler"
+     ],
+     "stats": [
+      {
+       "label": "Commits",
+       "value": "54"
+      },
+      {
+       "label": "Started",
+       "value": "Jan 2027"
+      },
+      {
+       "label": "Stars",
+       "value": "1"
+      }
+     ],
+     "links": [
+      {
+       "label": "Repository",
+       "href": "https://github.com/wyve-lang/llvm-irwasm"
+      }
+     ],
+     "order": {
+      "date": "2027-01-02"
+     }
+    },
+    {
+     "image": "",
      "id": "almide/almide-dojo",
      "title": "almide-dojo",
      "titleEn": "Daily measurement of how often LLM-written code survives modification in Almide, with a harness written in Almide.",
-     "date": "Dec 2026",
+     "date": "Jan 2027",
      "format": "HTML",
      "credit": "almide",
      "url": "https://github.com/almide/almide-dojo",
@@ -764,7 +811,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "672"
+       "value": "673"
       },
       {
        "label": "Started",
@@ -782,7 +829,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-31"
+      "date": "2027-01-01"
      }
     },
     {
@@ -1428,7 +1475,7 @@
      "image": "",
      "id": "wyve-lang/xv6-wyve",
      "title": "xv6-wyve",
-     "titleEn": "xv6, with its kernel going from C to Wyve one file at a time",
+     "titleEn": "An experiment porting the xv6 kernel from C to Wyve one file at a time.",
      "date": "Dec 2026",
      "format": "Wyve",
      "credit": "wyve-lang",
@@ -1497,7 +1544,7 @@
      "id": "wyve-lang/homebrew-tap",
      "title": "homebrew-tap",
      "titleEn": "A Homebrew tap for installing the Wyve compiler.",
-     "date": "Dec 2026",
+     "date": "Jan 2027",
      "format": "Python",
      "credit": "wyve-lang",
      "url": "https://github.com/wyve-lang/homebrew-tap",
@@ -1508,7 +1555,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "14"
+       "value": "17"
       },
       {
        "label": "Started",
@@ -1522,7 +1569,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-31"
+      "date": "2027-01-01"
      }
     },
     {
@@ -1592,6 +1639,38 @@
     },
     {
      "image": "",
+     "id": "wyve-lang/bench",
+     "title": "bench",
+     "titleEn": "A collection of Wyve programs and workflows for benchmark measurements.",
+     "date": "Jan 2027",
+     "format": "Wyve",
+     "credit": "wyve-lang",
+     "url": "https://github.com/wyve-lang/bench",
+     "tags": [
+      "Wyve"
+     ],
+     "stats": [
+      {
+       "label": "Commits",
+       "value": "6"
+      },
+      {
+       "label": "Started",
+       "value": "Jan 2027"
+      }
+     ],
+     "links": [
+      {
+       "label": "Repository",
+       "href": "https://github.com/wyve-lang/bench"
+      }
+     ],
+     "order": {
+      "date": "2027-01-01"
+     }
+    },
+    {
+     "image": "",
      "id": "wyve-lang/objc-spec",
      "title": "objc-spec",
      "titleEn": "A reference for Objective-C syntax and rules as clang interprets them.",
@@ -1627,7 +1706,7 @@
      "image": "",
      "id": "wyve-lang/wyve-lang.github.io",
      "title": "wyve-lang.github.io",
-     "titleEn": "The website of Wyve",
+     "titleEn": "The official Wyve website, showcasing language features and runnable examples.",
      "date": "Dec 2026",
      "format": "HTML",
      "credit": "wyve-lang",
@@ -2190,7 +2269,7 @@
      "label": "Repositories"
     },
     {
-     "value": "2,496",
+     "value": "2,502",
      "label": "Commits"
     },
     {
@@ -2198,7 +2277,7 @@
      "label": "Languages"
     },
     {
-     "value": "2025–2026",
+     "value": "2025–2027",
      "label": "Span"
     }
    ],
@@ -2210,6 +2289,10 @@
     {
      "name": "2026",
      "count": 2480
+    },
+    {
+     "name": "2027",
+     "count": 6
     }
    ],
    "works": [
@@ -2332,7 +2415,7 @@
      "id": "O6lvl4/comide",
      "title": "comide",
      "titleEn": "A coding agent in the terminal, in the line of Claude Code, Codex and Aider",
-     "date": "Dec 2026",
+     "date": "Jan 2027",
      "format": "Almide",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/comide",
@@ -2344,15 +2427,15 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "147"
+       "value": "153"
       },
       {
        "label": "Started",
        "value": "Sep 2026"
       },
       {
-       "label": "Tag",
-       "value": "v0.5.0"
+       "label": "Release",
+       "value": "v0.9.13"
       },
       {
        "label": "Stars",
@@ -2366,7 +2449,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-24"
+      "date": "2027-01-01"
      }
     },
     {
@@ -5490,7 +5573,7 @@
      "label": "Repositories"
     },
     {
-     "value": "304",
+     "value": "306",
      "label": "Commits"
     },
     {
@@ -5498,7 +5581,7 @@
      "label": "Languages"
     },
     {
-     "value": "2026–2026",
+     "value": "2026–2027",
      "label": "Span"
     }
    ],
@@ -5506,6 +5589,10 @@
     {
      "name": "2026",
      "count": 304
+    },
+    {
+     "name": "2027",
+     "count": 2
     }
    ],
    "works": [
@@ -5559,7 +5646,7 @@
      "id": "O6lvl4/chip-war-chronicle",
      "title": "chip-war-chronicle",
      "titleEn": "Swimlane timeline of semiconductors and world affairs, 2018–2026, with sourced events and causal links.",
-     "date": "Dec 2026",
+     "date": "Jan 2027",
      "format": "TypeScript",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/chip-war-chronicle",
@@ -5571,7 +5658,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "146"
+       "value": "147"
       },
       {
        "label": "Started",
@@ -5589,7 +5676,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-31"
+      "date": "2027-01-01"
      }
     },
     {
@@ -5597,7 +5684,7 @@
      "id": "O6lvl4/agent-bench-matrix",
      "title": "agent-bench-matrix",
      "titleEn": "A single table gathering public agent-benchmark leaderboards by model, with every number sourced.",
-     "date": "Dec 2026",
+     "date": "Jan 2027",
      "format": "JavaScript",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/agent-bench-matrix",
@@ -5609,7 +5696,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "97"
+       "value": "98"
       },
       {
        "label": "Started",
@@ -5627,7 +5714,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-31"
+      "date": "2027-01-01"
      }
     },
     {
@@ -7176,7 +7263,7 @@
      "label": "Repositories"
     },
     {
-     "value": "778",
+     "value": "779",
      "label": "Commits"
     },
     {
@@ -7184,7 +7271,7 @@
      "label": "Languages"
     },
     {
-     "value": "2022–2026",
+     "value": "2022–2027",
      "label": "Span"
     }
    ],
@@ -7208,6 +7295,10 @@
     {
      "name": "2026",
      "count": 629
+    },
+    {
+     "name": "2027",
+     "count": 1
     }
    ],
    "works": [
@@ -7425,7 +7516,7 @@
      "id": "O6lvl4/cyber-incident-chronicle",
      "title": "cyber-incident-chronicle",
      "titleEn": "Timelines of corporate cyber incidents and library vulnerabilities, using primary sources.",
-     "date": "Dec 2026",
+     "date": "Jan 2027",
      "format": "JavaScript",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/cyber-incident-chronicle",
@@ -7437,7 +7528,7 @@
      "stats": [
       {
        "label": "Commits",
-       "value": "195"
+       "value": "196"
       },
       {
        "label": "Started",
@@ -7451,7 +7542,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-31"
+      "date": "2027-01-01"
      }
     },
     {

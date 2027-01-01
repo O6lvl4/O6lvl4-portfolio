@@ -12,7 +12,7 @@
   "name": "O6lvl4",
   "realName": "本寺 広海",
   "nameEn": "PUBLIC WORK",
-  "life": "214 repos",
+  "life": "216 repos",
   "avatar": "assets/avatar.png",
   "role": "開発の道具を、言語からつくる。",
   "ogham": {
@@ -105,9 +105,9 @@
   "first": true
  },
  "home": {
-  "kicker": "公開リポジトリ 214 件",
+  "kicker": "公開リポジトリ 216 件",
   "lead": "Almideと、コードを書く人やエージェントのための道具を開発しています。",
-  "note": "公開リポジトリ 214 件を並べた頁です。各プロジェクトの図版は、作者が設定したプレビュー画像・そのサイトの画面・コマンドの出力・README の要約から作りました。",
+  "note": "公開リポジトリ 216 件を並べた頁です。各プロジェクトの図版は、作者が設定したプレビュー画像・そのサイトの画面・コマンドの出力・README の要約から作りました。",
   "description": "必要な道具を、言語からつくるプログラマーです。静的型付け言語 Almide を設計し、その上でコードを読む道具からエージェントの実行環境までつくっています。"
  },
  "landing": {
@@ -121,8 +121,8 @@
     "items": [
      "Almide（113）",
      "Python（51）",
-     "Shell（41）",
-     "JavaScript（36）",
+     "Shell（42）",
+     "JavaScript（37）",
      "TypeScript（34）"
     ]
    },
@@ -140,6 +140,14 @@
    }
   ],
   "timeline": [
+   {
+    "period": "2027年",
+    "title": "2件を始めた",
+    "lead": "llvm-irwasm、bench",
+    "tags": [
+     "Wyve"
+    ]
+   },
    {
     "period": "2026年",
     "title": "181件を始めた",
@@ -225,17 +233,17 @@
    },
    {
     "key": "2027年のコミット",
-    "value": "0%",
-    "fill": 0
+    "value": "3%",
+    "fill": 0.03
    }
   ],
   "figures": [
    {
-    "value": "214",
+    "value": "216",
     "label": "公開リポジトリ"
    },
    {
-    "value": "33,796",
+    "value": "34,637",
     "label": "コミット"
    },
    {
@@ -284,6 +292,10 @@
     "color": "#e34c26"
    },
    {
+    "name": "Wyve",
+    "count": 5
+   },
+   {
     "name": "Lean",
     "count": 4,
     "color": "#4c3023"
@@ -297,10 +309,6 @@
     "name": "CSS",
     "count": 3,
     "color": "#563d7c"
-   },
-   {
-    "name": "Wyve",
-    "count": 3
    },
    {
     "name": "C",
@@ -359,7 +367,7 @@
    },
    {
     "name": "wyve-lang",
-    "count": 8
+    "count": 10
    },
    {
     "name": "nautrahq",
@@ -369,18 +377,18 @@
   "orgCommits": [
    {
     "name": "almide",
-    "count": 25619,
+    "count": 25620,
     "of": 36
    },
    {
-    "name": "O6lvl4",
-    "count": 3404,
-    "of": 131
+    "name": "wyve-lang",
+    "count": 3695,
+    "of": 10
    },
    {
-    "name": "wyve-lang",
-    "count": 2864,
-    "of": 8
+    "name": "O6lvl4",
+    "count": 3413,
+    "of": 131
    },
    {
     "name": "nautrahq",
@@ -422,11 +430,11 @@
    },
    {
     "name": "2026",
-    "count": 33436
+    "count": 33442
    },
    {
     "name": "2027",
-    "count": 115
+    "count": 950
    }
   ]
  },
@@ -438,11 +446,11 @@
    "intro": "静的型付けの言語 Almide 本体と、その周り。規範的な意味論と適合性コーパス（als）、文法の一元管理（almide-grammar）とそこから作るパーサ（parsegen・tree-sitter-almide）、エディタ支援（vscode-almide）、他言語と WASM への書き出し（almide-bindgen・almide-wasm-bindgen・almide-lander）、ドキュメントと playground、そして生成コードが直されても壊れない率を毎日測る場（almide-dojo）。Almideで書いた証明言語Arlkもここに含みます。WyveはObjective-C風の構文を持ち、LLVMに最適化の契約を伝えるコンパイル言語です。言語仕様（wls）や関連ツールもここに含みます。",
    "figures": [
     {
-     "value": "33",
+     "value": "35",
      "label": "公開リポジトリ"
     },
     {
-     "value": "28,053",
+     "value": "28,885",
      "label": "コミット"
     },
     {
@@ -457,11 +465,11 @@
    "years": [
     {
      "name": "2026",
-     "count": 27938
+     "count": 27944
     },
     {
      "name": "2027",
-     "count": 115
+     "count": 941
     }
    ],
    "works": [
@@ -589,7 +597,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "2,715"
+       "value": "3,483"
       },
       {
        "label": "初回",
@@ -597,7 +605,7 @@
       },
       {
        "label": "リリース",
-       "value": "v0.8.1"
+       "value": "v0.9.3"
       },
       {
        "label": "星",
@@ -615,7 +623,7 @@
       }
      ],
      "order": {
-      "date": "2027-01-01"
+      "date": "2027-01-02"
      }
     },
     {
@@ -748,10 +756,49 @@
     },
     {
      "image": "",
+     "id": "wyve-lang/llvm-irwasm",
+     "title": "llvm-irwasm",
+     "titleEn": "LLVM IR to WebAssembly without LLVM, written in Wyve",
+     "date": "2027年1月",
+     "format": "Wyve",
+     "credit": "wyve-lang",
+     "url": "https://github.com/wyve-lang/llvm-irwasm",
+     "tags": [
+      "Wyve",
+      "Shell",
+      "JavaScript",
+      "compiler"
+     ],
+     "stats": [
+      {
+       "label": "コミット",
+       "value": "54"
+      },
+      {
+       "label": "初回",
+       "value": "2027年1月"
+      },
+      {
+       "label": "星",
+       "value": "1"
+      }
+     ],
+     "links": [
+      {
+       "label": "リポジトリ",
+       "href": "https://github.com/wyve-lang/llvm-irwasm"
+      }
+     ],
+     "order": {
+      "date": "2027-01-02"
+     }
+    },
+    {
+     "image": "",
      "id": "almide/almide-dojo",
      "title": "almide-dojo",
      "titleEn": "LLM生成コードの修正生存率を毎日測るAlmide用の計測基盤",
-     "date": "2026年12月",
+     "date": "2027年1月",
      "format": "HTML",
      "credit": "almide",
      "url": "https://github.com/almide/almide-dojo",
@@ -764,7 +811,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "672"
+       "value": "673"
       },
       {
        "label": "初回",
@@ -782,7 +829,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-31"
+      "date": "2027-01-01"
      }
     },
     {
@@ -1428,7 +1475,7 @@
      "image": "",
      "id": "wyve-lang/xv6-wyve",
      "title": "xv6-wyve",
-     "titleEn": "xv6, with its kernel going from C to Wyve one file at a time",
+     "titleEn": "xv6のカーネルをCからWyveへ段階的に移植する実験",
      "date": "2026年12月",
      "format": "Wyve",
      "credit": "wyve-lang",
@@ -1497,7 +1544,7 @@
      "id": "wyve-lang/homebrew-tap",
      "title": "homebrew-tap",
      "titleEn": "WyveコンパイラのHomebrew配布リポジトリ",
-     "date": "2026年12月",
+     "date": "2027年1月",
      "format": "Python",
      "credit": "wyve-lang",
      "url": "https://github.com/wyve-lang/homebrew-tap",
@@ -1508,7 +1555,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "14"
+       "value": "17"
       },
       {
        "label": "初回",
@@ -1522,7 +1569,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-31"
+      "date": "2027-01-01"
      }
     },
     {
@@ -1592,6 +1639,38 @@
     },
     {
      "image": "",
+     "id": "wyve-lang/bench",
+     "title": "bench",
+     "titleEn": "Wyveのプログラムを計測するためのベンチマーク集",
+     "date": "2027年1月",
+     "format": "Wyve",
+     "credit": "wyve-lang",
+     "url": "https://github.com/wyve-lang/bench",
+     "tags": [
+      "Wyve"
+     ],
+     "stats": [
+      {
+       "label": "コミット",
+       "value": "6"
+      },
+      {
+       "label": "初回",
+       "value": "2027年1月"
+      }
+     ],
+     "links": [
+      {
+       "label": "リポジトリ",
+       "href": "https://github.com/wyve-lang/bench"
+      }
+     ],
+     "order": {
+      "date": "2027-01-01"
+     }
+    },
+    {
+     "image": "",
      "id": "wyve-lang/objc-spec",
      "title": "objc-spec",
      "titleEn": "clangの構文解釈に基づくObjective-C仕様集",
@@ -1627,7 +1706,7 @@
      "image": "",
      "id": "wyve-lang/wyve-lang.github.io",
      "title": "wyve-lang.github.io",
-     "titleEn": "The website of Wyve",
+     "titleEn": "Wyveの言語仕様と実行例を紹介する公式サイト",
      "date": "2026年12月",
      "format": "HTML",
      "credit": "wyve-lang",
@@ -2190,7 +2269,7 @@
      "label": "公開リポジトリ"
     },
     {
-     "value": "2,496",
+     "value": "2,502",
      "label": "コミット"
     },
     {
@@ -2198,7 +2277,7 @@
      "label": "言語"
     },
     {
-     "value": "2025–2026",
+     "value": "2025–2027",
      "label": "期間"
     }
    ],
@@ -2210,6 +2289,10 @@
     {
      "name": "2026",
      "count": 2480
+    },
+    {
+     "name": "2027",
+     "count": 6
     }
    ],
    "works": [
@@ -2332,7 +2415,7 @@
      "id": "O6lvl4/comide",
      "title": "comide",
      "titleEn": "ターミナルで対話するコーディングエージェント。Claude Code、Codex、Aider の系譜",
-     "date": "2026年12月",
+     "date": "2027年1月",
      "format": "Almide",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/comide",
@@ -2344,15 +2427,15 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "147"
+       "value": "153"
       },
       {
        "label": "初回",
        "value": "2026年9月"
       },
       {
-       "label": "タグ",
-       "value": "v0.5.0"
+       "label": "リリース",
+       "value": "v0.9.13"
       },
       {
        "label": "星",
@@ -2366,7 +2449,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-24"
+      "date": "2027-01-01"
      }
     },
     {
@@ -5490,7 +5573,7 @@
      "label": "公開リポジトリ"
     },
     {
-     "value": "304",
+     "value": "306",
      "label": "コミット"
     },
     {
@@ -5498,7 +5581,7 @@
      "label": "言語"
     },
     {
-     "value": "2026–2026",
+     "value": "2026–2027",
      "label": "期間"
     }
    ],
@@ -5506,6 +5589,10 @@
     {
      "name": "2026",
      "count": 304
+    },
+    {
+     "name": "2027",
+     "count": 2
     }
    ],
    "works": [
@@ -5559,7 +5646,7 @@
      "id": "O6lvl4/chip-war-chronicle",
      "title": "chip-war-chronicle",
      "titleEn": "半導体・政策・地政学を並べ因果を読む番組表型タイムライン",
-     "date": "2026年12月",
+     "date": "2027年1月",
      "format": "TypeScript",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/chip-war-chronicle",
@@ -5571,7 +5658,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "146"
+       "value": "147"
       },
       {
        "label": "初回",
@@ -5589,7 +5676,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-31"
+      "date": "2027-01-01"
      }
     },
     {
@@ -5597,7 +5684,7 @@
      "id": "O6lvl4/agent-bench-matrix",
      "title": "agent-bench-matrix",
      "titleEn": "エージェント向けベンチマークの公開リーダーボードを、モデル別に一枚の表へまとめたもの",
-     "date": "2026年12月",
+     "date": "2027年1月",
      "format": "JavaScript",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/agent-bench-matrix",
@@ -5609,7 +5696,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "97"
+       "value": "98"
       },
       {
        "label": "初回",
@@ -5627,7 +5714,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-31"
+      "date": "2027-01-01"
      }
     },
     {
@@ -7176,7 +7263,7 @@
      "label": "公開リポジトリ"
     },
     {
-     "value": "778",
+     "value": "779",
      "label": "コミット"
     },
     {
@@ -7184,7 +7271,7 @@
      "label": "言語"
     },
     {
-     "value": "2022–2026",
+     "value": "2022–2027",
      "label": "期間"
     }
    ],
@@ -7208,6 +7295,10 @@
     {
      "name": "2026",
      "count": 629
+    },
+    {
+     "name": "2027",
+     "count": 1
     }
    ],
    "works": [
@@ -7425,7 +7516,7 @@
      "id": "O6lvl4/cyber-incident-chronicle",
      "title": "cyber-incident-chronicle",
      "titleEn": "企業のサイバー被害とライブラリの脆弱性を一次資料でたどるタイムライン",
-     "date": "2026年12月",
+     "date": "2027年1月",
      "format": "JavaScript",
      "credit": "O6lvl4",
      "url": "https://github.com/O6lvl4/cyber-incident-chronicle",
@@ -7437,7 +7528,7 @@
      "stats": [
       {
        "label": "コミット",
-       "value": "195"
+       "value": "196"
       },
       {
        "label": "初回",
@@ -7451,7 +7542,7 @@
       }
      ],
      "order": {
-      "date": "2026-12-31"
+      "date": "2027-01-01"
      }
     },
     {
