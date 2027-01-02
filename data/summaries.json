@@ -6004,5 +6004,31 @@
     "测量以指导编译器改进"
    ]
   }
+ },
+ "wyve-lang/llvm-irwasm": {
+  "ja": {
+   "what": "LLVMを使わずLLVM IRをWasmに変換するWyve製の試作",
+   "points": [
+    "複数の.llファイルをリンク",
+    "WASI Preview 1用の小さなランタイム",
+    "ネイティブ版とWasm版の出力比較"
+   ]
+  },
+  "en": {
+   "what": "A Wyve prototype that converts LLVM IR to Wasm without LLVM.",
+   "points": [
+    "Linking of multiple .ll files",
+    "Small runtime for WASI Preview 1",
+    "Native and Wasm output comparison tests"
+   ]
+  },
+  "zh": {
+   "what": "不用LLVM将LLVM IR转为Wasm的Wyve原型",
+   "points": [
+    "链接多个.ll文件",
+    "WASI Preview 1运行时",
+    "对比原生与Wasm输出"
+   ]
+  }
  }
 }
